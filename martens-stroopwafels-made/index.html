@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://webjelle.github.io/mockups2/martens-stroopwafels-made/">
+<meta property="og:title" content="Martens Stroopwafels | Verse warme stroopwafels op locatie, Made">
+<meta property="og:description" content="Martens Stroopwafels uit Made bakt verse, warme stroopwafels op locatie: op markten, evenementen en feesten. Ook voor kerstpakketjes voor medewerkers, klanten en relaties.">
+<meta property="og:image" content="https://webjelle.github.io/mockups2/martens-stroopwafels-made/og.jpg">
+<meta property="og:image:secure_url" content="https://webjelle.github.io/mockups2/martens-stroopwafels-made/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Martens Stroopwafels | Verse warme stroopwafels op locatie, Made</title>
+<meta name="description" content="Martens Stroopwafels uit Made bakt verse, warme stroopwafels op locatie: op markten, evenementen en feesten. Ook voor kerstpakketjes voor medewerkers, klanten en relaties.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wit:#fff;
+  --grijs:#f7f3ee;
+  --merk:#562b09;      /* bruin uit het logo (gemeten #562b09) */
+  --merk-donker:#3f1f06;
+  --karamel:#ca7002;   /* karamel uit het hart van het logo (gemeten #ca7002) */
+  --tekst:#2a1a0e;
+  --zacht:#6a5848;
+  --lijn:#ece3d9;
+  --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{font-family:'Nunito Sans',system-ui,sans-serif;font-size:17px;line-height:1.65;color:var(--tekst);background:var(--wit);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:48px 0}
+@media(min-width:960px){section{padding:64px 0}}
+.alt{background:var(--grijs)}
+h1,h2,h3,h4{font-family:'Roboto Slab',Georgia,serif;color:var(--merk);font-weight:700;line-height:1.2}
+h2{font-size:28px}
+@media(min-width:960px){h2{font-size:34px}}
+h3{font-size:20px}
+.kop{max-width:680px;margin-bottom:28px}
+.kop p{margin-top:10px;color:var(--zacht)}
+
+/* knoppen */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:800 16px/1 'Nunito Sans',sans-serif;text-decoration:none;padding:15px 24px;border-radius:999px;border:2px solid var(--merk);background:var(--merk);color:#fff;transition:background .2s,border-color .2s,color .2s;cursor:pointer;white-space:nowrap}
+.btn:hover{background:var(--merk-donker);border-color:var(--merk-donker)}
+.btn--licht{background:#fff;border-color:#fff;color:var(--merk)}
+.btn--licht:hover{background:var(--grijs);border-color:var(--grijs);color:var(--merk-donker)}
+.btn--rand{background:transparent;color:#fff;border-color:rgba(255,255,255,.85)}
+.btn--rand:hover{background:#fff;color:var(--merk);border-color:#fff}
+.btn--lijn{background:transparent;color:var(--merk)}
+.btn--lijn:hover{background:var(--merk);color:#fff}
+.btn svg{width:18px;height:18px}
+.knoppen{display:flex;flex-wrap:wrap;gap:12px}
+
+/* header */
+.nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--lijn)}
+.nav .wrap{height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{display:flex;align-items:center;text-decoration:none}
+.logo img{height:50px;width:auto}
+.menu{display:none;list-style:none;gap:30px}
+.menu a{text-decoration:none;font-size:17px;font-weight:700;color:var(--tekst)}
+.menu a:hover{color:var(--karamel)}
+.nav-rechts{display:flex;align-items:center;gap:6px}
+.nav .btn{padding:11px 18px;font-size:15px;gap:5px}
+.hamburger{width:42px;height:42px;border:0;background:none;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;cursor:pointer}
+.hamburger span{width:22px;height:2px;background:var(--tekst);border-radius:2px}
+.mobiel-menu{display:none;border-top:1px solid var(--lijn);background:#fff}
+.mobiel-menu.open{display:block}
+.mobiel-menu a{display:block;padding:14px 20px;text-decoration:none;font-weight:700;color:var(--tekst);border-bottom:1px solid var(--lijn)}
+@media(min-width:960px){
+  .nav .wrap{height:68px}
+  .logo img{height:58px}
+  .menu{display:flex}
+  .hamburger,.mobiel-menu,.mobiel-menu.open{display:none}
+  .nav .btn{padding:13px 22px;font-size:16px}
+}
+
+/* banner */
+.hero{position:relative;padding:0;display:flex;align-items:center;min-height:min(80vh,640px);color:#fff;overflow:hidden;background:#24120a}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 62%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(36,18,10,.9) 0%,rgba(36,18,10,.66) 36%,rgba(36,18,10,0) 64%)}
+.hero .wrap{position:relative;z-index:1}
+.hero-tekst{max-width:560px}
+.hero h1{color:#fff;font-size:50px;margin-bottom:16px}
+.hero p{font-size:19px;margin-bottom:26px;color:#f6e7d6}
+.badges{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.35);font-size:15px;font-weight:700;color:#f6e7d6}
+.badges span{display:inline-flex;align-items:center;gap:7px}
+.badges svg{width:17px;height:17px}
+@media(max-width:719px){
+  .hero{display:block;padding:0;min-height:0;background:#24120a}
+  .hero>img{height:84%;object-position:72% 50%;filter:brightness(1.12) saturate(1.05)}
+  .hero::after{background:linear-gradient(180deg,rgba(36,18,10,0) 0%,rgba(36,18,10,0) 38%,rgba(36,18,10,.72) 60%,#24120a 84%)}
+  .hero .wrap{padding-top:74vw;padding-bottom:28px}
+  .hero h1{font-size:28px;margin-bottom:8px}
+  .hero p{font-size:16px;line-height:1.55;margin-bottom:18px}
+  .hero .btn{padding:13px 18px;font-size:15px}
+  .hero .knoppen{gap:10px}
+  .badges,.d-only{display:none}
+}
+
+/* aanbod */
+.aanbod{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:760px){.aanbod{gap:28px}}
+.kaart{background:var(--grijs);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.kaart img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.kaart-tekst{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+.kaart h3{margin-bottom:6px}
+.kaart p{font-size:16px;color:var(--zacht)}
+.kaart .verder{margin-top:14px;font-weight:800;color:var(--merk);text-decoration:none}
+.kaart .verder:hover{color:var(--karamel)}
+@media(max-width:719px){
+  .kaart img{aspect-ratio:1/1}
+  .kaart-tekst{padding:14px 14px 16px}
+  .kaart h3{font-size:16.5px;margin-bottom:4px}
+  .kaart p{font-size:14.5px;line-height:1.5}
+  .kaart .lang{display:none}
+  .kaart .verder{font-size:14.5px;margin-top:8px}
+}
+
+/* kerst */
+.duo{display:grid;gap:28px;align-items:center}
+@media(min-width:900px){.duo{grid-template-columns:1.05fr 1fr;gap:56px}}
+.duo p+p{margin-top:12px}
+@media(min-width:900px){.omgekeerd>.duo-foto{order:2}}
+.alt .chips span{background:#fff}
+.duo-foto img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 24px}
+.chips span{background:var(--grijs);border-radius:999px;padding:6px 14px;font-size:15px;font-weight:700;color:var(--tekst)}
+.vinkjes{list-style:none;display:grid;gap:8px;margin-top:18px}
+.vinkjes li{display:flex;gap:10px;align-items:flex-start}
+.vinkjes svg{flex:none;width:20px;height:20px;color:var(--karamel);margin-top:4px}
+
+/* zo werkt het */
+.stappen{display:grid;gap:14px;counter-reset:stap}
+@media(min-width:860px){.stappen{grid-template-columns:repeat(3,1fr);gap:24px}}
+.stap{background:var(--grijs);border-radius:var(--r);padding:22px 22px 20px;display:flex;gap:16px;align-items:flex-start}
+.stap::before{counter-increment:stap;content:counter(stap);flex:none;width:38px;height:38px;border-radius:50%;background:var(--merk);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:18px}
+.stap h3{font-size:18px;margin-bottom:2px}
+.stap p{font-size:15.5px;color:var(--zacht)}
+
+/* over */
+.over{display:grid;gap:28px;align-items:start}
+@media(min-width:900px){.over{grid-template-columns:1.1fr 1fr;gap:56px}}
+.over p+p{margin-top:12px}
+.feiten{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+.feit{background:#fff;border-radius:12px;padding:14px 16px}
+.feit b{display:block;color:var(--merk);font-size:17px;font-weight:800;margin-bottom:2px}
+.feit span{font-size:14.5px;line-height:1.45;display:block;color:var(--zacht)}
+.markten{background:#fff;border-radius:var(--r);padding:24px 24px 18px}
+.markten h3{font-size:19px;margin-bottom:10px}
+.markten ul{list-style:none}
+.markten li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--lijn);font-size:16px}
+.markten li span{color:var(--zacht);white-space:nowrap}
+.markten small{display:block;margin-top:10px;color:var(--zacht);font-size:14px}
+
+/* contact */
+.contact{display:grid;gap:22px}
+@media(min-width:960px){.contact{grid-template-columns:1fr 1.5fr;gap:28px;align-items:start}}
+.kaart-merk{background:var(--merk);color:#fff;border-radius:var(--r);padding:28px 26px}
+.kaart-merk h3{color:#fff;font-size:24px;margin-bottom:8px}
+.kaart-merk p{color:#f1dcc6;margin-bottom:18px}
+.regel{display:flex;gap:14px;align-items:flex-start;padding:8px 0;font-size:16.5px}
+.regel svg{width:20px;height:20px;flex:none;margin-top:3px}
+.regel a{text-decoration:none;font-weight:700;overflow-wrap:anywhere}
+.regel a:hover{text-decoration:underline}
+.kaart-merk .knoppen{margin-top:18px}
+.formulier{background:var(--grijs);border-radius:18px;padding:28px 24px}
+@media(min-width:900px){.formulier{padding:34px 36px}}
+.formulier h3{font-size:24px;margin-bottom:6px}
+.formulier>p{color:var(--zacht);margin-bottom:18px}
+.velden{display:grid;gap:14px}
+.twee{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.veld label{display:block;font-size:15px;font-weight:700;margin-bottom:5px}
+.veld input,.veld select,.veld textarea{width:100%;font:600 16px/1.4 'Nunito Sans',sans-serif;color:var(--tekst);background:#fff;border:1.5px solid var(--lijn);border-radius:12px;padding:12px 14px;-webkit-appearance:none;appearance:none}
+.veld textarea{min-height:100px;resize:vertical}
+.veld input:focus,.veld select:focus,.veld textarea:focus{outline:none;border-color:var(--karamel);box-shadow:0 0 0 3px rgba(202,112,2,.18)}
+.velden .btn{width:100%}
+
+/* footer */
+footer{background:var(--grijs);border-top:1px solid var(--lijn);padding:40px 0 22px;font-size:15.5px;color:var(--zacht)}
+.f-grid{display:grid;gap:26px}
+@media(min-width:860px){.f-grid{grid-template-columns:1.4fr 1fr 1fr}}
+@media(max-width:859px){.f-grid{grid-template-columns:1fr 1fr;gap:24px 16px}.f-grid>:first-child{grid-column:1/-1}}
+.f-logo{height:64px;width:auto;margin-bottom:10px}
+footer h4{font-size:15px;margin-bottom:10px}
+footer a{text-decoration:none}
+footer a:hover{color:var(--karamel)}
+.f-links a,.f-links span{display:block;padding:2px 0;overflow-wrap:anywhere}
+.f-onder{margin-top:30px;padding-top:16px;border-top:1px solid var(--lijn);font-size:13.5px;display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="Martens Stroopwafels, naar boven"><img src="img/0035b26199e8.png" alt="Martens Stroopwafels"></a>
+    <ul class="menu">
+      <li><a href="#op-locatie">Op locatie</a></li>
+      <li><a href="#kerstpakketjes">Kerstpakketjes</a></li>
+      <li><a href="#werkwijze">Zo werkt het</a></li>
+      <li><a href="#over-ons">Over ons</a></li>
+    </ul>
+    <div class="nav-rechts">
+      <a class="btn" href="#contact">Aanvraag doen</a>
+      <button class="hamburger" aria-label="Menu" aria-expanded="false" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="mobiel-menu" id="mobielMenu">
+    <a href="#op-locatie">Op locatie</a>
+    <a href="#kerstpakketjes">Kerstpakketjes</a>
+    <a href="#werkwijze">Zo werkt het</a>
+    <a href="#over-ons">Over ons</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <img src="img/4d3dc8bf76a1.jpg" alt="Een stapel stroopwafels en een bakje kruimels met het Martens Stroopwafels-kaartje">
+  <div class="wrap">
+    <div class="hero-tekst">
+      <h1>Verse, warme stroopwafels op locatie</h1>
+      <p>Vers uit het ijzer op je markt, feest of evenement.<span class="d-only"> En ook buiten de markt te bestellen, bijvoorbeeld als kerstpakketje voor je medewerkers of klanten.</span></p>
+      <div class="knoppen">
+        <a class="btn btn--licht" href="#contact">Aanvraag doen</a>
+        <a class="btn btn--rand" href="https://wa.me/31650277946" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+      <div class="badges">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Altijd vers uit het ijzer</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Markten, feesten en evenementen</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Vanuit Made</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="op-locatie">
+  <div class="wrap duo">
+    <div class="duo-foto"><img src="img/5ed1563815ce.jpg" alt="Stroopwafels en bakjes kruimels met het Martens-logo in de kraam" loading="lazy"></div>
+    <div>
+      <h2>Stroopwafels op locatie</h2>
+      <p style="margin-top:14px">We bakken de stroopwafels ter plekke, zodat ze warm en vers bij je gasten komen. Met liefde bereid en altijd vers uit het ijzer.</p>
+      <p>Een traktatie voor je markt, evenement of feest. Ook buiten de markt zijn onze stroopwafels te bestellen.</p>
+      <div class="chips"><span>Markten</span><span>Evenementen</span><span>Feesten</span><span>Bestellen</span></div>
+      <div class="knoppen">
+        <a class="btn" href="#contact">Aanvraag doen</a>
+        <a class="btn btn--lijn" href="https://wa.me/31650277946" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="kerstpakketjes">
+  <div class="wrap duo omgekeerd">
+    <div class="duo-foto"><img src="img/8b06d7a55c37.jpg" alt="Kerstpakketjes met stroopwafels in folie en gouden lint" loading="lazy"></div>
+    <div>
+      <h2>Kerstpakketjes met stroopwafels</h2>
+      <p style="margin-top:14px">Op zoek naar een leuk en origineel kerstgeschenk voor je medewerkers, klanten of relaties? We stellen mooie pakketjes samen, passend bij jouw wensen en budget.</p>
+      <p>Of je nu één pakket nodig hebt of een groter aantal voor je bedrijf: we denken graag met je mee.</p>
+      <div class="chips"><span>Medewerkers</span><span>Klanten</span><span>Relaties</span><span>Verjaardag</span><span>Bedankje</span></div>
+      <div class="knoppen">
+        <a class="btn" href="#contact">Aanvraag doen</a>
+        <a class="btn btn--lijn" href="https://wa.me/31650277946?text=Hoi%2C%20ik%20heb%20een%20vraag%20over%20de%20kerstpakketjes." target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="werkwijze">
+  <div class="wrap">
+    <div class="kop">
+      <h2>Zo werkt het</h2>
+    </div>
+    <div class="stappen">
+      <div class="stap"><div><h3>Stuur een bericht</h3><p>Laat weten wat je zoekt: stroopwafels op je feest of evenement, of pakketjes.</p></div></div>
+      <div class="stap"><div><h3>We denken met je mee</h3><p>We stemmen samen af wat past bij jouw wensen en budget.</p></div></div>
+      <div class="stap"><div><h3>Genieten</h3><p>Verse, warme stroopwafels voor je gasten, of pakketjes klaar om weg te geven.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="over-ons">
+  <div class="wrap over">
+    <div>
+      <h2>Over Martens Stroopwafels</h2>
+      <p style="margin-top:14px">Martens Stroopwafels is een nieuw bedrijf uit Made. We bakken de lekkerste, verse warme stroopwafels op locatie, met liefde bereid en altijd vers uit het ijzer.</p>
+      <p>Je vindt ons op markten en evenementen in de regio. En ook buiten de markt zijn onze stroopwafels te bestellen.</p>
+      <div class="feiten">
+        <div class="feit"><b>Vers uit het ijzer</b><span>ter plekke gebakken</span></div>
+        <div class="feit"><b>Op locatie</b><span>markten, feesten, evenementen</span></div>
+        <div class="feit"><b>Kerstpakketjes</b><span>passend bij je budget</span></div>
+        <div class="feit"><b>Uit Made</b><span>actief in de regio</span></div>
+      </div>
+    </div>
+    <div class="markten">
+      <h3>Hier stonden we vorige winter</h3>
+      <ul>
+        <li>Winter Fair, Oosterhout <span>22 nov</span></li>
+        <li>Winterfair De Bernardus, Made <span>29 nov</span></li>
+        <li>Kerstmarkt, Zwijndrecht <span>13 dec</span></li>
+        <li>Kerstfair on Foot, Fijnaart <span>14 dec</span></li>
+        <li>Zus &amp; Zo Winterfair, Baarle-Nassau <span>21 dec</span></li>
+      </ul>
+      <small>Ook een markt of evenement? Stuur ons een berichtje.</small>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="kop">
+      <h2>Aanvraag doen</h2>
+      <p>Vertel kort wat je zoekt, dan laten we weten wat er kan. Vrijblijvend.</p>
+    </div>
+    <div class="contact">
+      <div class="kaart-merk">
+        <h3>Liever even appen?</h3>
+        <p>Stuur ons een berichtje en vraag vrijblijvend naar de mogelijkheden.</p>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><a href="https://wa.me/31650277946" target="_blank" rel="noopener">06 50 27 79 46</a></div>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><a href="tel:+31650277946">Bel 06 50 27 79 46</a></div>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:martensstroopwafels@gmail.com">martensstroopwafels@gmail.com</a></div>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Made, op locatie in de regio</span></div>
+        <div class="knoppen"><a class="btn btn--licht" href="https://wa.me/31650277946" target="_blank" rel="noopener">WhatsApp ons</a></div>
+      </div>
+      <form class="formulier" id="aanvraag">
+        <h3>Je aanvraag</h3>
+        <p>Vrijblijvend. Je aanvraag gaat via WhatsApp naar ons toe.</p>
+        <div class="velden">
+          <div class="twee">
+            <div class="veld"><label for="f-naam">Naam</label><input id="f-naam" name="naam" autocomplete="name" required></div>
+            <div class="veld"><label for="f-datum">Datum</label><input id="f-datum" name="datum" placeholder="Bijv. 20 juni"></div>
+          </div>
+          <div class="twee">
+            <div class="veld"><label for="f-soort">Wat zoek je?</label>
+              <select id="f-soort" name="soort"><option>Op locatie</option><option>Kerstpakketjes</option><option>Bestellen</option></select>
+            </div>
+            <div class="veld"><label for="f-aantal">Aantal</label><input id="f-aantal" name="aantal" inputmode="numeric" placeholder="Gasten of pakketjes"></div>
+          </div>
+          <div class="veld"><label for="f-bericht">Bericht</label><textarea id="f-bericht" name="bericht" placeholder="Soort feest of evenement, plek, wensen..."></textarea></div>
+          <button class="btn" type="submit">Aanvraag doen</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <img class="f-logo" src="img/0035b26199e8.png" alt="Martens Stroopwafels">
+        <p>Verse, warme stroopwafels op locatie. Met liefde bereid en altijd vers uit het ijzer.</p>
+      </div>
+      <div class="f-links">
+        <h4>Menu</h4>
+        <a href="#op-locatie">Op locatie</a>
+        <a href="#kerstpakketjes">Kerstpakketjes</a>
+        <a href="#werkwijze">Zo werkt het</a>
+        <a href="#over-ons">Over ons</a>
+      </div>
+      <div class="f-links">
+        <h4>Contact</h4>
+        <a href="https://wa.me/31650277946" target="_blank" rel="noopener">06 50 27 79 46</a>
+        <a href="https://www.facebook.com/p/Martens-Stroopwafels-61580825317443/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/martens.stroopwafels/" target="_blank" rel="noopener">Instagram</a>
+        <span>Made</span>
+      </div>
+    </div>
+    <div class="f-onder"><span>© Martens Stroopwafels</span><span>Voorbeeldontwerp</span></div>
+  </div>
+</footer>
+
+<script>
+  const hb = document.getElementById('hamburger'), mm = document.getElementById('mobielMenu');
+  hb.addEventListener('click', () => { const open = mm.classList.toggle('open'); hb.setAttribute('aria-expanded', open); });
+  mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { mm.classList.remove('open'); hb.setAttribute('aria-expanded', false); }));
+
+  // Aanvraag: opent WhatsApp met de ingevulde gegevens
+  document.getElementById('aanvraag').addEventListener('submit', e => {
+    e.preventDefault();
+    const d = Object.fromEntries(new FormData(e.target));
+    const tekst = `Hoi Martens Stroopwafels, ik wil graag een aanvraag doen.\nNaam: ${d.naam}\nDatum: ${d.datum}\nWat: ${d.soort}\nAantal: ${d.aantal}\n${d.bericht}`;
+    window.open('https://wa.me/31650277946?text=' + encodeURIComponent(tekst), '_blank');
+  });
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5d1c7123fa8948b7a1e419db9d6f201a"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
