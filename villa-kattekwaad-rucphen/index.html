@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://webjelle.github.io/mockups2/villa-kattekwaad-rucphen/">
+<meta property="og:title" content="Villa Kattekwaad | Kinderfeestjes in Rucphen">
+<meta property="og:description" content="Kinderfeestjes voor kinderen van 4 tot 12 jaar in Rucphen, aan de rand van bos Visdonk. Knutselfeestje of themafeestje, binnen en buiten. € 20 per kind, met wafel, eten en onbeperkt drinken.">
+<meta property="og:image" content="https://webjelle.github.io/mockups2/villa-kattekwaad-rucphen/og.jpg">
+<meta property="og:image:secure_url" content="https://webjelle.github.io/mockups2/villa-kattekwaad-rucphen/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Villa Kattekwaad | Kinderfeestjes in Rucphen</title>
+<meta name="description" content="Kinderfeestjes voor kinderen van 4 tot 12 jaar in Rucphen, aan de rand van bos Visdonk. Knutselfeestje of themafeestje, binnen en buiten. € 20 per kind, met wafel, eten en onbeperkt drinken.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wit:#fff;
+  --grijs:#f6f4ee;
+  --merk:#d0202a;      /* rood van de naam op de huidige site (#ff0000), iets dieper voor leesbaarheid */
+  --merk-donker:#a9151e;
+  --accent:#f6e35a;    /* geel van de huidige site (#F7FA8D) en de muren van de feestruimte */
+  --donker:#3a0c10;    /* donkere tint van het rood (banner) */
+  --tekst:#2a2223;
+  --zacht:#675b5c;
+  --lijn:#ebe5da;
+  --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{font-family:'Nunito',system-ui,sans-serif;font-size:17px;line-height:1.65;color:var(--tekst);background:var(--wit);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:48px 0}
+@media(min-width:960px){section{padding:64px 0}}
+.alt{background:var(--grijs)}
+h1,h2,h3,h4{color:var(--merk);font-family:'Baloo 2',system-ui,sans-serif;font-weight:800;line-height:1.2}
+h2{font-size:28px}
+@media(min-width:960px){h2{font-size:36px}}
+h3{font-size:20px}
+.kop{max-width:680px;margin-bottom:28px}
+.kop p{margin-top:8px;color:var(--zacht)}
+
+/* knoppen */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:800 16px/1 'Nunito',sans-serif;text-decoration:none;padding:15px 24px;border-radius:999px;border:2px solid var(--merk);background:var(--merk);color:#fff;transition:background .2s,border-color .2s,color .2s;cursor:pointer;white-space:nowrap}
+.btn:hover{background:var(--merk-donker);border-color:var(--merk-donker)}
+.btn--geel{background:var(--accent);border-color:var(--accent);color:var(--tekst)}
+.btn--geel:hover{background:#fbec82;border-color:#fbec82;color:var(--tekst)}
+.btn--licht{background:#fff;border-color:#fff;color:var(--merk)}
+.btn--licht:hover{background:var(--grijs);border-color:var(--grijs);color:var(--merk-donker)}
+.btn--rand{background:transparent;color:#fff;border-color:rgba(255,255,255,.85)}
+.btn--rand:hover{background:#fff;color:var(--merk);border-color:#fff}
+.btn svg{width:19px;height:19px;flex:none}
+.knoppen{display:flex;flex-wrap:wrap;gap:12px}
+
+/* header */
+.nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--lijn)}
+.nav .wrap{height:60px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.logo{font-family:'Baloo 2',sans-serif;font-weight:800;color:var(--merk);font-size:25px;line-height:1;text-decoration:none;letter-spacing:-.01em;white-space:nowrap}
+.menu{display:none;list-style:none;gap:30px}
+.menu a{text-decoration:none;font-size:17px;font-weight:800;color:var(--tekst)}
+.menu a:hover{color:var(--merk)}
+.nav-rechts{display:flex;align-items:center;gap:4px}
+.nav .btn{padding:11px 15px;font-size:15px}
+.nav .btn .lang{display:none}
+.hamburger{width:40px;height:42px;border:0;background:none;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;cursor:pointer}
+.hamburger span{width:22px;height:2px;background:var(--merk);border-radius:2px}
+.mobiel-menu{display:none;border-top:1px solid var(--lijn);background:#fff}
+.mobiel-menu.open{display:block}
+.mobiel-menu a{display:block;padding:14px 20px;text-decoration:none;font-weight:800;color:var(--tekst);border-bottom:1px solid var(--lijn)}
+@media(max-width:370px){.logo{font-size:22px}}
+@media(min-width:960px){
+  .nav .wrap{height:68px}
+  .logo{font-size:32px}
+  .menu{display:flex}
+  .hamburger,.mobiel-menu,.mobiel-menu.open{display:none}
+  .nav .btn{padding:13px 22px;font-size:16px}
+  .nav .btn .lang{display:inline}
+  .nav .btn .kort{display:none}
+}
+
+/* banner */
+.hero{position:relative;padding:0;display:flex;align-items:center;min-height:min(80vh,620px);color:#fff;overflow:hidden;background:var(--donker)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(58,12,16,.9) 0%,rgba(58,12,16,.74) 38%,rgba(58,12,16,.18) 70%,rgba(58,12,16,0) 100%)}
+.hero .wrap{position:relative;z-index:1;display:flex;align-items:flex-end;justify-content:space-between;gap:40px}
+.hero-tekst{max-width:560px}
+.hero h1{color:#fff;font-size:50px;margin-bottom:14px;letter-spacing:-.01em}
+.hero p{font-size:19px;margin-bottom:26px;color:#fbecec}
+.hero-review{max-width:280px;background:rgba(255,255,255,.96);color:var(--tekst);border-radius:var(--r);padding:18px 20px;font-size:15.5px;line-height:1.5;box-shadow:0 14px 40px rgba(0,0,0,.3);border-top:5px solid var(--accent)}
+.hero-review b{display:block;font-family:'Baloo 2',sans-serif;color:var(--merk);font-size:30px;line-height:1.1;margin-bottom:4px}
+.hero-review span{color:var(--zacht)}
+@media(max-width:1023px){.hero-review{display:none}}
+@media(max-width:719px){
+  .hero{display:block;padding:0;min-height:0}
+  .hero>img{height:86%;object-position:30% 50%;filter:brightness(1.06) saturate(1.05)}
+  .hero::after{background:linear-gradient(180deg,rgba(58,12,16,0) 0%,rgba(58,12,16,0) 36%,rgba(58,12,16,.72) 60%,var(--donker) 86%)}
+  .hero .wrap{display:block;padding-top:74vw;padding-bottom:28px}
+  .hero h1{font-size:29px;margin-bottom:8px}
+  .hero p{font-size:16px;line-height:1.55;margin-bottom:18px}
+  .hero .btn{padding:13px 18px;font-size:15px}
+  .hero .knoppen{gap:10px}
+  .hero-review,.d-only{display:none}
+}
+
+/* twee kolommen */
+.duo{display:grid;gap:28px;align-items:center}
+@media(min-width:900px){.duo{grid-template-columns:1fr 1fr;gap:56px}.duo.omgekeerd>:first-child{order:2}}
+.duo p+p{margin-top:12px}
+.foto1 img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
+
+/* zo gaat het: 3 stappen */
+.stappen{display:grid;gap:14px;counter-reset:stap}
+@media(min-width:760px){.stappen{grid-template-columns:repeat(3,1fr);gap:22px}}
+.stap{background:#fff;border-radius:16px;padding:22px 22px 20px;border:1px solid var(--lijn);position:relative}
+.stap .tijd{display:inline-block;background:var(--accent);color:var(--tekst);font-weight:800;font-size:14px;border-radius:999px;padding:3px 12px;margin-bottom:10px}
+.stap h3{margin-bottom:4px}
+.stap p{font-size:16px;color:var(--zacht)}
+@media(max-width:759px){
+  .stap{display:grid;grid-template-columns:auto 1fr;gap:0 14px;align-items:start;padding:16px 18px}
+  .stap .tijd{grid-row:span 2;margin:3px 0 0;font-size:13px;min-width:74px;text-align:center}
+  .stap h3{font-size:18px}
+  .stap p{font-size:15.5px}
+}
+
+/* prijskaart in merkkleur */
+.prijs-blok{margin-top:22px;background:var(--merk);color:#fff;border-radius:18px;padding:24px 24px 22px;display:grid;gap:16px}
+@media(min-width:860px){.prijs-blok{grid-template-columns:auto 1fr auto;align-items:center;gap:34px;padding:26px 32px}}
+.prijs-groot{font-family:'Baloo 2',sans-serif;font-weight:800;font-size:46px;line-height:1}
+.prijs-groot small{display:block;font-family:'Nunito',sans-serif;font-size:15px;font-weight:700;color:#ffd9da;margin-top:4px}
+.vinkjes{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 18px}
+.vinkjes li{position:relative;padding-left:24px;font-size:15.5px;line-height:1.45;font-weight:600}
+.vinkjes li::before{content:"";position:absolute;left:2px;top:4px;width:12px;height:7px;border-left:2.5px solid var(--accent);border-bottom:2.5px solid var(--accent);transform:rotate(-45deg)}
+@media(max-width:420px){.vinkjes{grid-template-columns:1fr}}
+
+/* thema-kaarten */
+.themas{display:grid;gap:18px}
+@media(min-width:760px){.themas{grid-template-columns:repeat(3,1fr);gap:22px}}
+.thema{background:#fff;border:1px solid var(--lijn);border-radius:16px;padding:20px 22px;border-top:5px solid var(--accent)}
+.alt .thema{border-color:#fff;border-top-color:var(--accent)}
+.thema h3{margin-bottom:4px;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.thema p{font-size:16px;color:var(--zacht)}
+.tag{font-family:'Nunito',sans-serif;font-size:12.5px;font-weight:800;color:#2f6b34;background:#e6f2e3;border-radius:999px;padding:2px 10px;white-space:nowrap}
+.tag.binnen{color:var(--merk-donker);background:#fbe5e6}
+.thema-knutsel{background:var(--merk);border-color:var(--merk);border-top-color:var(--accent);color:#fff}
+.alt .thema-knutsel{border-color:var(--merk);border-top-color:var(--accent)}
+.thema-knutsel h3{color:#fff}
+.thema-knutsel p{color:#ffe1e2}
+.thema-knutsel .tag{color:var(--tekst);background:var(--accent)}
+@media(max-width:759px){
+  .themas.alle{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .themas.alle .thema{padding:14px 14px 13px}
+  .themas.alle .thema-knutsel{grid-column:1/-1}
+  .themas.alle h3{font-size:17px;display:block;margin-bottom:4px}
+  .themas.alle .tag{display:inline-block;margin-top:2px}
+  .themas.alle p{font-size:14.5px;line-height:1.5}
+}
+
+/* swipen op mobiel (desktop blijft een grid) */
+.stipjes{display:none}
+@media(max-width:719px){
+  .wrap .swipe{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:2px 20px 6px;scroll-padding:0 20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .swipe::-webkit-scrollbar{display:none}
+  .swipe>*{flex:0 0 84%;scroll-snap-align:start}
+  .stipjes{display:flex;justify-content:center;gap:7px;margin-top:14px}
+  .stipjes span{width:7px;height:7px;border-radius:50%;background:var(--lijn);transition:background .2s,width .2s}
+  .stipjes span.aan{width:20px;border-radius:4px;background:var(--merk)}
+  .wrap .galerij.swipe{margin-top:24px}
+}
+
+/* galerij */
+.galerij{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:28px}
+.galerij img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px}
+@media(max-width:719px){.galerij img{aspect-ratio:4/3}}
+
+/* feitenkaartjes */
+.feiten{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+.feit{background:var(--grijs);border-radius:12px;padding:14px 16px;border-left:4px solid var(--accent)}
+.alt .feit{background:#fff}
+.feit b{display:block;color:var(--merk);font-size:16.5px;font-weight:800;margin-bottom:2px;line-height:1.35}
+.feit span{font-size:14.5px;line-height:1.45;display:block;color:var(--zacht)}
+
+/* goed om te weten */
+.weten{display:grid;gap:14px}
+@media(min-width:760px){.weten{grid-template-columns:repeat(2,1fr);gap:18px}}
+@media(min-width:1000px){.weten{grid-template-columns:repeat(4,1fr)}}
+.weet{background:var(--grijs);border-radius:14px;padding:18px 20px}
+.alt .weet{background:#fff}
+.weet h3{font-size:18px;margin-bottom:4px}
+.weet p{font-size:15.5px;color:var(--zacht);line-height:1.55}
+@media(max-width:759px){.weten{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.weet{padding:14px 14px}.weet h3{font-size:16.5px}.weet p{font-size:14.5px}}
+
+/* prijslijst */
+.prijslijst{list-style:none;background:#fff;border:1px solid var(--lijn);border-radius:16px;padding:8px 22px}
+.alt .prijslijst{border-color:#fff}
+.prijslijst li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--lijn);font-size:16.5px}
+.prijslijst li:last-child{border-bottom:0}
+.prijslijst li small{display:block;color:var(--zacht);font-size:14px;line-height:1.4}
+.prijslijst li b{color:var(--merk);white-space:nowrap;font-weight:800}
+
+/* contact */
+.contact{display:grid;gap:22px}
+@media(min-width:960px){.contact{grid-template-columns:1fr 1.4fr;gap:28px;align-items:start}}
+.kaart-merk{background:var(--merk);color:#fff;border-radius:var(--r);padding:28px 26px}
+.kaart-merk h3{color:#fff;font-size:24px;margin-bottom:8px}
+.tijden{background:rgba(255,255,255,.13);border-radius:12px;padding:12px 16px;margin-bottom:12px;font-size:16px;line-height:1.5}
+.tijden b{display:block;font-size:17px}
+.regel{display:flex;gap:14px;align-items:flex-start;padding:7px 0;font-size:16.5px}
+.regel svg{width:20px;height:20px;flex:none;margin-top:3px;color:var(--accent)}
+.regel a{text-decoration:none;font-weight:800}
+.regel a:hover{text-decoration:underline}
+.regel small{display:block;font-size:14.5px;color:#ffe1e2;font-weight:400}
+.kaart-merk .knoppen{margin-top:16px}
+.formulier{background:#fff;border-radius:18px;padding:28px 24px;border:1px solid var(--lijn)}
+@media(min-width:900px){.formulier{padding:34px 36px}}
+.formulier h3{font-size:24px;margin-bottom:6px}
+.formulier>p{color:var(--zacht);margin-bottom:18px}
+.velden{display:grid;gap:14px}
+.twee{display:grid;gap:14px}
+@media(min-width:340px){.twee{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+.veld label{display:block;font-size:15px;font-weight:800;color:var(--tekst);margin-bottom:5px}
+.veld input,.veld select,.veld textarea{width:100%;font:600 16px/1.4 'Nunito',sans-serif;color:var(--tekst);background:#fff;border:1.5px solid var(--lijn);border-radius:12px;padding:12px 14px;-webkit-appearance:none;appearance:none}
+.veld textarea{min-height:90px;resize:vertical}
+.veld input:focus,.veld select:focus,.veld textarea:focus{outline:none;border-color:var(--merk);box-shadow:0 0 0 3px rgba(208,32,42,.14)}
+.velden .btn{width:100%}
+.klein{font-size:14px;color:var(--zacht);text-align:center}
+
+/* doorklikken naar een subpagina */
+.verder{display:inline-flex;align-items:center;gap:8px;margin-top:24px;font-weight:800;font-size:16.5px;color:var(--merk);text-decoration:none;border-bottom:2px solid var(--accent);padding-bottom:3px}
+.verder:hover{color:var(--merk-donker);border-color:var(--merk)}
+.verder svg{width:17px;height:17px;transition:transform .2s}
+.verder:hover svg{transform:translateX(3px)}
+.menu a[aria-current]{color:var(--merk);box-shadow:inset 0 -2px 0 var(--accent)}
+.mobiel-menu a[aria-current]{color:var(--merk);background:var(--grijs)}
+
+/* paginakop (subpagina): op desktop tekst links, foto rechts */
+.paginakop{position:relative;padding:0;color:#fff;overflow:hidden;background:var(--donker)}
+.paginakop>img{position:absolute;top:0;right:0;width:56%;height:100%;object-fit:cover;object-position:50% 60%}
+.paginakop::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--donker) 0%,var(--donker) 42%,rgba(58,12,16,.5) 50%,rgba(58,12,16,0) 62%)}
+.paginakop .wrap{position:relative;z-index:1;min-height:380px;display:flex;flex-direction:column;justify-content:center;padding-top:52px;padding-bottom:52px}
+.paginakop h1{color:#fff;font-size:44px;max-width:520px;margin-bottom:12px}
+.paginakop p{max-width:470px;font-size:18px;color:#fbecec;margin-bottom:24px}
+@media(max-width:719px){
+  .paginakop>img{width:100%;height:72%}
+  .paginakop::after{background:linear-gradient(180deg,rgba(58,12,16,0) 0%,rgba(58,12,16,0) 34%,rgba(58,12,16,.75) 56%,var(--donker) 72%)}
+  .paginakop .wrap{min-height:0;display:block;padding-top:54vw;padding-bottom:26px}
+  .paginakop h1{font-size:28px;margin-bottom:8px}
+  .paginakop p{font-size:15.5px;line-height:1.55;margin-bottom:16px}
+  .paginakop .btn{padding:13px 18px;font-size:15px}
+}
+.lijst{list-style:none;display:grid;gap:7px;margin:12px 0 4px}
+.lijst li{position:relative;padding-left:22px;font-size:16px}
+.lijst li::before{content:"";position:absolute;left:3px;top:10px;width:7px;height:7px;border-radius:50%;background:var(--merk)}
+
+/* footer */
+footer{background:var(--wit);border-top:1px solid var(--lijn);padding:40px 0 22px;font-size:15.5px;color:var(--zacht)}
+.f-grid{display:grid;gap:26px}
+@media(min-width:860px){.f-grid{grid-template-columns:1.4fr 1fr 1fr}}
+@media(max-width:859px){.f-grid{grid-template-columns:1fr 1fr;gap:24px 16px}.f-grid>:first-child{grid-column:1/-1}}
+.f-logo{display:inline-block;margin-bottom:8px;font-size:30px}
+footer h4{font-family:'Nunito',sans-serif;font-weight:800;font-size:15px;margin-bottom:10px;color:var(--tekst)}
+footer a{text-decoration:none}
+footer a:hover{color:var(--merk)}
+.f-links a,.f-links span{display:block;padding:2px 0}
+.f-onder{margin-top:30px;padding-top:16px;border-top:1px solid var(--lijn);font-size:13.5px;display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="./" aria-current="page" class="logo" aria-label="Villa Kattekwaad, naar de homepage">Villa Kattekwaad</a>
+    <ul class="menu">
+      <li><a href="feestjes/">Thema's &amp; prijzen</a></li>
+    </ul>
+    <div class="nav-rechts">
+      <a class="btn" href="#contact"><span class="kort">Aanvragen</span><span class="lang">Feestje aanvragen</span></a>
+      <button class="hamburger" aria-label="Menu" aria-expanded="false" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="mobiel-menu" id="mobielMenu">
+    <a href="./" aria-current="page">Home</a>
+    <a href="feestjes/">Thema's &amp; prijzen</a>
+    <a href="#contact">Feestje aanvragen</a>
+  </nav>
+</header>
+
+<main id="top">
+<!-- inhoud -->
+<section class="hero">
+  <img src="img/8347092ef00c.jpg" alt="De feestruimte van Villa Kattekwaad met lange tafels, gele muren en een vrolijk koeienschilderij">
+  <div class="wrap">
+    <div class="hero-tekst">
+      <h1>Kinderfeestjes aan de rand van het bos</h1>
+      <p>Voor kinderen van 4 tot 12 jaar in Rucphen<span class="d-only">. Knutselen, verkleden, schminken en spelletjes, binnen in onze verwarmde feestruimte of buiten in het bos</span>. € 20 per kind, met wafel, eten en drinken.</p>
+      <div class="knoppen">
+        <a class="btn btn--geel" href="#contact">Feestje aanvragen</a>
+        <a class="btn btn--rand" href="tel:+31620246080">Bel direct</a>
+      </div>
+    </div>
+    <div class="hero-review">
+      <b>98%</b>
+      <span>beveelt Villa Kattekwaad aan op Facebook (22 beoordelingen)</span>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="zo-gaat-het">
+  <div class="wrap">
+    <div class="kop">
+      <h2>Zo ziet een feestje eruit</h2>
+      <p>Ieder feestje duurt 3 uur. Elk spelonderdeel duurt ongeveer een kwartier, dus de kinderen vervelen zich geen moment.</p>
+    </div>
+    <div class="stappen">
+      <div class="stap"><span class="tijd">half uur</span><h3>Wafel en kadootjes</h3><p>We beginnen met een wafel met slagroom en de jarige pakt de kadootjes uit.</p></div>
+      <div class="stap"><span class="tijd">2 uur</span><h3>Het feestje</h3><p>Knutselen of een thema: kleurwerkje, schminken, spelletjes, een quiz en wedstrijden.</p></div>
+      <div class="stap"><span class="tijd">half uur</span><h3>Samen eten</h3><p>Naar keuze frietjes met snacks of pannenkoeken/poffertjes.</p></div>
+    </div>
+    <div class="prijs-blok">
+      <div class="prijs-groot">€ 20 <small>per kind, minimaal 8 kinderen</small></div>
+      <ul class="vinkjes">
+        <li>Wafel met slagroom</li>
+        <li>Onbeperkt drinken</li>
+        <li>2 uur knutselen of thema</li>
+        <li>Frietjes of pannenkoeken</li>
+      </ul>
+      <a class="btn btn--geel" href="#contact">Feestje aanvragen</a>
+    </div>
+  </div>
+</section>
+
+<section id="themas">
+  <div class="wrap">
+    <div class="kop">
+      <h2>Kies je feestje</h2>
+      <p>Een knutselfeestje of een van onze themafeestjes. Veel thema's gaan het bos in.</p>
+    </div>
+    <div class="themas swipe">
+      <div class="thema thema-knutsel"><h3>Dromenvanger <span class="tag">knutselen</span></h3><p>Een werkstuk van een ijzeren ring, wol, kralen en veertjes. In allerlei vrolijke kleuren.</p></div>
+      <div class="thema"><h3>Piraten <span class="tag">bos</span></h3><p>Een spannende tocht door het bos met opdrachten. Vinden jullie de schat van kapitein Kattekop?</p></div>
+      <div class="thema"><h3>Survival <span class="tag">bos</span></h3><p>Op survivaltocht door het struikgewas. Na afloop maken we nog een houtvuur.</p></div>
+      <div class="thema"><h3>Fotospeurtocht <span class="tag">bos</span></h3><p>De kinderen vinden zelf de weg door het bos met behulp van foto's.</p></div>
+      <div class="thema"><h3>Harry Potter</h3><p>Tal van spannende opdrachten, waaronder een toverdrank maken en het zwarte Harry Pottermagiespel.</p></div>
+      <div class="thema"><h3>Prinsessen en ridders</h3><p>Mooie roze jurken en stoere ridderpakken. Ze wanen zich gelijk in een echt sprookje.</p></div>
+    </div>
+    <a class="verder" href="feestjes/">Bekijk alle thema's en prijzen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</section>
+
+<section class="alt" id="accommodatie">
+  <div class="wrap">
+    <div class="duo">
+      <div class="foto1"><img src="img/58fa7cf3a9ab.jpg" alt="Het gebouw van Villa Kattekwaad met overkapping, gekleurde bankjes en een groot grasveld" loading="lazy"></div>
+      <div>
+        <h2>Binnen en buiten ruimte genoeg</h2>
+        <p style="margin-top:12px">Onze feestruimte is speciaal ingericht om feestjes te geven en te knutselen. Hij is goed geïsoleerd en verwarmd, dus zomer en winter bent u welkom. Buiten is een groot grasveld met plaats genoeg om te spelen, geheel afgeschermd.</p>
+        <p>Voor de ouders is er tijd om te relaxen met een kopje koffie of thee. Volop tijd dus voor een foto of filmpje.</p>
+        <div class="feiten">
+          <div class="feit"><b>3 uur feest</b><span>met eten en onbeperkt drinken</span></div>
+          <div class="feit"><b>Zomer en winter</b><span>verwarmde feestruimte</span></div>
+          <div class="feit"><b>Groot grasveld</b><span>geheel afgeschermd</span></div>
+          <div class="feit"><b>Bos Visdonk</b><span>voor tochten door het bos</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="galerij swipe">
+      <img src="img/e31c47a020a2.jpg" alt="Feestruimte met lange tafel, knutselbakken en discolampen" loading="lazy">
+      <img src="img/e08015af8dca.jpg" alt="Het grasveld met een speelhuisje aan de rand van het bos" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="weten">
+  <div class="wrap">
+    <div class="kop">
+      <h2>Goed om te weten</h2>
+    </div>
+    <div class="weten">
+      <div class="weet"><h3>Wanneer</h3><p>Woensdag-, vrijdag- en zaterdagmiddag van 14:00 tot 17:00 uur. Een andere tijd kan ook, vermeld het bij de aanvraag.</p></div>
+      <div class="weet"><h3>Aankomst</h3><p>De poort van ons terrein gaat 10 minuten voor aanvang open.</p></div>
+      <div class="weet"><h3>Allergie of dieet</h3><p>Heeft uw kind een allergie of dieet? Neem het eten dan zelf mee.</p></div>
+      <div class="weet"><h3>Route</h3><p>De zandweg langs het bos is slecht: zet de navigatie op "alleen verharde wegen".</p></div>
+    </div>
+  </div>
+</section>
+<!-- /inhoud -->
+
+<section class="alt" id="contact">
+  <div class="wrap">
+    <div class="kop">
+      <h2>Feestje aanvragen</h2>
+      <p>Vul de datum en uw wensen in en stuur het ons via WhatsApp. Bellen of mailen kan natuurlijk ook.</p>
+    </div>
+    <div class="contact">
+      <div class="kaart-merk">
+        <h3>Villa Kattekwaad</h3>
+        <div class="tijden"><b>Feestjes</b>Woensdag, vrijdag en zaterdag 14:00 - 17:00 uur, andere tijden in overleg</div>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+31620246080">06 20 24 60 80</a></div>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:info@villa-kattekwaad.nl">info@villa-kattekwaad.nl</a></div>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><a href="https://www.google.com/maps/search/?api=1&amp;query=Villa+Kattekwaad+Katteven+5A+Rucphen" target="_blank" rel="noopener">Katteven 5A<br>4715 PC Rucphen<small>Navigatie op "alleen verharde wegen"</small></a></div>
+        <div class="knoppen"><a class="btn btn--licht" href="tel:+31620246080">Bel direct</a><a class="btn btn--rand" href="https://wa.me/31620246080" target="_blank" rel="noopener">WhatsApp</a></div>
+      </div>
+      <form class="formulier" id="aanvraag">
+        <h3>Vraag uw feestje aan</h3>
+        <p>We sturen u zo snel mogelijk een bericht terug om de datum vast te leggen.</p>
+        <div class="velden">
+          <div class="twee">
+            <div class="veld"><label for="f-naam">Uw naam</label><input id="f-naam" name="naam" autocomplete="name" required></div>
+            <div class="veld"><label for="f-kind">Naam jarige</label><input id="f-kind" name="kind"></div>
+          </div>
+          <div class="twee">
+            <div class="veld"><label for="f-leeftijd">Leeftijd</label><input id="f-leeftijd" name="leeftijd" inputmode="numeric" placeholder="bijv. 7"></div>
+            <div class="veld"><label for="f-aantal">Aantal kinderen</label><input id="f-aantal" name="aantal" inputmode="numeric" placeholder="min. 8"></div>
+          </div>
+          <div class="veld"><label for="f-feest">Feestje</label>
+            <select id="f-feest" name="feest">
+              <option>Nog niet zeker</option><option>Knutselfeestje: Dromenvanger</option><option>Frozen</option><option>Boerderij</option><option>Prinsessen en ridders / unicorn</option><option>Fotospeurtocht</option><option>Piraten</option><option>Harry Potter</option><option>Disco</option><option>Survival</option><option>Politie</option><option>Dino</option><option>Lilo en Stitch</option><option>Supermario</option><option>Star Wars</option><option>Pokemon</option><option>Spiderman</option><option>Nachtwacht</option>
+            </select>
+          </div>
+          <div class="twee">
+            <div class="veld"><label for="f-datum">Gewenste datum</label><input id="f-datum" name="datum" placeholder="bijv. za 14 maart"></div>
+            <div class="veld"><label for="f-tijd">Tijd</label><input id="f-tijd" name="tijd" placeholder="14:00 - 17:00"></div>
+          </div>
+          <div class="veld"><label for="f-eten">Eten</label><select id="f-eten" name="eten"><option>Frietjes met snacks</option><option>Pannenkoeken/poffertjes</option></select></div>
+          <div class="veld"><label for="f-bericht">Vragen of wensen</label><textarea id="f-bericht" name="bericht" placeholder="bijv. een andere tijd of een allergie"></textarea></div>
+          <button class="btn" type="submit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>Aanvraag sturen via WhatsApp</button>
+          <p class="klein">Afrekenen gaat contant tijdens het feestje.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <a class="logo f-logo" href="./" aria-current="page">Villa Kattekwaad</a>
+        <p>Kinderfeestjes voor kinderen van 4 tot 12 jaar in Rucphen, aan de rand van bos Visdonk. Knutselen, thema's, binnen en buiten.</p>
+      </div>
+      <div class="f-links">
+        <h4>Menu</h4>
+        <a href="./" aria-current="page">Home</a>
+        <a href="feestjes/">Thema's &amp; prijzen</a>
+        <a href="#contact">Feestje aanvragen</a>
+      </div>
+      <div class="f-links">
+        <h4>Contact</h4>
+        <a href="tel:+31620246080">06 20 24 60 80</a>
+        <a href="mailto:info@villa-kattekwaad.nl">info@villa-kattekwaad.nl</a>
+        <span>Katteven 5A, Rucphen</span>
+        <a href="https://www.facebook.com/VillaKattekwaad/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+    <div class="f-onder"><span>© Villa Kattekwaad</span><span>Voorbeeldontwerp</span></div>
+  </div>
+</footer>
+
+<script>
+  const hb = document.getElementById('hamburger'), mm = document.getElementById('mobielMenu');
+  hb.addEventListener('click', () => { const open = mm.classList.toggle('open'); hb.setAttribute('aria-expanded', open); });
+  mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { mm.classList.remove('open'); hb.setAttribute('aria-expanded', false); }));
+
+  // Swipe-rijen op mobiel: stipjes eronder die meelopen
+  document.querySelectorAll('.swipe').forEach(rij => {
+    const kids = [...rij.children], dots = document.createElement('div');
+    dots.className = 'stipjes';
+    dots.innerHTML = kids.map(() => '<span></span>').join('');
+    rij.after(dots);
+    const zet = () => {
+      const eind = rij.scrollLeft >= rij.scrollWidth - rij.clientWidth - 4;
+      const i = eind ? kids.length - 1 : Math.round(rij.scrollLeft / (kids[1] ? kids[1].offsetLeft - kids[0].offsetLeft : 1));
+      [...dots.children].forEach((d, j) => d.classList.toggle('aan', j === Math.min(i, kids.length - 1)));
+    };
+    rij.addEventListener('scroll', zet, {passive: true});
+    zet();
+  });
+
+  // Aanvraag: opent WhatsApp met de ingevulde gegevens (geen boekingssysteem)
+  document.getElementById('aanvraag').addEventListener('submit', e => {
+    e.preventDefault();
+    const d = Object.fromEntries(new FormData(e.target));
+    const regels = [
+      'Hallo, ik wil graag een kinderfeestje aanvragen bij Villa Kattekwaad.',
+      '',
+      'Naam: ' + d.naam,
+      d.kind ? 'Jarige: ' + d.kind + (d.leeftijd ? ' (' + d.leeftijd + ' jaar)' : '') : (d.leeftijd ? 'Leeftijd jarige: ' + d.leeftijd : ''),
+      d.aantal ? 'Aantal kinderen: ' + d.aantal : '',
+      'Feestje: ' + d.feest,
+      d.datum ? 'Gewenste datum: ' + d.datum : '',
+      d.tijd ? 'Tijd: ' + d.tijd : '',
+      'Eten: ' + d.eten,
+      d.bericht ? '\n' + d.bericht : ''
+    ].filter(r => r !== '');
+    window.open('https://wa.me/31620246080?text=' + encodeURIComponent(regels.join('\n')), '_blank', 'noopener');
+  });
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5d1c7123fa8948b7a1e419db9d6f201a"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

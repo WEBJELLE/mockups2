@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://webjelle.github.io/mockups2/sportvisserij-limanda-zevenbergschen-hoek/visdag/">
+<meta property="og:title" content="De all-in visdag | Sportvisserij Limanda">
+<meta property="og:description" content="Wat er bij een visdag met de Limanda inbegrepen is: boot, schipper, hulp bij het vissen, koffie, soep en broodjes. Wintervisserij vanuit Vlissingen en haaienvissen in de zomer.">
+<meta property="og:image" content="https://webjelle.github.io/mockups2/sportvisserij-limanda-zevenbergschen-hoek/og.jpg">
+<meta property="og:image:secure_url" content="https://webjelle.github.io/mockups2/sportvisserij-limanda-zevenbergschen-hoek/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>De all-in visdag | Sportvisserij Limanda</title>
+<meta name="description" content="Wat er bij een visdag met de Limanda inbegrepen is: boot, schipper, hulp bij het vissen, koffie, soep en broodjes. Wintervisserij vanuit Vlissingen en haaienvissen in de zomer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wit:#fff;
+  --grijs:#f1f5f9;
+  --merk:#335f98;      /* blauw van de letters op de omslagfoto */
+  --merk-donker:#24476f;
+  --tekst:#1f2d3d;
+  --zacht:#566577;
+  --lijn:#dde4ec;
+  --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{font-family:'Nunito',system-ui,sans-serif;font-size:17px;line-height:1.65;color:var(--tekst);background:var(--wit);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:48px 0}
+@media(min-width:960px){section{padding:64px 0}}
+.alt{background:var(--grijs)}
+h1,h2,h3,h4{color:var(--merk);font-weight:800;line-height:1.2}
+h2{font-size:28px}
+@media(min-width:960px){h2{font-size:34px}}
+h3{font-size:20px}
+.kop{max-width:680px;margin-bottom:28px}
+.kop p{margin-top:10px;color:var(--zacht)}
+
+/* knoppen */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:800 16px/1 'Nunito',sans-serif;text-decoration:none;padding:15px 24px;border-radius:999px;border:2px solid var(--merk);background:var(--merk);color:#fff;transition:background .2s,border-color .2s,color .2s;cursor:pointer;white-space:nowrap}
+.btn:hover{background:var(--merk-donker);border-color:var(--merk-donker)}
+.btn--licht{background:#fff;border-color:#fff;color:var(--merk)}
+.btn--licht:hover{background:var(--grijs);border-color:var(--grijs);color:var(--merk-donker)}
+.btn--rand{background:transparent;color:#fff;border-color:rgba(255,255,255,.85)}
+.btn--rand:hover{background:#fff;color:var(--merk);border-color:#fff}
+.btn svg{width:18px;height:18px}
+.knoppen{display:flex;flex-wrap:wrap;gap:12px}
+
+/* header */
+.nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--lijn)}
+.nav .wrap{height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.logo small{font-size:11.5px;font-weight:800;letter-spacing:.04em;color:var(--zacht);margin-bottom:3px}
+.logo b{font-size:23px;font-weight:900;color:var(--merk);letter-spacing:-.01em}
+.menu{display:none;list-style:none;gap:30px}
+.menu a{text-decoration:none;font-size:17px;font-weight:700;color:var(--tekst)}
+.menu a:hover,.menu a[aria-current]{color:var(--merk)}
+.nav-rechts{display:flex;align-items:center;gap:6px}
+.nav .btn{padding:11px 16px;font-size:15px;gap:5px}
+.nav .btn .lang{display:none}
+.hamburger{width:42px;height:42px;border:0;background:none;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;cursor:pointer}
+.hamburger span{width:22px;height:2px;background:var(--merk);border-radius:2px}
+.mobiel-menu{display:none;border-top:1px solid var(--lijn);background:#fff}
+.mobiel-menu.open{display:block}
+.mobiel-menu a{display:block;padding:14px 20px;text-decoration:none;font-weight:700;color:var(--tekst);border-bottom:1px solid var(--lijn)}
+@media(min-width:960px){
+  .nav .wrap{height:68px}
+  .logo b{font-size:27px}
+  .menu{display:flex}
+  .hamburger,.mobiel-menu,.mobiel-menu.open{display:none}
+  .nav .btn{padding:13px 22px;font-size:16px}
+  .nav .btn .lang{display:inline}
+}
+
+/* banner */
+.hero{position:relative;padding:0;display:flex;align-items:center;min-height:min(80vh,640px);color:#fff;overflow:hidden;background:#10233a}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 62%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,35,58,.8) 0%,rgba(16,35,58,.55) 40%,rgba(16,35,58,0) 68%)}
+.hero .wrap{position:relative;z-index:1}
+.hero-tekst{max-width:600px}
+.hero h1{color:#fff;font-size:50px;font-weight:900;margin-bottom:16px;letter-spacing:-.01em}
+.hero p{font-size:19px;margin-bottom:26px;color:#eef3f9}
+.hero-review{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,255,.35);font-size:16px;color:#eef3f9;max-width:520px}
+.hero-review .sterren{color:#ffd166;letter-spacing:2px;font-size:15px}
+.hero-review q{display:block;font-style:italic;margin:4px 0 2px}
+.hero-review span{font-size:14.5px;font-weight:700}
+@media(max-width:719px){
+  .hero{display:block;padding:0;min-height:0;background:#10233a}
+  .hero>img{height:74%;object-position:58% 60%;filter:brightness(1.06) saturate(1.05)}
+  .hero::after{background:linear-gradient(180deg,rgba(16,35,58,0) 0%,rgba(16,35,58,0) 44%,rgba(16,35,58,.75) 62%,#10233a 74%)}
+  .hero .wrap{padding-top:78vw;padding-bottom:28px}
+  .hero h1{font-size:28px;margin-bottom:8px}
+  .hero p{font-size:16px;line-height:1.55;margin-bottom:18px}
+  .hero .btn{padding:13px 15px;font-size:14.5px}
+  .hero .knoppen{gap:10px}
+  .hero-review,.d-only{display:none}
+}
+
+/* swipen op mobiel (desktop blijft een grid) */
+.stipjes{display:none}
+@media(max-width:719px){
+  .wrap .swipe{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:2px 20px 6px;scroll-padding:0 20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .swipe::-webkit-scrollbar{display:none}
+  .swipe>*{flex:0 0 84%;scroll-snap-align:start}
+  .stipjes{display:flex;justify-content:center;gap:7px;margin-top:14px}
+  .stipjes span{width:7px;height:7px;border-radius:50%;background:var(--lijn);transition:background .2s,width .2s}
+  .stipjes span.aan{width:20px;border-radius:4px;background:var(--merk)}
+}
+
+/* visdag: 3 kaarten */
+.drie{display:grid;gap:22px}
+@media(min-width:760px){.drie{grid-template-columns:repeat(3,1fr)}}
+.kaart{background:#fff;border:1px solid var(--lijn);border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(20,45,75,.07);display:flex;flex-direction:column}
+.kaart-foto{aspect-ratio:4/3;overflow:hidden}
+.kaart-foto img{width:100%;height:100%;object-fit:cover}
+.kaart-body{padding:20px 22px 22px}
+.kaart-body h3{margin-bottom:6px}
+.kaart-body p{font-size:16px;color:var(--zacht)}
+@media(max-width:759px){
+  .drie.rijen{gap:12px}
+  .rijen .kaart{flex-direction:row;border-radius:14px}
+  .rijen .kaart-foto{flex:0 0 38%;aspect-ratio:auto;min-height:118px}
+  .rijen .kaart-body{padding:12px 14px}
+  .rijen .kaart-body h3{font-size:17.5px;margin-bottom:3px}
+  .rijen .kaart-body p{font-size:14.5px;line-height:1.5}
+}
+.allin{margin-top:26px;background:var(--merk);color:#fff;border-radius:var(--r);padding:24px 26px;display:flex;flex-direction:column;gap:16px}
+.allin h3{color:#fff;font-size:22px;margin-bottom:4px}
+.allin p{color:#e4ecf6;font-size:16.5px}
+@media(min-width:860px){.allin{flex-direction:row;align-items:center;justify-content:space-between;padding:28px 36px}.allin>div{max-width:700px}}
+
+/* verslagen */
+.verslagen{display:grid;gap:20px}
+@media(min-width:760px){.verslagen{grid-template-columns:repeat(3,1fr)}}
+.verslag{background:#fff;border-radius:var(--r);padding:22px 22px 20px;border:1px solid var(--lijn);display:flex;flex-direction:column}
+.verslag time{font-size:14px;font-weight:800;color:var(--zacht);text-transform:uppercase;letter-spacing:.03em}
+.verslag h3{font-size:19px;margin:4px 0 8px}
+.verslag p{font-size:16px;flex:1}
+.vangst{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.vangst span{background:var(--grijs);border-radius:999px;padding:3px 11px;font-size:13.5px;font-weight:700;color:var(--merk)}
+.verder{display:inline-flex;align-items:center;gap:8px;margin-top:24px;font-weight:800;font-size:16.5px;color:var(--merk);text-decoration:none;border-bottom:2px solid var(--merk);padding-bottom:3px}
+.verder:hover{color:var(--merk-donker)}
+.verder svg{width:17px;height:17px;transition:transform .2s}
+.verder:hover svg{transform:translateX(3px)}
+
+/* reviews */
+.score{display:flex;align-items:center;gap:14px;margin-bottom:24px}
+.score strong{font-size:40px;font-weight:900;color:var(--merk);line-height:1}
+.score span{font-size:15.5px;color:var(--zacht);line-height:1.4}
+.score b{color:var(--tekst)}
+.reviews{display:grid;gap:18px}
+@media(min-width:760px){.reviews{grid-template-columns:repeat(3,1fr)}}
+.review{background:#fff;border-radius:var(--r);padding:22px;border:1px solid var(--lijn)}
+.review .sterren{color:#e8a817;letter-spacing:2px;font-size:15px}
+.review p{font-size:16px;margin:6px 0 12px}
+.review span{font-size:14.5px;font-weight:800;color:var(--merk)}
+.review small{display:block;font-size:13.5px;color:var(--zacht);font-weight:600}
+
+/* over ons */
+.duo{display:grid;gap:28px;align-items:center}
+@media(min-width:900px){.duo{grid-template-columns:1fr 1fr;gap:56px}}
+.duo p+p{margin-top:12px}
+.over-fotos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.over-fotos img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px}
+.feiten{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+.feit{background:#fff;border-radius:12px;padding:14px 16px;border:1px solid var(--lijn)}
+.alt .feit{border:0}
+.feit b{display:block;color:var(--merk);font-size:17px;font-weight:800;margin-bottom:2px}
+.feit span{font-size:14.5px;line-height:1.45;display:block;color:var(--zacht)}
+
+/* stappen */
+.stappen{display:grid;gap:14px;counter-reset:stap}
+@media(min-width:760px){.stappen{grid-template-columns:repeat(3,1fr);gap:22px}}
+.stap{background:var(--grijs);border-radius:var(--r);padding:20px 22px;position:relative;padding-left:72px}
+.stap::before{counter-increment:stap;content:counter(stap);position:absolute;left:20px;top:20px;width:36px;height:36px;border-radius:50%;background:var(--merk);color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center}
+.stap h3{font-size:18px;margin-bottom:3px}
+.stap p{font-size:15.5px;color:var(--zacht)}
+.alt .stap{background:#fff}
+
+/* paginakop (banner van een subpagina) */
+.paginakop{position:relative;padding:0;color:#fff;overflow:hidden;background:#10233a}
+.paginakop>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.paginakop::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,35,58,.84) 0%,rgba(16,35,58,.6) 45%,rgba(16,35,58,.1) 78%)}
+.paginakop .wrap{position:relative;z-index:1;min-height:380px;display:flex;flex-direction:column;justify-content:center;padding-top:56px;padding-bottom:56px}
+.paginakop h1{color:#fff;font-size:44px;max-width:640px;margin-bottom:12px;letter-spacing:-.01em}
+.paginakop p{max-width:560px;font-size:18.5px;color:#eef3f9;margin-bottom:24px}
+@media(min-width:720px){.paginakop>img{left:auto;width:58%}.paginakop::after{background:linear-gradient(90deg,#10233a 0%,#10233a 42%,rgba(16,35,58,.0) 62%)}}
+@media(max-width:719px){
+  .paginakop>img{height:72%;filter:brightness(1.06) saturate(1.05)}
+  .paginakop::after{background:linear-gradient(180deg,rgba(16,35,58,0) 0%,rgba(16,35,58,0) 34%,rgba(16,35,58,.75) 56%,#10233a 72%)}
+  .paginakop .wrap{min-height:0;display:block;padding-top:58vw;padding-bottom:26px}
+  .paginakop h1{font-size:27px;margin-bottom:8px}
+  .paginakop p{font-size:15.5px;line-height:1.55;margin-bottom:16px}
+  .paginakop .btn{padding:13px 15px;font-size:14.5px}
+}
+
+/* inbegrepen + seizoenen */
+.vinkjes{list-style:none;display:grid;gap:10px;margin-top:20px}
+@media(min-width:360px){.vinkjes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.vinkjes li{display:flex;gap:10px;align-items:flex-start;font-weight:700;font-size:16px}
+.vinkjes svg{width:20px;height:20px;flex:none;color:var(--merk);margin-top:2px}
+.seizoenen{display:grid;gap:18px}
+@media(min-width:760px){.seizoenen{grid-template-columns:1fr 1fr;gap:24px}}
+.seizoen{background:#fff;border-radius:var(--r);padding:24px 24px 20px}
+.seizoen h3{margin-bottom:6px}
+.seizoen p{font-size:16px;color:var(--zacht)}
+
+/* galerij */
+.galerij{display:grid;gap:12px;grid-template-columns:repeat(2,1fr)}
+.galerij img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px}
+@media(min-width:900px){.galerij{grid-template-columns:repeat(4,1fr);gap:16px}}
+
+/* contact */
+.contact{display:grid;gap:22px}
+@media(min-width:960px){.contact{grid-template-columns:1fr 1.5fr;gap:28px;align-items:start}}
+.kaart-merk{background:var(--merk);color:#fff;border-radius:var(--r);padding:28px 26px}
+.kaart-merk h3{color:#fff;font-size:24px;margin-bottom:8px}
+.kaart-merk p{color:#e4ecf6;margin-bottom:18px}
+.regel{display:flex;gap:14px;align-items:flex-start;padding:8px 0;font-size:16.5px}
+.regel svg{width:20px;height:20px;flex:none;margin-top:3px}
+.regel a{text-decoration:none;font-weight:700}
+.regel a:hover{text-decoration:underline}
+.kaart-merk .knoppen{margin-top:18px}
+.formulier{background:#fff;border-radius:18px;padding:28px 24px;border:1px solid var(--lijn)}
+@media(min-width:900px){.formulier{padding:34px 36px}}
+.formulier h3{font-size:24px;margin-bottom:6px}
+.formulier>p{color:var(--zacht);margin-bottom:18px}
+.velden{display:grid;gap:14px}
+.twee{display:grid;gap:14px}
+@media(min-width:360px){.twee{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+.veld label{display:block;font-size:15px;font-weight:700;color:var(--tekst);margin-bottom:5px}
+.veld input,.veld select,.veld textarea{width:100%;font:600 16px/1.4 'Nunito',sans-serif;color:var(--tekst);background:#fff;border:1.5px solid var(--lijn);border-radius:12px;padding:12px 14px;-webkit-appearance:none;appearance:none}
+.veld textarea{min-height:96px;resize:vertical}
+.veld select{padding-right:34px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23335f98' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 10px center/18px}
+.veld input:focus,.veld select:focus,.veld textarea:focus{outline:none;border-color:var(--merk);box-shadow:0 0 0 3px rgba(51,95,152,.18)}
+.velden .btn{width:100%}
+
+/* footer */
+footer{background:#fff;border-top:1px solid var(--lijn);padding:40px 0 22px;font-size:15.5px;color:var(--zacht)}
+.f-grid{display:grid;gap:26px}
+@media(min-width:860px){.f-grid{grid-template-columns:1.4fr 1fr 1fr}}
+@media(max-width:859px){.f-grid{grid-template-columns:1fr 1fr;gap:24px 16px}.f-grid>:first-child{grid-column:1/-1}}
+footer h4{font-size:15px;margin-bottom:10px;color:var(--tekst)}
+footer a{text-decoration:none}
+footer a:hover{color:var(--merk)}
+.f-links a,.f-links span{display:block;padding:2px 0}
+.f-onder{margin-top:30px;padding-top:16px;border-top:1px solid var(--lijn);font-size:13.5px;display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="../" class="logo" aria-label="Sportvisserij Limanda, naar de homepage"><small>Sportvisserij</small><b>Limanda</b></a>
+    <ul class="menu">
+      <li><a href="../visdag/" aria-current="page">De visdag</a></li>
+      <li><a href="../verslagen/">Verslagen</a></li>
+      <li><a href="../#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-rechts">
+      <a class="btn" href="#contact">Visdag<span class="lang">&nbsp;aanvragen</span></a>
+      <button class="hamburger" aria-label="Menu" aria-expanded="false" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="mobiel-menu" id="mobielMenu">
+    <a href="../">Home</a>
+    <a href="../visdag/" aria-current="page">De visdag</a>
+    <a href="../verslagen/">Verslagen</a>
+    <a href="../#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+<!-- inhoud -->
+<section class="paginakop">
+  <img src="../img/f7ee820a4851.jpg" alt="Vissers met schar aan boord van de Limanda">
+  <div class="wrap">
+    <h1>De all-in visdag</h1>
+    <p>Eén prijs voor de hele dag op de Westerschelde<span class="d-only">. Jullie hoeven alleen maar te komen en te vissen</span>.</p>
+    <div class="knoppen">
+      <a class="btn btn--licht" href="#contact">Visdag aanvragen</a>
+      <a class="btn btn--rand" href="tel:+31653429605">Bel direct</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap duo">
+    <div class="over-fotos">
+      <img src="../img/6d3b9f8a6f50.jpg" alt="Appeltaart met slagroom aan boord" loading="lazy">
+      <img src="../img/86b31a790f3c.jpg" alt="Visser met vangst bij de kajuit" loading="lazy">
+    </div>
+    <div>
+      <h2>Wat er bij de visdag hoort</h2>
+      <p style="margin-top:14px">De schipper kiest de plek waar de vis zit, zoals de Hompels of de W4. Loopt het niet, dan gaat het ankertje op en zoeken we een betere plek. Tussendoor is er koffie en iets lekkers, en ook aan een warme hap wordt gedacht.</p>
+      <ul class="vinkjes">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Boot en schipper</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Advies en hulp bij het vissen</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Koffie en appeltaart</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Soep en broodjes</li>
+      </ul>
+      <div class="allin" style="margin-top:24px">
+        <div>
+          <h3>All-in prijs per persoon</h3>
+          <p>Vraag de prijs en de vrije data aan via WhatsApp.</p>
+        </div>
+        <a class="btn btn--licht" href="#contact">Visdag aanvragen</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="kop">
+      <h2>Zomer en winter</h2>
+      <p>Het hele jaar is er wat te vangen. Wat je vangt, hangt af van het seizoen.</p>
+    </div>
+    <div class="seizoenen">
+      <div class="seizoen">
+        <h3>Wintervisserij vanuit Vlissingen</h3>
+        <p>Vissen op schar en wijting, met kans op tong, schol, bot en een zeebaarsje. Met een beetje geluk vliegen de tripletten je om de oren.</p>
+        <div class="vangst"><span>Schar</span><span>Wijting</span><span>Tong</span></div>
+      </div>
+      <div class="seizoen">
+        <h3>Haaienvissen in de zomer</h3>
+        <p>In de zomer gaan we op haai. Op een goede dag komen ze in rap tempo aan dek, ook leuk voor een feestje met de hele familie.</p>
+        <div class="vangst"><span>Haai</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="kop"><h2>Zo vraag je een visdag aan</h2></div>
+    <div class="stappen">
+      <div class="stap"><h3>Stuur een WhatsApp</h3><p>Met de datum die je wilt en het aantal personen.</p></div>
+      <div class="stap"><h3>Wij laten het weten</h3><p>Je hoort of de dag vrij is en wat de all-in prijs is.</p></div>
+      <div class="stap"><h3>Op het water</h3><p>Op de dag zelf zoeken wij de plekken, jullie vangen de vis.</p></div>
+    </div>
+  </div>
+</section>
+<!-- /inhoud -->
+
+<section class="alt" id="contact">
+  <div class="wrap">
+    <div class="kop">
+      <h2>Visdag aanvragen</h2>
+      <p>Vul in wanneer je wilt vissen en met hoeveel personen. Je aanvraag gaat direct via WhatsApp naar ons toe.</p>
+    </div>
+    <div class="contact">
+      <div class="kaart-merk">
+        <h3>Liever even bellen?</h3>
+        <p>Bel of app gerust, dan bespreken we samen de mogelijkheden.</p>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+31653429605">06 53429605</a></div>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:arianhuijbregts@live.nl">arianhuijbregts@live.nl</a></div>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Driehoefijzersstraat 11<br>4765 BG Zevenbergschen Hoek</span></div>
+        <div class="knoppen"><a class="btn btn--licht" href="https://wa.me/31653429605" target="_blank" rel="noopener">WhatsApp</a><a class="btn btn--rand" href="tel:+31653429605">Bel direct</a></div>
+      </div>
+      <form class="formulier" id="aanvraag">
+        <h3>Je aanvraag</h3>
+        <p>We laten zo snel mogelijk weten of de dag vrij is.</p>
+        <div class="velden">
+          <div class="twee">
+            <div class="veld"><label for="f-naam">Naam</label><input id="f-naam" name="naam" autocomplete="name" required></div>
+            <div class="veld"><label for="f-aantal">Personen</label><input id="f-aantal" name="aantal" inputmode="numeric" placeholder="Bijv. 6"></div>
+          </div>
+          <div class="twee">
+            <div class="veld"><label for="f-datum">Gewenste datum</label><input id="f-datum" name="datum" type="date"></div>
+            <div class="veld"><label for="f-soort">Visdag</label>
+              <select id="f-soort" name="soort"><option>Wintervisserij</option><option>Haaienvissen</option><option>Weet ik nog niet</option></select>
+            </div>
+          </div>
+          <div class="veld"><label for="f-bericht">Bericht</label><textarea id="f-bericht" name="bericht" placeholder="Bijv. een feestje, of andere data die ook kunnen"></textarea></div>
+          <button class="btn" type="submit">Visdag aanvragen</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <h4>Sportvisserij Limanda</h4>
+        <p>Een gezellige, compleet verzorgde visdag in de monding van de Westerschelde, voor een all-in prijs.</p>
+      </div>
+      <div class="f-links">
+        <h4>Menu</h4>
+        <a href="../visdag/" aria-current="page">De visdag</a>
+        <a href="../verslagen/">Verslagen</a>
+        <a href="../#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="f-links">
+        <h4>Contact</h4>
+        <a href="tel:+31653429605">06 53429605</a>
+        <a href="mailto:arianhuijbregts@live.nl">arianhuijbregts@live.nl</a>
+        <span>Zevenbergschen Hoek</span>
+        <a href="https://www.facebook.com/p/Sportvisserij-Limanda-100057228169350/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+    <div class="f-onder"><span>© Sportvisserij Limanda</span><span>Voorbeeldontwerp</span></div>
+  </div>
+</footer>
+
+<script>
+  const hb = document.getElementById('hamburger'), mm = document.getElementById('mobielMenu');
+  hb.addEventListener('click', () => { const open = mm.classList.toggle('open'); hb.setAttribute('aria-expanded', open); });
+  mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { mm.classList.remove('open'); hb.setAttribute('aria-expanded', false); }));
+
+  // Swipe-rijen op mobiel: stipjes eronder die meelopen
+  document.querySelectorAll('.swipe').forEach(rij => {
+    const kids = [...rij.children], dots = document.createElement('div');
+    dots.className = 'stipjes';
+    dots.innerHTML = kids.map(() => '<span></span>').join('');
+    rij.after(dots);
+    const zet = () => {
+      const eind = rij.scrollLeft >= rij.scrollWidth - rij.clientWidth - 4;
+      const i = eind ? kids.length - 1 : Math.round(rij.scrollLeft / (kids[1] ? kids[1].offsetLeft - kids[0].offsetLeft : 1));
+      [...dots.children].forEach((d, j) => d.classList.toggle('aan', j === Math.min(i, kids.length - 1)));
+    };
+    rij.addEventListener('scroll', zet, {passive: true});
+    zet();
+  });
+
+  // Aanvraag: opent WhatsApp met de ingevulde gegevens (geen boekingssysteem)
+  document.getElementById('aanvraag').addEventListener('submit', e => {
+    e.preventDefault();
+    const d = Object.fromEntries(new FormData(e.target));
+    const datum = d.datum ? new Date(d.datum).toLocaleDateString('nl-NL', {weekday: 'long', day: 'numeric', month: 'long', year: 'numeric'}) : 'nog niet bekend';
+    const tekst = `Hallo, ik wil graag een visdag aanvragen.\n\nNaam: ${d.naam}\nAantal personen: ${d.aantal || '-'}\nGewenste datum: ${datum}\nVisdag: ${d.soort}` + (d.bericht ? `\n\n${d.bericht}` : '');
+    window.open('https://wa.me/31653429605?text=' + encodeURIComponent(tekst), '_blank');
+  });
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5d1c7123fa8948b7a1e419db9d6f201a"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

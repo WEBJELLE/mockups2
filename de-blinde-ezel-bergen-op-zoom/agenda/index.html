@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://webjelle.github.io/mockups2/de-blinde-ezel-bergen-op-zoom/agenda/">
+<meta property="og:title" content="Agenda | Taverne De Blinde Ezel, Bergen op Zoom">
+<meta property="og:description" content="Borrels en feestavonden in De Blinde Ezel in Bergen op Zoom. Kerstborrel op vrijdag 18 december vanaf 16.00 uur.">
+<meta property="og:image" content="https://webjelle.github.io/mockups2/de-blinde-ezel-bergen-op-zoom/og.jpg">
+<meta property="og:image:secure_url" content="https://webjelle.github.io/mockups2/de-blinde-ezel-bergen-op-zoom/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agenda | Taverne De Blinde Ezel, Bergen op Zoom</title>
+<meta name="description" content="Borrels en feestavonden in De Blinde Ezel in Bergen op Zoom. Kerstborrel op vrijdag 18 december vanaf 16.00 uur.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wit:#fff;
+  --grijs:#f6f1e6;        /* licht perkament uit het logo */
+  --merk:#8a6631;         /* donker perkament/hout */
+  --merk-knop:#7a5a2b;
+  --merk-donker:#5e4420;
+  --merk-tekst:#6e5026;
+  --tekst:#1f1c18;        /* zwart van de letters in het logo */
+  --zacht:#5f5a52;
+  --lijn:#e9e0cf;
+  --donker:#1d1712;       /* alleen in de banner */
+  --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{font-family:'Nunito Sans',system-ui,sans-serif;font-size:17px;line-height:1.65;color:var(--tekst);background:var(--wit);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:48px 0}
+@media(min-width:960px){section{padding:64px 0}}
+.alt{background:var(--grijs)}
+h1,h2,h3,h4{color:var(--tekst);font-family:'Oswald','Nunito Sans',sans-serif;font-weight:600;line-height:1.15;letter-spacing:.2px}
+h2{font-size:30px}
+@media(min-width:960px){h2{font-size:40px}}
+h3{font-size:21px;font-weight:500}
+.kop{max-width:680px;margin-bottom:28px}
+.kop p{margin-top:10px;color:var(--zacht)}
+
+/* knoppen */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:800 16px/1 'Nunito Sans',sans-serif;text-decoration:none;padding:15px 24px;border-radius:999px;border:2px solid var(--merk-knop);background:var(--merk-knop);color:#fff;transition:background .2s,border-color .2s,color .2s;cursor:pointer;white-space:nowrap}
+.btn:hover{background:var(--merk-donker);border-color:var(--merk-donker)}
+.btn--wit{background:#fff;border-color:#fff;color:var(--merk-tekst)}
+.btn--wit:hover{background:var(--grijs);border-color:var(--grijs);color:var(--merk-donker)}
+.btn--rand{background:transparent;color:#fff;border-color:rgba(255,255,255,.85)}
+.btn--rand:hover{background:#fff;color:var(--tekst);border-color:#fff}
+.btn svg{width:18px;height:18px}
+.knoppen{display:flex;flex-wrap:wrap;gap:12px}
+
+/* header */
+.nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--lijn)}
+.nav .wrap{height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo img{height:42px;width:auto}
+.menu{display:none;list-style:none;gap:30px}
+.menu a{text-decoration:none;font-size:17px;font-weight:700;color:var(--tekst)}
+.menu a:hover{color:var(--merk-tekst)}
+.nav-rechts{display:flex;align-items:center;gap:6px}
+.nav .btn{padding:11px 18px;font-size:15px}
+.hamburger{width:42px;height:42px;border:0;background:none;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;cursor:pointer}
+.hamburger span{width:22px;height:2px;background:var(--tekst);border-radius:2px}
+.mobiel-menu{display:none;border-top:1px solid var(--lijn);background:#fff}
+.mobiel-menu.open{display:block}
+.mobiel-menu a{display:block;padding:14px 20px;text-decoration:none;font-weight:700;color:var(--tekst);border-bottom:1px solid var(--lijn)}
+@media(max-width:370px){.logo img{height:36px}}
+@media(min-width:960px){
+  .nav .wrap{height:68px}
+  .logo img{height:50px}
+  .menu{display:flex}
+  .hamburger,.mobiel-menu,.mobiel-menu.open{display:none}
+  .nav .btn{padding:13px 22px;font-size:16px}
+}
+
+/* banner */
+.hero{position:relative;padding:0;display:flex;align-items:center;min-height:min(80vh,620px);color:#fff;overflow:hidden;background:var(--donker)}
+.hero>img{position:absolute;top:0;right:0;width:62%;height:100%;object-fit:cover;object-position:50% 38%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#1d1712 0%,#1d1712 36%,rgba(29,23,18,.6) 46%,rgba(29,23,18,0) 64%)}
+.hero .wrap{position:relative;z-index:1}
+.hero-tekst{max-width:480px}
+.hero h1{color:#fff;font-size:54px;margin-bottom:16px}
+.hero p{font-size:19px;margin-bottom:26px;color:#efe6d6}
+@media(max-width:1100px) and (min-width:720px){.hero>img{width:68%}.hero h1{font-size:44px}.hero-tekst{max-width:400px}}
+@media(max-width:719px){
+  .hero{display:block;padding:0;min-height:0;background:var(--donker)}
+  .hero>img{width:100%;height:84%;object-position:50% 48%;filter:brightness(1.08) saturate(1.04)}
+  .hero::after{background:linear-gradient(180deg,rgba(29,23,18,0) 0%,rgba(29,23,18,0) 38%,rgba(29,23,18,.74) 60%,#1d1712 84%)}
+  .hero .wrap{display:block;padding-top:76vw;padding-bottom:28px}
+  .hero h1{font-size:30px;margin-bottom:8px}
+  .hero p{font-size:16px;line-height:1.55;margin-bottom:18px}
+  .hero .btn{padding:13px 16px;font-size:15px}
+  .hero .knoppen{gap:10px}
+  .d-only{display:none}
+}
+
+/* swipen op mobiel (desktop blijft een grid) */
+.stipjes{display:none}
+@media(max-width:719px){
+  .wrap .swipe{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:2px 20px 6px;scroll-padding:0 20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .swipe::-webkit-scrollbar{display:none}
+  .swipe>*{flex:0 0 84%;scroll-snap-align:start}
+  .stipjes{display:flex;justify-content:center;gap:7px;margin-top:14px}
+  .stipjes span{width:7px;height:7px;border-radius:50%;background:var(--lijn);transition:background .2s,width .2s}
+  .stipjes span.aan{width:20px;border-radius:4px;background:var(--merk)}
+}
+
+/* duo: beeld + tekst */
+.duo{display:grid;gap:28px;align-items:center}
+@media(min-width:900px){.duo{grid-template-columns:1fr 1fr;gap:56px}}
+.duo p+p{margin-top:12px}
+.duo-foto img{width:100%;border-radius:var(--r);box-shadow:0 14px 34px rgba(29,23,18,.12)}
+.vinkjes{list-style:none;display:grid;gap:10px;margin-top:22px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.vinkjes li{display:flex;gap:10px;align-items:flex-start;font-weight:700;font-size:15.5px;line-height:1.45}
+.vinkjes svg{width:20px;height:20px;flex:none;color:var(--merk-tekst);margin-top:1px}
+.regelen{margin-top:24px;background:var(--grijs);border-radius:var(--r);padding:16px 18px;font-size:16px}
+.regelen b{display:block;font-family:'Oswald',sans-serif;font-weight:500;font-size:19px;margin-bottom:2px}
+
+/* gelegenheden en wat we regelen */
+.vieren{display:grid;gap:18px}
+@media(min-width:760px){.vieren{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:759px){.vieren{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+.vieren.drie{}
+@media(min-width:760px){.vieren.drie{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:759px){.vieren.drie{grid-template-columns:1fr}}
+.vier{background:#fff;border:1px solid var(--lijn);border-radius:16px;padding:22px 20px}
+.alt .vier{border-color:#fff}
+.vier-icoon{width:46px;height:46px;border-radius:12px;background:var(--grijs);color:var(--merk-tekst);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.alt .vier-icoon{background:var(--grijs)}
+.vier-icoon svg{width:24px;height:24px}
+.vier h3{margin-bottom:4px}
+.vier p{font-size:15.5px;color:var(--zacht);line-height:1.55}
+@media(max-width:759px){.vier{padding:16px 14px}.vier h3{font-size:18.5px}.vier p{font-size:14.5px}}
+.vieren.drie .vier{display:grid;grid-template-columns:auto 1fr;gap:0 14px;align-items:start}
+.vieren.drie .vier-icoon{grid-row:span 2;margin:0}
+
+/* agenda */
+.uitgelicht{display:grid;gap:24px;align-items:center;background:#fff;border-radius:18px;border:1px solid var(--lijn);padding:18px}
+.alt .uitgelicht{border-color:#fff}
+@media(min-width:800px){.uitgelicht{grid-template-columns:360px 1fr;gap:40px;padding:22px}}
+.uitgelicht img{width:100%;border-radius:12px}
+.datum{display:inline-flex;align-items:center;gap:8px;font-weight:800;color:var(--merk-tekst);font-size:15.5px;margin-bottom:8px}
+.datum svg{width:18px;height:18px}
+.uitgelicht h3{font-size:30px;font-weight:600;margin-bottom:10px}
+.uitgelicht p{color:var(--zacht);margin-bottom:18px}
+.posters{display:grid;gap:20px;grid-template-columns:repeat(3,1fr)}
+.poster{background:#fff;border:1px solid var(--lijn);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.poster-beeld{aspect-ratio:1/1;background:#efe7d6;display:flex;align-items:center;justify-content:center}
+.poster-beeld{position:relative}
+.poster-beeld img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.poster figcaption{padding:14px 16px 16px}
+.poster b{display:block;font-family:'Oswald',sans-serif;font-weight:500;font-size:19px;line-height:1.25}
+.poster span{font-size:15px;color:var(--zacht)}
+
+/* over */
+.over-foto img{width:100%;max-width:440px;aspect-ratio:1/1;object-fit:cover;border-radius:var(--r)}
+@media(min-width:900px){.over-grid{grid-template-columns:.8fr 1.2fr}}
+@media(max-width:899px){.over-foto img{max-width:300px;margin:0 auto}}
+.feiten{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+.feit{background:var(--grijs);border-radius:12px;padding:14px 16px}
+.feit b{display:block;color:var(--merk-tekst);font-family:'Oswald',sans-serif;font-size:21px;font-weight:500;margin-bottom:2px;line-height:1.25}
+.feit span{font-size:14.5px;line-height:1.45;display:block;color:var(--zacht)}
+
+/* stappen */
+.stappen{list-style:none;display:grid;gap:18px;margin:22px 0 0;counter-reset:s}
+.stappen li{display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:start}
+.stappen li::before{counter-increment:s;content:counter(s);width:40px;height:40px;border-radius:50%;background:var(--merk-knop);color:#fff;font:600 18px/40px 'Oswald',sans-serif;text-align:center}
+.stappen b{display:block;color:var(--tekst);font-size:17.5px}
+.stappen span{font-size:16px;color:var(--zacht)}
+
+/* contact */
+.contact{display:grid;gap:22px}
+@media(min-width:960px){.contact{grid-template-columns:1fr 1.5fr;gap:28px;align-items:start}}
+.kaart-merk{background:var(--merk-knop);color:#fff;border-radius:var(--r);padding:28px 26px}
+.kaart-merk h3{font-size:26px;font-weight:600;margin-bottom:8px;color:#fff}
+.kaart-merk p{margin-bottom:18px}
+.regel{display:flex;gap:14px;align-items:flex-start;padding:8px 0;font-size:16.5px}
+.regel svg{width:20px;height:20px;flex:none;margin-top:3px}
+.regel a{text-decoration:none;font-weight:800}
+.regel a:hover{text-decoration:underline}
+.regel small{display:block;font-size:14px}
+.kaart-merk .knoppen{margin-top:20px}
+.formulier{background:#fff;border-radius:18px;padding:28px 24px;border:1px solid var(--lijn)}
+@media(min-width:900px){.formulier{padding:34px 36px}}
+.formulier h3{font-size:26px;font-weight:600;margin-bottom:6px}
+.formulier>p{color:var(--zacht);margin-bottom:18px}
+.velden{display:grid;gap:14px}
+.twee{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.veld label,.veld legend{display:block;font-size:15px;font-weight:700;color:var(--tekst);margin-bottom:5px}
+.veld input,.veld select,.veld textarea{width:100%;font:600 16px/1.4 'Nunito Sans',sans-serif;color:var(--tekst);background:#fff;border:1.5px solid var(--lijn);border-radius:12px;padding:12px 14px;-webkit-appearance:none;appearance:none}
+.veld textarea{min-height:100px;resize:vertical}
+.veld input:focus,.veld select:focus,.veld textarea:focus{outline:none;border-color:var(--merk);box-shadow:0 0 0 3px rgba(138,102,49,.2)}
+fieldset.veld{border:0}
+.vinken{display:flex;flex-wrap:wrap;gap:8px}
+.vinken label{display:inline-flex;align-items:center;gap:8px;margin:0;border:1.5px solid var(--lijn);border-radius:999px;padding:9px 15px;font-weight:700;font-size:15px;cursor:pointer}
+.vinken input{width:18px;height:18px;padding:0;accent-color:var(--merk-knop);-webkit-appearance:auto;appearance:auto}
+.velden .btn{width:100%}
+
+/* doorklikken naar een subpagina */
+.verder{display:inline-flex;align-items:center;gap:8px;margin-top:24px;font-weight:800;font-size:16.5px;color:var(--merk-tekst);text-decoration:none;border-bottom:2px solid var(--merk);padding-bottom:3px}
+.verder:hover{color:var(--tekst)}
+.verder svg{width:17px;height:17px;transition:transform .2s}
+.verder:hover svg{transform:translateX(3px)}
+.menu a[aria-current]{color:var(--merk-tekst);box-shadow:inset 0 -2px 0 var(--merk)}
+.mobiel-menu a[aria-current]{color:var(--merk-tekst);background:var(--grijs)}
+
+/* paginakop subpagina: tekst links, beeld rechts (niet uitgerekt) */
+.paginakop{padding:0;background:var(--grijs);border-bottom:1px solid var(--lijn)}
+.paginakop .wrap{display:grid;gap:28px;align-items:center;padding-top:44px;padding-bottom:44px}
+@media(min-width:900px){.paginakop .wrap{grid-template-columns:1.05fr .95fr;gap:56px;padding-top:56px;padding-bottom:56px}}
+.paginakop h1{font-size:48px;margin-bottom:12px}
+.paginakop p{font-size:18.5px;color:var(--zacht);margin-bottom:24px;max-width:520px}
+.paginakop-beeld img{width:100%;border-radius:var(--r);box-shadow:0 14px 34px rgba(29,23,18,.14)}
+.paginakop-beeld.vierkant img{max-width:420px;margin-left:auto}
+@media(max-width:899px){
+  .paginakop .wrap{padding-top:22px;padding-bottom:36px;gap:22px}
+  .paginakop-beeld{order:-1}
+  .paginakop-beeld.vierkant img{max-width:300px;margin:0 auto}
+  .paginakop h1{font-size:31px;margin-bottom:8px}
+  .paginakop p{font-size:16px;line-height:1.55;margin-bottom:18px}
+  .paginakop .btn{padding:13px 16px;font-size:15px}
+}
+@media(max-width:719px){.posters{grid-template-columns:none}}
+
+/* footer */
+footer{background:var(--wit);border-top:1px solid var(--lijn);padding:40px 0 22px;font-size:15.5px;color:var(--zacht)}
+.f-grid{display:grid;gap:26px}
+@media(min-width:860px){.f-grid{grid-template-columns:1.4fr 1fr 1fr}}
+@media(max-width:859px){.f-grid{grid-template-columns:1fr 1fr;gap:24px 16px}.f-grid>:first-child{grid-column:1/-1}}
+.f-logo{height:50px;width:auto;margin-bottom:12px}
+footer h4{font-family:'Nunito Sans',sans-serif;font-weight:800;font-size:15px;margin-bottom:10px;color:var(--tekst)}
+footer a{text-decoration:none}
+footer a:hover{color:var(--merk-tekst)}
+.f-links a,.f-links span{display:block;padding:2px 0}
+.f-onder{margin-top:30px;padding-top:16px;border-top:1px solid var(--lijn);font-size:13.5px;display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="../" class="logo" aria-label="Taverne De Blinde Ezel, naar de homepage"><img src="../img/b72ce296545a.png" alt="Taverne De Blinde Ezel"></a>
+    <ul class="menu">
+      <li><a href="../feest-geven/">Feest geven</a></li>
+      <li><a href="../agenda/" aria-current="page">Agenda</a></li>
+    </ul>
+    <div class="nav-rechts">
+      <a class="btn" href="#contact">Feest aanvragen</a>
+      <button class="hamburger" aria-label="Menu" aria-expanded="false" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="mobiel-menu" id="mobielMenu">
+    <a href="../">Home</a>
+    <a href="../feest-geven/">Feest geven</a>
+    <a href="../agenda/" aria-current="page">Agenda</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+<!-- inhoud -->
+<section class="paginakop">
+  <div class="wrap">
+    <div>
+      <h1>Agenda</h1>
+      <p>Van 11-11 en Koningsnacht tot de vrimibo en de kerstborrel: in De Blinde Ezel is altijd wel iets te vieren.</p>
+      <div class="knoppen">
+        <a class="btn" href="#contact">Feest aanvragen</a>
+        <a class="btn btn--wit" href="https://www.instagram.com/deblindeezel/" target="_blank" rel="noopener" style="border-color:var(--lijn)">Volg ons op Instagram</a>
+      </div>
+    </div>
+    <div class="paginakop-beeld"><img src="../img/ec6d59a75d3c.jpg" alt="Feest onder de discobollen in De Blinde Ezel" style="aspect-ratio:4/3;object-fit:cover;object-position:50% 45%"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="kop">
+      <h2>Binnenkort</h2>
+    </div>
+    <article class="uitgelicht">
+      <img src="../img/3a5e6547b523.jpg" alt="Poster Kerstborrel in De Blinde Ezel, 18 december" loading="lazy">
+      <div>
+        <div class="datum"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Vrijdag 18 december · vanaf 16.00 uur</div>
+        <h3>Kerstborrel in De Blinde Ezel</h3>
+        <p>Om 16.00 uur openen we de deuren voor een knusse kerstborrel, die overgaat in een feest tot in de late uurtjes.</p>
+        <div class="knoppen"><a class="btn" href="https://wa.me/31621107694?text=Hoi%2C%20ik%20kom%20graag%20naar%20de%20kerstborrel%20op%2018%20december." target="_blank" rel="noopener">Laat weten dat je komt</a></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="kop">
+      <h2>Eerder dit jaar</h2>
+      <p>Een greep uit de avonden van 2026.</p>
+    </div>
+    <div class="posters swipe">
+      <figure class="poster"><div class="poster-beeld"><img src="../img/940539027415.jpg" alt="Poster 11-11 in De Blinde Ezel" loading="lazy"></div><figcaption><b>11-11</b><span>Het begin van het carnavalsseizoen</span></figcaption></figure>
+      <figure class="poster"><div class="poster-beeld"><img src="../img/cb4e55fb7078.jpg" alt="Poster Vrimibo 10 juli" loading="lazy"></div><figcaption><b>Vrimibo · 10 juli</b><span>De zomervakantie inluiden, terras open</span></figcaption></figure>
+      <figure class="poster"><div class="poster-beeld"><img src="../img/e5f4bd84672a.jpg" alt="Poster zomeravond met DJ Kris Fris" loading="lazy"></div><figcaption><b>Zomeravond met DJ Kris Fris</b><span>Nog een keertje open, vanaf 22 uur</span></figcaption></figure>
+      <figure class="poster"><div class="poster-beeld"><img src="../img/0366da0023d9.jpg" alt="Poster WK voetbal Nederland - Tunesië" loading="lazy"></div><figcaption><b>WK: Nederland - Tunesië</b><span>Samen Oranje kijken</span></figcaption></figure>
+      <figure class="poster"><div class="poster-beeld"><img src="../img/8d43e21553a2.jpg" alt="Poster Samen muziek maken met JazzBoZ, 29 mei" loading="lazy"></div><figcaption><b>Samen muziek maken · 29 mei</b><span>Met JazzBoZ, vanaf 21.00 uur</span></figcaption></figure>
+      <figure class="poster"><div class="poster-beeld"><img src="../img/9eb5dfeefcf4.jpg" alt="Poster Samen moedigen we Oranje aan" loading="lazy"></div><figcaption><b>Oranje aanmoedigen</b><span>Op naar de volgende ronde</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap duo">
+    <div class="duo-foto"><img src="../img/6f5b6d50bda3.jpg" alt="Flyer van De Blinde Ezel: Iets te vieren? Kom naar De Blinde Ezel" loading="lazy"></div>
+    <div>
+      <h2>Zelf iets te vieren?</h2>
+      <p style="margin-top:12px">Je kunt De Blinde Ezel ook voor je eigen feest gebruiken: verjaardagen, bedrijfsfeesten, jubilea en vriendenborrels. Catering, versiering en DJ regelen we voor je.</p>
+      <a class="verder" href="../feest-geven/">Alles over een feest bij ons <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+<!-- /inhoud -->
+
+<section class="alt" id="contact">
+  <div class="wrap">
+    <div class="kop">
+      <h2>Feest aanvragen</h2>
+      <p>Laat weten wat je wilt vieren, op welke datum en met hoeveel gasten. Dan hoor je zo snel mogelijk van ons.</p>
+    </div>
+    <div class="contact">
+      <div class="kaart-merk">
+        <h3>Iets te vieren?</h3>
+        <p>Stuur een appje of bel even. Dan kijken we samen wat er kan.</p>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span><a href="tel:+31621107694">06 21 10 76 94</a><small>Bellen of appen</small></span></div>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:info@deblindeezel.nl">info@deblindeezel.nl</a></div>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span><a href="https://www.google.com/maps/search/?api=1&amp;query=Taverne+De+Blinde+Ezel+Potterstraat+15B+Bergen+op+Zoom" target="_blank" rel="noopener">Potterstraat 15B<br>4611 NG Bergen op Zoom</a><small>Midden in het centrum</small></span></div>
+        <div class="knoppen"><a class="btn btn--wit" href="https://wa.me/31621107694" target="_blank" rel="noopener">WhatsApp</a><a class="btn btn--wit" href="tel:+31621107694">Bel direct</a></div>
+      </div>
+      <form class="formulier" id="aanvraag">
+        <h3>Stuur je aanvraag</h3>
+        <p>Je aanvraag gaat als WhatsApp-bericht naar De Blinde Ezel.</p>
+        <div class="velden">
+          <div class="twee">
+            <div class="veld"><label for="f-naam">Naam</label><input id="f-naam" name="naam" autocomplete="name" required></div>
+            <div class="veld"><label for="f-tel">Telefoon</label><input id="f-tel" name="telefoon" type="tel" autocomplete="tel" required></div>
+          </div>
+          <div class="veld"><label for="f-wat">Wat wil je vieren?</label>
+            <select id="f-wat" name="wat"><option>Verjaardag</option><option>Bedrijfsfeest of bedrijfsborrel</option><option>Jubileum</option><option>Vriendenborrel</option><option>Themafeest</option><option>Iets anders</option></select>
+          </div>
+          <div class="twee">
+            <div class="veld"><label for="f-datum">Datum</label><input id="f-datum" name="datum" type="date"></div>
+            <div class="veld"><label for="f-gasten">Aantal gasten</label><input id="f-gasten" name="gasten" type="number" min="1" inputmode="numeric"></div>
+          </div>
+          <fieldset class="veld"><legend>Wat mogen we voor je regelen?</legend>
+            <div class="vinken">
+              <label><input type="checkbox" name="regelen" value="Catering">Catering</label>
+              <label><input type="checkbox" name="regelen" value="Versiering">Versiering</label>
+              <label><input type="checkbox" name="regelen" value="DJ">DJ</label>
+            </div>
+          </fieldset>
+          <div class="veld"><label for="f-bericht">Opmerkingen</label><textarea id="f-bericht" name="bericht" placeholder="Bijvoorbeeld een thema, tijden of wensen voor het eten"></textarea></div>
+          <button class="btn" type="submit">Feest aanvragen</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <img class="f-logo" src="../img/b72ce296545a.png" alt="Taverne De Blinde Ezel">
+        <p>Taverne in de Potterstraat in Bergen op Zoom. Verjaardagen, bedrijfsfeestjes, jubilea en vriendenborrels: wees welkom!</p>
+      </div>
+      <div class="f-links">
+        <h4>Menu</h4>
+        <a href="../">Home</a>
+        <a href="../feest-geven/">Feest geven</a>
+        <a href="../agenda/" aria-current="page">Agenda</a>
+        <a href="https://www.instagram.com/deblindeezel/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/blindeezel/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+      <div class="f-links">
+        <h4>Contact</h4>
+        <a href="tel:+31621107694">06 21 10 76 94</a>
+        <a href="mailto:info@deblindeezel.nl">info@deblindeezel.nl</a>
+        <span>Potterstraat 15B</span>
+        <span>4611 NG Bergen op Zoom</span>
+      </div>
+    </div>
+    <div class="f-onder"><span>© Taverne De Blinde Ezel · Bergen op Zoom</span><span>Voorbeeldontwerp</span></div>
+  </div>
+</footer>
+
+<script>
+  const hb = document.getElementById('hamburger'), mm = document.getElementById('mobielMenu');
+  hb.addEventListener('click', () => { const open = mm.classList.toggle('open'); hb.setAttribute('aria-expanded', open); });
+  mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { mm.classList.remove('open'); hb.setAttribute('aria-expanded', false); }));
+
+  // Swipe-rijen op mobiel: stipjes eronder die meelopen
+  document.querySelectorAll('.swipe').forEach(rij => {
+    const kids = [...rij.children], dots = document.createElement('div');
+    dots.className = 'stipjes';
+    dots.innerHTML = kids.map(() => '<span></span>').join('');
+    rij.after(dots);
+    const zet = () => {
+      const eind = rij.scrollLeft >= rij.scrollWidth - rij.clientWidth - 4;
+      const i = eind ? kids.length - 1 : Math.round(rij.scrollLeft / (kids[1] ? kids[1].offsetLeft - kids[0].offsetLeft : 1));
+      [...dots.children].forEach((d, j) => d.classList.toggle('aan', j === Math.min(i, kids.length - 1)));
+    };
+    rij.addEventListener('scroll', zet, {passive: true});
+    zet();
+  });
+
+  // Formulier: opent WhatsApp met de ingevulde gegevens
+  document.getElementById('aanvraag').addEventListener('submit', e => {
+    e.preventDefault();
+    const f = new FormData(e.target), d = Object.fromEntries(f);
+    const regelen = f.getAll('regelen').join(', ') || 'nog niet bekend';
+    const tekst = `Hoi De Blinde Ezel, ik wil graag een feest aanvragen.\n\nNaam: ${d.naam}\nTelefoon: ${d.telefoon}\nWat: ${d.wat}\nDatum: ${d.datum}\nAantal gasten: ${d.gasten}\nGraag geregeld: ${regelen}\n\n${d.bericht}`;
+    window.open('https://wa.me/31621107694?text=' + encodeURIComponent(tekst), '_blank');
+  });
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5d1c7123fa8948b7a1e419db9d6f201a"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

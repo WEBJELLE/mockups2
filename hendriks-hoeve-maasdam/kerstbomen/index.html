@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://webjelle.github.io/mockups2/hendriks-hoeve-maasdam/kerstbomen/">
+<meta property="og:title" content="Kerstbomen | De Hendrikshoeve, Maasdam">
+<meta property="og:description" content="Kerstbomen kopen in Maasdam: sinds 28 november bij De Hendrikshoeve aan de &#x27;s-Gravendeelseweg 1. Maandag t/m vrijdag 8:30 – 17:30, zaterdag 8:30 – 16:00.">
+<meta property="og:image" content="https://webjelle.github.io/mockups2/hendriks-hoeve-maasdam/og.jpg">
+<meta property="og:image:secure_url" content="https://webjelle.github.io/mockups2/hendriks-hoeve-maasdam/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kerstbomen | De Hendrikshoeve, Maasdam</title>
+<meta name="description" content="Kerstbomen kopen in Maasdam: sinds 28 november bij De Hendrikshoeve aan de 's-Gravendeelseweg 1. Maandag t/m vrijdag 8:30 – 17:30, zaterdag 8:30 – 16:00.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wit:#fff;
+  --grijs:#f6f2ed;     /* licht, warm grijs */
+  --merk:#7c1e1e;      /* donkerrood uit het logo (124,30,30) */
+  --merk-donker:#5f1515;
+  --donker:#3b0e0e;    /* donkere tint van het rood (banner) */
+  --tekst:#2b2120;
+  --zacht:#6a5d5b;
+  --lijn:#e8dfd8;
+  --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{font-family:'Nunito Sans',system-ui,sans-serif;font-size:17px;line-height:1.65;color:var(--tekst);background:var(--wit);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:48px 0}
+@media(min-width:960px){section{padding:64px 0}}
+.alt{background:var(--grijs)}
+h1,h2,h3,h4{color:var(--merk);font-family:'Playfair Display',Georgia,serif;font-weight:700;line-height:1.22}
+h2{font-size:27px}
+@media(min-width:960px){h2{font-size:35px}}
+h3{font-size:20px}
+.kop{max-width:680px;margin-bottom:28px}
+.kop p{margin-top:10px;color:var(--zacht)}
+
+/* knoppen */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:800 16px/1 'Nunito Sans',sans-serif;text-decoration:none;padding:15px 24px;border-radius:999px;border:2px solid var(--merk);background:var(--merk);color:#fff;transition:background .2s,border-color .2s,color .2s;cursor:pointer;white-space:nowrap}
+.btn:hover{background:var(--merk-donker);border-color:var(--merk-donker)}
+.btn--licht{background:#fff;border-color:#fff;color:var(--merk)}
+.btn--licht:hover{background:var(--grijs);border-color:var(--grijs);color:var(--merk-donker)}
+.btn--rand{background:transparent;color:#fff;border-color:rgba(255,255,255,.85)}
+.btn--rand:hover{background:#fff;color:var(--merk);border-color:#fff}
+.btn svg{width:19px;height:19px;flex:none}
+.knoppen{display:flex;flex-wrap:wrap;gap:12px}
+
+/* header */
+.nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--lijn)}
+.nav .wrap{height:60px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo img{height:46px;width:46px}
+.logo span{font-family:'Playfair Display',serif;font-weight:700;color:var(--merk);font-size:19px;line-height:1.1}
+.menu{display:none;list-style:none;gap:30px}
+.menu a{text-decoration:none;font-size:17px;font-weight:700;color:var(--tekst)}
+.menu a:hover{color:var(--merk)}
+.nav-rechts{display:flex;align-items:center;gap:4px}
+.nav .btn{padding:11px 16px;font-size:15px}
+.nav .btn .lang{display:none}
+.hamburger{width:40px;height:42px;border:0;background:none;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;cursor:pointer}
+.hamburger span{width:22px;height:2px;background:var(--merk);border-radius:2px}
+.mobiel-menu{display:none;border-top:1px solid var(--lijn);background:#fff}
+.mobiel-menu.open{display:block}
+.mobiel-menu a{display:block;padding:14px 20px;text-decoration:none;font-weight:700;color:var(--tekst);border-bottom:1px solid var(--lijn)}
+@media(max-width:400px){.logo span{display:none}}
+@media(min-width:960px){
+  .nav .wrap{height:68px}
+  .logo img{height:54px;width:54px}
+  .logo span{font-size:21px}
+  .menu{display:flex}
+  .hamburger,.mobiel-menu,.mobiel-menu.open{display:none}
+  .nav .btn{padding:13px 22px;font-size:16px}
+  .nav .btn .lang{display:inline}
+  .nav .btn .kort{display:none}
+}
+.menu a[aria-current]{color:var(--merk);box-shadow:inset 0 -2px 0 var(--merk)}
+.mobiel-menu a[aria-current]{color:var(--merk);background:var(--grijs)}
+
+/* banner */
+.hero{position:relative;padding:0;display:flex;align-items:center;min-height:min(80vh,620px);color:#fff;overflow:hidden;background:var(--donker)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(59,14,14,.9) 0%,rgba(59,14,14,.74) 38%,rgba(59,14,14,.15) 70%,rgba(59,14,14,0) 100%)}
+.hero .wrap{position:relative;z-index:1;display:flex;align-items:flex-end;justify-content:space-between;gap:40px}
+.hero-tekst{max-width:570px}
+.hero h1{color:#fff;font-size:50px;margin-bottom:16px}
+.hero p{font-size:19px;margin-bottom:26px;color:#f6e9e6}
+.hero-nu{max-width:300px;background:rgba(255,255,255,.97);color:var(--tekst);border-radius:var(--r);padding:18px 20px;font-size:15.5px;line-height:1.5;box-shadow:0 14px 40px rgba(0,0,0,.3);border-top:5px solid var(--merk)}
+.hero-nu b{display:block;font-family:'Playfair Display',serif;color:var(--merk);font-size:20px;margin-bottom:4px}
+.hero-nu span{color:var(--zacht)}
+@media(max-width:1023px){.hero-nu{display:none}}
+@media(max-width:719px){
+  .hero{display:block;padding:0;min-height:0}
+  .hero>img{height:86%;object-position:50% 70%}
+  .hero::after{background:linear-gradient(180deg,rgba(59,14,14,0) 0%,rgba(59,14,14,0) 36%,rgba(59,14,14,.72) 60%,var(--donker) 86%)}
+  .hero .wrap{display:block;padding-top:76vw;padding-bottom:28px}
+  .hero h1{font-size:29px;margin-bottom:8px}
+  .hero p{font-size:16px;line-height:1.55;margin-bottom:18px}
+  .hero .btn{padding:13px 18px;font-size:15px}
+  .hero .knoppen{gap:10px}
+  .hero-nu,.d-only{display:none}
+}
+
+/* seizoenen */
+.seizoenen{display:grid;gap:22px}
+@media(min-width:760px){.seizoenen{grid-template-columns:repeat(3,1fr)}}
+.seizoen{background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--lijn);box-shadow:0 10px 28px rgba(124,30,30,.06);display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s;position:relative}
+.seizoen:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(124,30,30,.12)}
+.seizoen img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.seizoen-in{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.wanneer{font-size:14px;font-weight:800;color:var(--zacht);margin-bottom:4px}
+.seizoen h3{margin-bottom:6px}
+.seizoen p{font-size:15.5px;color:var(--zacht);line-height:1.5;margin-bottom:12px}
+.seizoen .meer{margin-top:auto;font-weight:800;font-size:15px;color:var(--merk)}
+.label-nu{position:absolute;top:12px;left:12px;background:var(--merk);color:#fff;font-weight:800;font-size:13.5px;padding:6px 12px;border-radius:999px}
+@media(max-width:759px){
+  .seizoenen{gap:12px}
+  .seizoen{flex-direction:row;border-radius:12px}
+  .seizoen img{width:40%;flex:none;aspect-ratio:auto;height:118px}
+  .seizoen-in{padding:12px 14px}
+  .seizoen h3{font-size:17.5px;margin-bottom:2px}
+  .seizoen p{display:none}
+  .wanneer{font-size:13px}
+  .seizoen .meer{font-size:14px}
+  .label-nu{top:8px;left:8px;font-size:12px;padding:4px 9px}
+}
+
+/* twee kolommen */
+.duo{display:grid;gap:28px;align-items:center}
+@media(min-width:900px){.duo{grid-template-columns:1fr 1fr;gap:56px}.duo.omgekeerd>:first-child{order:2}}
+.duo p+p{margin-top:12px}
+.foto1 img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
+.foto1.staand img{aspect-ratio:4/5}
+@media(max-width:899px){.foto1.staand img{aspect-ratio:4/3}}
+
+/* tijdenblok */
+.tijdblok{background:var(--merk);color:#fff;border-radius:var(--r);padding:20px 22px;margin-top:22px}
+.tijdblok h3{color:#fff;font-size:19px;margin-bottom:8px}
+.tijdblok ul{list-style:none}
+.tijdblok li{display:flex;justify-content:space-between;gap:14px;padding:6px 0;border-bottom:1px solid rgba(255,255,255,.18);font-size:16px}
+.tijdblok li:last-child{border-bottom:0}
+.tijdblok li b{white-space:nowrap}
+.tijdblok .knoppen{margin-top:14px}
+
+/* feitenkaartjes */
+.feiten{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+.feit{background:var(--grijs);border-radius:12px;padding:14px 16px;border-left:4px solid var(--merk)}
+.alt .feit{background:#fff}
+.feit b{display:block;color:var(--merk);font-size:16.5px;font-weight:800;margin-bottom:2px;line-height:1.35}
+.feit span{font-size:14.5px;line-height:1.45;display:block;color:var(--zacht)}
+
+/* aanbodkaarten (aardbeien) */
+.aanbod{display:grid;gap:22px}
+@media(min-width:760px){.aanbod{grid-template-columns:repeat(3,1fr)}}
+.item{background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--lijn)}
+.item img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.item div{padding:16px 18px 18px}
+.item h3{font-size:19px;margin-bottom:4px}
+.item p{font-size:15.5px;color:var(--zacht);line-height:1.5}
+@media(max-width:759px){
+  .aanbod{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .item{border-radius:12px}
+  .item div{padding:10px 12px 12px}
+  .item h3{font-size:15.5px;line-height:1.3;margin-bottom:2px;font-family:'Nunito Sans',sans-serif;font-weight:800}
+  .item p{font-size:13.5px;line-height:1.4}
+}
+
+/* lijst */
+.lijst{list-style:none;display:grid;gap:7px;margin:14px 0 4px}
+.lijst li{position:relative;padding-left:22px;font-size:16.5px}
+.lijst li::before{content:"";position:absolute;left:3px;top:11px;width:7px;height:7px;border-radius:50%;background:var(--merk)}
+
+/* doorklikken */
+.verder{display:inline-flex;align-items:center;gap:8px;margin-top:24px;font-weight:800;font-size:16.5px;color:var(--merk);text-decoration:none;border-bottom:2px solid var(--merk);padding-bottom:3px}
+.verder:hover{color:var(--merk-donker)}
+.verder svg{width:17px;height:17px;transition:transform .2s}
+.verder:hover svg{transform:translateX(3px)}
+
+/* paginakop (subpagina) */
+.paginakop{position:relative;padding:0;color:#fff;overflow:hidden;background:var(--donker)}
+.paginakop>img{position:absolute;top:0;right:0;width:56%;height:100%;object-fit:cover;object-position:50% 50%}
+.paginakop::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--donker) 0%,var(--donker) 42%,rgba(59,14,14,.5) 50%,rgba(59,14,14,0) 62%)}
+.paginakop .wrap{position:relative;z-index:1;min-height:380px;display:flex;flex-direction:column;justify-content:center;padding-top:52px;padding-bottom:52px}
+.paginakop h1{color:#fff;font-size:42px;max-width:520px;margin-bottom:12px}
+.paginakop p{max-width:470px;font-size:18px;color:#f6e9e6;margin-bottom:24px}
+@media(max-width:719px){
+  .paginakop>img{width:100%;height:72%}
+  .paginakop::after{background:linear-gradient(180deg,rgba(59,14,14,0) 0%,rgba(59,14,14,0) 34%,rgba(59,14,14,.75) 56%,var(--donker) 72%)}
+  .paginakop .wrap{min-height:0;display:block;padding-top:54vw;padding-bottom:26px}
+  .paginakop h1{font-size:28px;margin-bottom:8px}
+  .paginakop p{font-size:15.5px;line-height:1.55;margin-bottom:16px}
+  .paginakop .btn{padding:13px 18px;font-size:15px}
+}
+
+/* stappen */
+.stappen{display:grid;gap:16px;counter-reset:stap}
+@media(min-width:760px){.stappen{grid-template-columns:repeat(3,1fr);gap:22px}}
+.stap{background:#fff;border:1px solid var(--lijn);border-radius:16px;padding:22px}
+.alt .stap{background:#fff}
+.stap::before{counter-increment:stap;content:counter(stap);display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:var(--merk);color:#fff;font-weight:800;margin-bottom:10px}
+.stap h3{font-size:18.5px;margin-bottom:4px}
+.stap p{font-size:15.5px;color:var(--zacht)}
+
+/* contact */
+.contact{display:grid;gap:22px}
+@media(min-width:960px){.contact{grid-template-columns:1fr 1.3fr;gap:28px;align-items:start}}
+.kaart-merk{background:var(--merk);color:#fff;border-radius:var(--r);padding:28px 26px}
+.kaart-merk h3{color:#fff;font-size:23px;margin-bottom:10px}
+.tijden{background:rgba(255,255,255,.12);border-radius:12px;padding:12px 16px;margin-bottom:12px;font-size:15.5px;line-height:1.55}
+.tijden b{display:block;font-size:16.5px;margin-bottom:2px}
+.tijden small{display:block;color:#f0d9d5;font-size:14px;margin-top:4px}
+.regel{display:flex;gap:14px;align-items:flex-start;padding:7px 0;font-size:16.5px}
+.regel svg{width:20px;height:20px;flex:none;margin-top:3px;color:#fff;opacity:.85}
+.regel a{text-decoration:none;font-weight:700}
+.regel a:hover{text-decoration:underline}
+.kaart-merk .knoppen{margin-top:16px}
+.formulier{background:#fff;border-radius:18px;padding:28px 24px;border:1px solid var(--lijn)}
+@media(min-width:900px){.formulier{padding:34px 36px}}
+.formulier h3{font-size:23px;margin-bottom:6px}
+.formulier>p{color:var(--zacht);margin-bottom:18px}
+.velden{display:grid;gap:14px}
+.twee{display:grid;gap:14px}
+@media(min-width:340px){.twee{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+.veld label{display:block;font-size:15px;font-weight:700;margin-bottom:5px}
+.veld input,.veld select,.veld textarea{width:100%;font:600 16px/1.4 'Nunito Sans',sans-serif;color:var(--tekst);background:#fff;border:1.5px solid var(--lijn);border-radius:12px;padding:12px 14px;-webkit-appearance:none;appearance:none}
+.veld textarea{min-height:90px;resize:vertical}
+.veld input:focus,.veld select:focus,.veld textarea:focus{outline:none;border-color:var(--merk);box-shadow:0 0 0 3px rgba(124,30,30,.14)}
+.velden .btn{width:100%}
+
+/* footer */
+footer{background:var(--wit);border-top:1px solid var(--lijn);padding:40px 0 22px;font-size:15.5px;color:var(--zacht)}
+.f-grid{display:grid;gap:26px}
+@media(min-width:860px){.f-grid{grid-template-columns:1.4fr 1fr 1fr}}
+@media(max-width:859px){.f-grid{grid-template-columns:1fr 1fr;gap:24px 16px}.f-grid>:first-child{grid-column:1/-1}}
+.f-logo{height:76px;width:76px;margin-bottom:12px}
+footer h4{font-family:'Nunito Sans',sans-serif;font-weight:800;font-size:15px;margin-bottom:10px;color:var(--tekst)}
+footer a{text-decoration:none}
+footer a:hover{color:var(--merk)}
+.f-links a,.f-links span{display:block;padding:2px 0}
+.f-onder{margin-top:30px;padding-top:16px;border-top:1px solid var(--lijn);font-size:13.5px;display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="../" class="logo" aria-label="De Hendrikshoeve, naar de homepage"><img src="../img/6ebe440610a5.png" alt="Logo De Hendrikshoeve, sinds 1903"><span>De Hendrikshoeve</span></a>
+    <ul class="menu">
+      <li><a href="../kerstbomen/" aria-current="page">Kerstbomen</a></li>
+      <li><a href="../aardbeien/">Aardbeien</a></li>
+      <li><a href="#contact">Openingstijden</a></li>
+    </ul>
+    <div class="nav-rechts">
+      <a class="btn" href="https://wa.me/31651148864" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span class="kort">WhatsApp</span><span class="lang">Stuur een WhatsApp</span></a>
+      <button class="hamburger" aria-label="Menu" aria-expanded="false" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="mobiel-menu" id="mobielMenu">
+    <a href="../">Home</a>
+    <a href="../kerstbomen/" aria-current="page">Kerstbomen</a>
+    <a href="../aardbeien/">Aardbeien</a>
+    <a href="#contact">Openingstijden &amp; contact</a>
+  </nav>
+</header>
+
+<main id="top">
+<!-- inhoud -->
+<section class="paginakop">
+  <img src="../img/e535f1a57979.jpg" alt="Takken van een kerstboom met lichtjes">
+  <div class="wrap">
+    <h1>Kerstbomen in Maasdam</h1>
+    <p>Sinds zaterdag 28 november staan onze kerstbomen weer klaar<span class="d-only">. Kom langs en zoek jouw perfecte kerstboom uit</span>.</p>
+    <div class="knoppen">
+      <a class="btn btn--licht" href="https://wa.me/31651148864?text=Hoi%2C%20ik%20heb%20een%20vraag%20over%20de%20kerstbomen." target="_blank" rel="noopener">Stuur een WhatsApp</a>
+      <a class="btn btn--rand" href="#contact">Openingstijden</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap duo">
+    <div class="foto1 staand"><img src="../img/f863ab6084d5.jpg" alt="Een grote, versierde kerstboom van De Hendrikshoeve" loading="lazy"></div>
+    <div>
+      <h2>Zoek jouw perfecte kerstboom uit</h2>
+      <p style="margin-top:14px">Elk jaar verkopen we vanaf eind november kerstbomen bij de hoeve aan de 's-Gravendeelseweg 1. Kom gezellig langs, kijk rustig rond en kies de boom die bij jouw kamer past. Ook voor een echt grote boom ben je bij ons aan het goede adres.</p>
+      <div class="tijdblok">
+        <h3>Openingstijden kerstbomen</h3>
+        <ul>
+          <li><span>Maandag t/m vrijdag</span><b>8:30 – 17:30</b></li>
+          <li><span>Zaterdag</span><b>8:30 – 16:00</b></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="kop">
+      <h2>Zo haal je je kerstboom</h2>
+      <p>Wil je zeker weten dat er een boom in jouw maat staat? Stuur dan eerst even een bericht.</p>
+    </div>
+    <div class="stappen">
+      <div class="stap"><h3>Stuur een WhatsApp</h3><p>Laat weten welke hoogte je zoekt en wanneer je wilt komen. Ook voor vragen over de prijs.</p></div>
+      <div class="stap"><h3>Kom langs bij de hoeve</h3><p>'s-Gravendeelseweg 1 in Maasdam, maandag t/m zaterdag.</p></div>
+      <div class="stap"><h3>Kies jouw boom</h3><p>Zoek de boom uit die je mooi vindt en neem hem meteen mee naar huis.</p></div>
+    </div>
+    <div class="knoppen" style="margin-top:26px"><a class="btn" href="https://wa.me/31651148864?text=Hoi%2C%20ik%20zoek%20een%20kerstboom%20van%20ongeveer%20...%20meter." target="_blank" rel="noopener">Stuur een WhatsApp</a></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap duo omgekeerd">
+    <div class="foto1"><img src="../img/f83f2f6bba28.jpg" alt="Verse aardbeien onder de planten in de tunnelkas" loading="lazy"></div>
+    <div>
+      <h2>Na de kerst: op naar de aardbeien</h2>
+      <p style="margin-top:14px">Rond mei staan de eerste aardbeien uit onze tunnelkas weer klaar, met de kraam voor aardbeienbekers en smoothies en de boerderij-automaat.</p>
+      <a class="verder" href="../aardbeien/">Bekijk het aardbeienseizoen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+<!-- /inhoud -->
+
+<section class="alt" id="contact">
+  <div class="wrap">
+    <div class="kop">
+      <h2>Langskomen of een vraag?</h2>
+      <p>Stuur een WhatsApp met je vraag of wat je wilt komen halen. Dan weet je zeker dat het er is.</p>
+    </div>
+    <div class="contact">
+      <div class="kaart-merk">
+        <h3>De Hendrikshoeve</h3>
+        <div class="tijden"><b>Kerstbomen (nu)</b>Maandag t/m vrijdag 8:30 – 17:30<br>Zaterdag 8:30 – 16:00</div>
+        <div class="tijden"><b>Aardbeienseizoen (vanaf mei)</b>Automaat ma t/m za 9:00 – 21:00<br>Kraam do 18:00 – 21:00 en za 12:00 – 18:00<small>Zondag gesloten. Tijden van seizoen 2026.</small></div>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><a href="https://www.google.com/maps/search/?api=1&amp;query=%27s-Gravendeelseweg+1+3299+LP+Maasdam" target="_blank" rel="noopener">'s-Gravendeelseweg 1<br>3299 LP Maasdam</a></div>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+31651148864">06 51 14 88 64</a></div>
+        <div class="knoppen"><a class="btn btn--licht" href="https://wa.me/31651148864" target="_blank" rel="noopener">Stuur een WhatsApp</a></div>
+      </div>
+      <form class="formulier" id="aanvraag">
+        <h3>Vraag of bestel via WhatsApp</h3>
+        <p>Vul kort in wat je zoekt. Je bericht staat daarna klaar in WhatsApp.</p>
+        <div class="velden">
+          <div class="twee">
+            <div class="veld"><label for="f-naam">Naam</label><input id="f-naam" name="naam" autocomplete="name" required></div>
+            <div class="veld"><label for="f-wat">Waarover?</label>
+              <select id="f-wat" name="wat"><option>Kerstboom</option><option>Aardbeien</option><option>Aardappelen of uien</option><option>Iets anders</option></select>
+            </div>
+          </div>
+          <div class="veld"><label for="f-dag">Wanneer wil je langskomen?</label><input id="f-dag" name="dag" placeholder="bijv. zaterdagochtend"></div>
+          <div class="veld"><label for="f-bericht">Je vraag of bestelling</label><textarea id="f-bericht" name="bericht" placeholder="bijv. een boom van ongeveer 2 meter"></textarea></div>
+          <button class="btn" type="submit">Verstuur via WhatsApp</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <img class="f-logo" src="../img/6ebe440610a5.png" alt="De Hendrikshoeve">
+        <p>Vers van het land, recht van de boerderij. Aardbeien, kerstbomen en de boerderij-automaat in Maasdam, sinds 1903.</p>
+      </div>
+      <div class="f-links">
+        <h4>Menu</h4>
+        <a href="../">Home</a>
+        <a href="../kerstbomen/" aria-current="page">Kerstbomen</a>
+        <a href="../aardbeien/">Aardbeien</a>
+        <a href="#contact">Openingstijden</a>
+      </div>
+      <div class="f-links">
+        <h4>Contact</h4>
+        <a href="https://wa.me/31651148864" target="_blank" rel="noopener">WhatsApp 06 51 14 88 64</a>
+        <span>'s-Gravendeelseweg 1, Maasdam</span>
+        <a href="https://www.facebook.com/deHendrikshoeve" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+    <div class="f-onder"><span>© De Hendrikshoeve, Maasdam</span><span>Voorbeeldontwerp</span></div>
+  </div>
+</footer>
+
+<script>
+  const hb = document.getElementById('hamburger'), mm = document.getElementById('mobielMenu');
+  hb.addEventListener('click', () => { const open = mm.classList.toggle('open'); hb.setAttribute('aria-expanded', open); });
+  mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { mm.classList.remove('open'); hb.setAttribute('aria-expanded', false); }));
+
+  // Formulier: zet het bericht klaar in WhatsApp (geen eigen systeem)
+  document.getElementById('aanvraag').addEventListener('submit', e => {
+    e.preventDefault();
+    const d = Object.fromEntries(new FormData(e.target));
+    const tekst = `Hoi, ik ben ${d.naam}. Ik heb een vraag over: ${d.wat}.` + (d.dag ? `\nIk wil graag langskomen: ${d.dag}.` : '') + (d.bericht ? `\n${d.bericht}` : '');
+    window.open('https://wa.me/31651148864?text=' + encodeURIComponent(tekst), '_blank', 'noopener');
+  });
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5d1c7123fa8948b7a1e419db9d6f201a"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
