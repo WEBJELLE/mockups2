@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://webjelle.github.io/mockups2/cm-tours-terheijden/">
+<meta property="og:title" content="CM Tours &amp; CM Campers | Camper huren in Terheijden">
+<meta property="og:description" content="Huur een complete alkoofcamper bij CM Campers in Terheijden, met keuken, toilet, luifel en fietsendrager. Ook voor dagtochten, personeelsuitjes en vervoer op maat met CM Tours.">
+<meta property="og:image" content="https://webjelle.github.io/mockups2/cm-tours-terheijden/og.jpg">
+<meta property="og:image:secure_url" content="https://webjelle.github.io/mockups2/cm-tours-terheijden/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CM Tours &amp; CM Campers | Camper huren in Terheijden</title>
+<meta name="description" content="Huur een complete alkoofcamper bij CM Campers in Terheijden, met keuken, toilet, luifel en fietsendrager. Ook voor dagtochten, personeelsuitjes en vervoer op maat met CM Tours.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wit:#fff;
+  --grijs:#f5f4f7;
+  --merk:#7b579c;      /* paars uit het logo (de bolletjes) */
+  --merk-donker:#634381;
+  --donker:#2a2134;    /* donkere paarse tint */
+  --tekst:#25222b;
+  --zacht:#5f5b66;
+  --lijn:#e5e2ea;
+  --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{font-family:'Roboto',system-ui,sans-serif;font-size:17px;line-height:1.65;color:var(--tekst);background:var(--wit);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:48px 0}
+@media(min-width:960px){section{padding:64px 0}}
+.alt{background:var(--grijs)}
+h1,h2,h3,h4{color:var(--donker);font-family:'Montserrat',system-ui,sans-serif;font-weight:800;line-height:1.2;letter-spacing:-.01em}
+h2{font-size:27px}
+@media(min-width:960px){h2{font-size:34px}}
+h3{font-size:19px}
+.kop{max-width:680px;margin-bottom:28px}
+.kop p{margin-top:10px;color:var(--zacht)}
+
+/* knoppen */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:700 16px/1 'Montserrat',sans-serif;text-decoration:none;padding:15px 24px;border-radius:999px;border:2px solid var(--merk);background:var(--merk);color:#fff;transition:background .2s,border-color .2s,color .2s;cursor:pointer;white-space:nowrap}
+.btn:hover{background:var(--merk-donker);border-color:var(--merk-donker)}
+.btn--rand{background:transparent;color:#fff;border-color:rgba(255,255,255,.85)}
+.btn--rand:hover{background:#fff;color:var(--donker);border-color:#fff}
+.btn--wit{background:#fff;border-color:#fff;color:var(--merk-donker)}
+.btn--wit:hover{background:var(--grijs);border-color:var(--grijs)}
+.btn--lijn{background:transparent;color:var(--merk-donker)}
+.btn--lijn:hover{background:var(--merk);color:#fff}
+.btn svg{width:18px;height:18px}
+.knoppen{display:flex;flex-wrap:wrap;gap:12px}
+
+/* header */
+.nav{position:sticky;top:0;z-index:50;background:#fff;box-shadow:0 1px 0 var(--lijn)}
+.nav .wrap{height:60px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.logo img{height:28px;width:auto}
+.menu{display:none;list-style:none;gap:30px}
+.menu a{text-decoration:none;font-size:16.5px;font-weight:500;color:var(--tekst)}
+.menu a:hover,.menu a[aria-current]{color:var(--merk)}
+.nav-rechts{display:flex;align-items:center;gap:4px}
+.nav .btn{padding:11px 16px;font-size:14.5px}
+.hamburger{width:40px;height:42px;border:0;background:none;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;cursor:pointer}
+.hamburger span{width:22px;height:2px;background:var(--donker);border-radius:2px}
+.mobiel-menu{display:none;border-top:1px solid var(--lijn);background:#fff}
+.mobiel-menu.open{display:block}
+.mobiel-menu a{display:block;padding:14px 20px;text-decoration:none;font-weight:500;border-bottom:1px solid var(--lijn)}
+.mobiel-menu a[aria-current]{color:var(--merk)}
+@media(min-width:960px){
+  .nav .wrap{height:68px}
+  .logo img{height:38px}
+  .menu{display:flex}
+  .hamburger,.mobiel-menu,.mobiel-menu.open{display:none}
+  .nav .btn{padding:13px 22px;font-size:16px}
+}
+
+/* banner */
+.hero{position:relative;padding:0;display:flex;align-items:center;min-height:min(78vh,600px);color:#fff;overflow:hidden;background:var(--donker)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(42,33,52,.86) 0%,rgba(42,33,52,.62) 38%,rgba(42,33,52,0) 68%)}
+.hero .wrap{position:relative;z-index:1}
+.hero-tekst{max-width:560px;padding:40px 0}
+.hero h1{color:#fff;font-size:48px;margin-bottom:16px}
+.hero p{font-size:19px;margin-bottom:26px;color:#f2eff6}
+@media(max-width:719px){
+  .hero{display:block;padding:0;min-height:0;background:var(--donker)}
+  .hero>img{height:80%;object-position:72% 50%;filter:brightness(1.04) saturate(1.05)}
+  .hero::after{background:linear-gradient(180deg,rgba(42,33,52,0) 0%,rgba(42,33,52,0) 38%,rgba(42,33,52,.74) 58%,#2a2134 80%)}
+  .hero .wrap{padding-top:66vw;padding-bottom:28px}
+  .hero-tekst{padding:0}
+  .hero h1{font-size:28px;margin-bottom:8px}
+  .hero p{font-size:16px;line-height:1.55;margin-bottom:18px}
+  .hero .btn{padding:13px 15px;font-size:14.5px}
+  .hero .knoppen{gap:10px}
+  .d-only{display:none}
+}
+@media(min-width:720px){.m-only{display:none}}
+
+/* swipen op mobiel (desktop blijft een grid) */
+.stipjes{display:none}
+@media(max-width:719px){
+  .wrap .swipe{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:2px 20px 6px;scroll-padding:0 20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .swipe::-webkit-scrollbar{display:none}
+  .swipe>*{flex:0 0 84%;scroll-snap-align:start}
+  .stipjes{display:flex;justify-content:center;gap:7px;margin-top:14px}
+  .stipjes span{width:7px;height:7px;border-radius:50%;background:var(--lijn);transition:background .2s,width .2s}
+  .stipjes span.aan{width:20px;border-radius:4px;background:var(--merk)}
+}
+
+/* keuze direct na de banner */
+.keuze-sectie{padding-top:28px}
+@media(min-width:960px){.keuze-sectie{padding-top:40px}}
+.keuzes{display:grid;gap:12px}
+@media(min-width:720px){.keuzes{grid-template-columns:repeat(2,1fr);gap:20px}}
+.keuze{display:grid;grid-template-columns:40% 1fr;background:#fff;border:1px solid var(--lijn);border-radius:var(--r);overflow:hidden;text-decoration:none;box-shadow:0 10px 26px rgba(42,33,52,.05);transition:transform .2s,box-shadow .2s}
+.keuze:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(42,33,52,.1)}
+.keuze img{width:100%;height:100%;min-height:112px;object-fit:cover}
+.keuze div{padding:14px 14px 14px 16px;display:flex;flex-direction:column;justify-content:center}
+.keuze h3{font-size:17px}
+.keuze p{font-size:14.5px;line-height:1.45;color:var(--zacht);margin:3px 0 6px}
+.keuze .meer{font:800 14.5px/1.2 'Montserrat',sans-serif;color:var(--merk)}
+@media(min-width:720px){
+  .keuze{grid-template-columns:44% 1fr}
+  .keuze img{aspect-ratio:4/3;height:100%}
+  .keuze div{padding:18px 20px 20px}
+  .keuze h3{font-size:20px}
+  .keuze p{font-size:15.5px}
+}
+
+/* duo-opzet */
+.duo{display:grid;gap:28px;align-items:center}
+@media(min-width:900px){.duo{grid-template-columns:1fr 1fr;gap:56px}}
+.duo p+p{margin-top:12px}
+@media(min-width:900px){.duo.omgekeerd>:first-child{order:2}}
+.foto img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
+.vinkjes{list-style:none;display:grid;gap:10px;margin-top:22px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.vinkjes li{display:flex;gap:9px;align-items:flex-start;font-weight:500;font-size:15.5px;line-height:1.45}
+.vinkjes svg{width:20px;height:20px;flex:none;color:var(--merk);margin-top:1px}
+.feiten{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+.feit{background:var(--grijs);border-radius:12px;padding:14px 16px}
+.alt .feit{background:#fff}
+.feit b{display:block;color:var(--donker);font:800 16px/1.3 'Montserrat',sans-serif;margin-bottom:3px}
+.feit span{font-size:14.5px;line-height:1.45;display:block;color:var(--zacht)}
+.soorten{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.soorten span{background:#fff;border:1px solid var(--lijn);border-radius:999px;padding:7px 14px;font-size:15px;font-weight:500}
+
+/* zo werkt het */
+.stappen{list-style:none;display:grid;gap:18px;margin:22px 0 0;counter-reset:s}
+.stappen li{display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:start}
+.stappen li::before{counter-increment:s;content:counter(s);width:40px;height:40px;border-radius:50%;background:var(--merk);color:#fff;font:800 17px/40px 'Montserrat',sans-serif;text-align:center}
+.stappen b{display:block;color:var(--donker);font-size:17.5px}
+.stappen span{font-size:16px;color:var(--zacht)}
+.staand img{width:100%;max-width:440px;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r);margin-left:auto}
+@media(max-width:899px){.staand{display:none}}
+
+/* over */
+.over-foto img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 60%;border-radius:var(--r)}
+
+/* doorklikken */
+.verder{display:inline-flex;align-items:center;gap:8px;margin-top:24px;font-weight:700;font-size:16.5px;color:var(--donker);text-decoration:none;border-bottom:2px solid var(--merk);padding-bottom:3px}
+.verder:hover{color:var(--merk-donker)}
+.verder svg{width:17px;height:17px;transition:transform .2s}
+.verder:hover svg{transform:translateX(3px)}
+
+/* paginakop (subpagina) */
+.paginakop{position:relative;padding:0;color:#fff;overflow:hidden;background:var(--donker)}
+.paginakop>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 55%}
+.paginakop::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(42,33,52,.86) 0%,rgba(42,33,52,.55) 45%,rgba(42,33,52,.05) 78%)}
+.paginakop .wrap{position:relative;z-index:1;min-height:360px;display:flex;flex-direction:column;justify-content:center;padding-top:52px;padding-bottom:52px}
+.paginakop h1{color:#fff;font-size:42px;max-width:640px;margin-bottom:12px}
+.paginakop p{max-width:540px;font-size:18.5px;color:#f2eff6;margin-bottom:24px}
+@media(max-width:719px){
+  .paginakop>img{height:70%;object-position:50% 50%}
+  .paginakop::after{background:linear-gradient(180deg,rgba(42,33,52,0) 0%,rgba(42,33,52,0) 34%,rgba(42,33,52,.75) 54%,#2a2134 70%)}
+  .paginakop .wrap{min-height:0;display:block;padding-top:56vw;padding-bottom:26px}
+  .paginakop h1{font-size:27px;margin-bottom:8px}
+  .paginakop p{font-size:15.5px;line-height:1.55;margin-bottom:16px}
+  .paginakop .btn{padding:13px 15px;font-size:14.5px}
+}
+
+/* campers (subpagina) */
+.campers{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:860px){.campers{gap:24px}}
+.camper{background:#fff;border:1px solid var(--lijn);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 10px 26px rgba(42,33,52,.05)}
+.camper img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.camper div{padding:16px 16px 18px;display:flex;flex-direction:column;flex:1}
+@media(min-width:860px){.camper div{padding:22px 24px 24px}}
+.camper h3{font-size:17px}
+@media(min-width:860px){.camper h3{font-size:21px}}
+.camper p{font-size:15px;line-height:1.5;color:var(--zacht);margin:6px 0 14px;flex:1}
+.camper .btn{align-self:flex-start;padding:11px 16px;font-size:14.5px}
+@media(max-width:559px){.camper p{display:none}.camper div{padding:12px 12px 14px}.camper h3{font-size:15.5px;margin-bottom:10px}.camper .btn{align-self:stretch;padding:11px 10px;font-size:14px}}
+.binnen{display:grid;gap:16px;grid-template-columns:repeat(4,1fr)}
+.binnen figure img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:var(--r)}
+.binnen figcaption{font-weight:700;color:var(--donker);font-size:15.5px;margin-top:10px}
+.kaart-merk{background:var(--merk);color:#fff;border-radius:var(--r);padding:26px 24px}
+.kaart-merk h2,.kaart-merk h3{color:#fff}
+.kaart-merk h3{font-size:22px;margin-bottom:6px}
+.kaart-merk p{color:#f4f0f8}
+.prijsblok{margin-top:36px;display:grid;gap:16px 28px;align-items:center}
+.prijsblok h2{margin-bottom:8px;font-size:25px}
+.prijsblok{margin-top:28px}
+.prijsblok .btn{justify-self:start}
+@media(min-width:860px){.prijsblok{padding:28px 30px}}
+
+/* contact */
+.contact{display:grid;gap:22px}
+@media(min-width:960px){.contact{grid-template-columns:1fr 1.5fr;gap:28px;align-items:start}}
+.regel{display:flex;gap:14px;align-items:flex-start;padding:7px 0;font-size:16.5px}
+.regel svg{width:20px;height:20px;flex:none;margin-top:3px}
+.regel a{text-decoration:none;font-weight:700}
+.regel a:hover{text-decoration:underline}
+.kaart-merk .knoppen{margin-top:16px}
+.formulier{background:#fff;border-radius:18px;padding:26px 22px;border:1px solid var(--lijn)}
+@media(min-width:900px){.formulier{padding:34px 36px}}
+.formulier h3{font-size:23px;margin-bottom:6px}
+.formulier>p{color:var(--zacht);margin-bottom:18px}
+.velden{display:grid;gap:14px}
+.twee{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.veld label{display:block;font-size:15px;font-weight:700;color:var(--tekst);margin-bottom:5px}
+.veld input,.veld select,.veld textarea{width:100%;font:500 16px/1.4 'Roboto',sans-serif;color:var(--tekst);background:#fff;border:1.5px solid var(--lijn);border-radius:12px;padding:12px 14px;-webkit-appearance:none;appearance:none;min-height:48px}
+.veld select{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232a2134' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center/18px;padding-right:38px}
+.veld textarea{min-height:90px;resize:vertical}
+.veld input:focus,.veld select:focus,.veld textarea:focus{outline:none;border-color:var(--merk);box-shadow:0 0 0 3px rgba(123,87,156,.2)}
+.velden .btn{width:100%}
+@media(max-width:959px){.contact .formulier{order:-1}}
+@media(max-width:719px){.binnen.swipe>*{flex-basis:62%}}
+.klein{font-size:14.5px;color:var(--zacht);text-align:center}
+
+/* footer */
+footer{background:var(--wit);border-top:1px solid var(--lijn);padding:40px 0 22px;font-size:15.5px;color:var(--zacht)}
+.f-grid{display:grid;gap:26px}
+@media(min-width:860px){.f-grid{grid-template-columns:1.4fr 1fr 1fr}}
+@media(max-width:859px){.f-grid{grid-template-columns:1fr 1fr;gap:24px 16px}.f-grid>:first-child{grid-column:1/-1}}
+.f-logo{height:34px;width:auto;margin-bottom:14px}
+footer h4{font-weight:800;font-size:15px;margin-bottom:10px}
+footer a{text-decoration:none}
+footer a:hover{color:var(--merk-donker)}
+.f-links a,.f-links span{display:block;padding:2px 0}
+.f-onder{margin-top:30px;padding-top:16px;border-top:1px solid var(--lijn);font-size:13.5px;display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="./" aria-current="page" class="logo" aria-label="CM Tours, naar de homepage"><img src="img/ca9618475e1a.png" alt="CM Tours"></a>
+    <ul class="menu">
+      <li><a href="campers/">Campers</a></li>
+      <li><a href="./#dagtochten">Dagtochten &amp; uitjes</a></li>
+      <li><a href="./#over">Over ons</a></li>
+    </ul>
+    <div class="nav-rechts">
+      <a class="btn" href="#contact"><span class="d-only">Beschikbaarheid aanvragen</span><span class="m-only">Aanvragen</span></a>
+      <button class="hamburger" aria-label="Menu" aria-expanded="false" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="mobiel-menu" id="mobielMenu">
+    <a href="./" aria-current="page">Home</a>
+    <a href="campers/">Campers</a>
+    <a href="./#dagtochten">Dagtochten &amp; uitjes</a>
+    <a href="./#over">Over ons</a>
+    <a href="#contact">Beschikbaarheid aanvragen</a>
+  </nav>
+</header>
+
+<main id="top">
+<!-- inhoud -->
+<section class="hero">
+  <img src="img/ae553456f9d1.jpg" alt="Een camper van CM Campers met uitgedraaide luifel op een camping in de bergen">
+  <div class="wrap">
+    <div class="hero-tekst">
+      <h1>Met de camper eropuit, vanuit Terheijden</h1>
+      <p>Huur een complete camper bij CM Campers<span class="d-only">, met keuken, toilet, luifel en fietsendrager</span>. Stuur ons uw reisdata, dan laten we weten of er een camper vrij is.</p>
+      <div class="knoppen">
+        <a class="btn" href="#contact">Beschikbaarheid aanvragen</a>
+        <a class="btn btn--rand" href="campers/">Bekijk de campers</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="keuze-sectie">
+  <div class="wrap">
+    <div class="keuzes">
+      <a class="keuze" href="campers/">
+        <img src="img/f2d6edd20f83.jpg" alt="Camper van CM Campers met luifel en fietsendrager" loading="lazy">
+        <div><h3>Camper huren</h3><p>Alkoofcampers met keuken, toilet en fietsendrager</p><span class="meer">Bekijk de campers</span></div>
+      </a>
+      <a class="keuze" href="#dagtochten">
+        <img src="img/add466843653.jpg" alt="De touringcar van CM Tours" loading="lazy">
+        <div><h3>Dagtochten &amp; uitjes</h3><p>Compleet verzorgd, voor bedrijven, verenigingen en vrienden</p><span class="meer">Ook op maat</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="campers">
+  <div class="wrap duo">
+    <div class="foto"><img src="img/a7df00e320ba.jpg" alt="Een Rimor-camper van CM Campers bij de duinen, met fietsendrager en stoelen" loading="lazy"></div>
+    <div>
+      <h2>Onze campers</h2>
+      <p style="margin-top:14px">We verhuren ruime alkoofcampers: met een bed boven de cabine, een zithoek, een eigen keuken en een toilet met wastafel. Zo gaat u helemaal op uzelf op pad, naar de kust, de bergen of gewoon een weekend weg.</p>
+      <ul class="vinkjes">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Keuken met koelkast</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Toilet en wastafel</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Zithoek met tafel</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Bed in de alkoof</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Luifel</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Fietsendrager</li>
+      </ul>
+      <div class="knoppen" style="margin-top:26px"><a class="btn" href="#contact">Beschikbaarheid aanvragen</a></div>
+      <a class="verder" href="campers/">Bekijk de campers van binnen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section id="zo-werkt-het">
+  <div class="wrap duo">
+    <div>
+      <h2>Zo regelt u een camper</h2>
+      <ol class="stappen">
+        <li><div><b>Stuur uw reisdata</b><span>Vul hieronder uw vertrek- en terugkomdatum in, of stuur ons direct een WhatsApp.</span></div></li>
+        <li><div><b>U hoort of er een camper vrij is</b><span>We laten weten welke camper beschikbaar is en wat die voor uw periode kost.</span></div></li>
+        <li><div><b>Ophalen in Terheijden</b><span>U haalt de camper bij ons op aan de Berkenhof en gaat op pad.</span></div></li>
+      </ol>
+      <div class="knoppen" style="margin-top:26px"><a class="btn" href="#contact">Beschikbaarheid aanvragen</a></div>
+    </div>
+    <div class="staand"><img src="img/e5186567ef88.jpg" alt="Camper van CM Campers langs de duinen aan zee" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="alt" id="dagtochten">
+  <div class="wrap duo omgekeerd">
+    <div class="foto"><img src="img/add466843653.jpg" alt="De touringcar van CM Tours" loading="lazy" style="aspect-ratio:505/202"></div>
+    <div>
+      <h2>Dagtochten en personeelsuitjes</h2>
+      <p style="margin-top:14px">Een dagje uit met uw vereniging, uw bedrijfsuitje of met vrienden naar een festival: CM Tours verzorgt het compleet. Met goed eten, een gastvrije chauffeur en mooie bestemmingen, in Brabant, de rest van Nederland of net over de grens in België.</p>
+      <p>Heeft u zelf een idee? We denken graag mee en stellen een dagtocht op maat samen. Ook voor ander vervoer kunt u bij ons terecht.</p>
+      <div class="soorten"><span>Verenigingen</span><span>Personeelsfeesten</span><span>Schoolreisjes</span><span>Vriendengroepen</span><span>Vervoer op maat</span></div>
+      <div class="knoppen" style="margin-top:24px">
+        <a class="btn btn--lijn" href="https://wa.me/31654913614?text=Hallo%20CM%20Tours%2C%20ik%20wil%20graag%20meer%20weten%20over%20een%20dagtocht." target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn btn--lijn" href="tel:+31654913614">Bel direct</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="over">
+  <div class="wrap duo">
+    <div class="over-foto"><img src="img/1bdb57b004f0.jpg" alt="Camper in de kleuren van CM Campers" loading="lazy"></div>
+    <div>
+      <h2>Over CM Tours</h2>
+      <p style="margin-top:14px">CM Tours begon in Oosterhout met dagtochten en vervoer op maat. Sinds 2015 zitten we aan de Berkenhof in Terheijden. Inmiddels verhuren we ook campers, onder de naam CM Campers.</p>
+      <p>Bij ons heeft u direct contact met degene die uw camper of dagtocht regelt, via WhatsApp of telefoon.</p>
+      <div class="feiten">
+        <div class="feit"><b>Camperverhuur</b><span>alkoofcampers vanuit Terheijden</span></div>
+        <div class="feit"><b>Dagtochten</b><span>compleet verzorgd of op maat</span></div>
+        <div class="feit"><b>Uitjes</b><span>voor bedrijven en verenigingen</span></div>
+        <div class="feit"><b>Sinds 2015</b><span>aan de Berkenhof in Terheijden</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- /inhoud -->
+
+<section class="alt" id="contact">
+  <div class="wrap">
+    <div class="kop">
+      <h2>Beschikbaarheid aanvragen</h2>
+      <p>Vul uw reisdata in. Uw aanvraag gaat via WhatsApp naar ons toe, dan laten we weten of er een camper vrij is en wat het kost.</p>
+    </div>
+    <div class="contact">
+      <div class="kaart-merk">
+        <h3>Direct contact</h3>
+        <p>Liever even overleggen, of een vraag over een dagtocht? Bel of app ons.</p>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+31654913614">06 54 91 36 14</a></div>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:info@cmtours.nl">info@cmtours.nl</a></div>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><a href="https://www.google.com/maps/search/?api=1&amp;query=Berkenhof+1+Terheijden" target="_blank" rel="noopener">Berkenhof 1<br>4844 ST Terheijden</a></div>
+        <div class="knoppen"><a class="btn btn--wit" href="tel:+31654913614">Bel direct</a><a class="btn btn--wit" href="https://wa.me/31654913614" target="_blank" rel="noopener">WhatsApp</a></div>
+      </div>
+      <form class="formulier" id="aanvraag">
+        <h3>Is er een camper vrij?</h3>
+        <p>We reageren via WhatsApp.</p>
+        <div class="velden">
+          <div class="twee">
+            <div class="veld"><label for="f-van">Vertrek</label><input id="f-van" name="van" type="date" required></div>
+            <div class="veld"><label for="f-tot">Terug</label><input id="f-tot" name="tot" type="date" required></div>
+          </div>
+          <div class="twee">
+            <div class="veld"><label for="f-pers">Personen</label><select id="f-pers" name="pers"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
+            <div class="veld"><label for="f-naam">Uw naam</label><input id="f-naam" name="naam" autocomplete="name" required></div>
+          </div>
+          <div class="veld"><label for="f-vraag">Vraag of opmerking <span style="font-weight:400;color:var(--zacht)">(niet verplicht)</span></label><textarea id="f-vraag" name="vraag" placeholder="Bijvoorbeeld: we nemen twee fietsen mee"></textarea></div>
+          <button class="btn" type="submit">Beschikbaarheid aanvragen</button>
+          <p class="klein">U komt in WhatsApp met uw aanvraag al ingevuld.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <img class="f-logo" src="img/ca9618475e1a.png" alt="CM Tours">
+        <p>Camperverhuur, dagtochten en personeelsuitjes vanuit Terheijden.</p>
+      </div>
+      <div class="f-links">
+        <h4>Menu</h4>
+        <a href="campers/">Campers</a>
+        <a href="./#dagtochten">Dagtochten &amp; uitjes</a>
+        <a href="./#over">Over ons</a>
+        <a href="#contact">Beschikbaarheid aanvragen</a>
+      </div>
+      <div class="f-links">
+        <h4>Contact</h4>
+        <a href="tel:+31654913614">06 54 91 36 14</a>
+        <a href="mailto:info@cmtours.nl">info@cmtours.nl</a>
+        <span>Berkenhof 1, Terheijden</span>
+        <a href="https://www.facebook.com/CMToursOosterhout/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+    <div class="f-onder"><span>© CM Tours · CM Campers</span><span>Voorbeeldontwerp</span></div>
+  </div>
+</footer>
+
+<script>
+  const hb = document.getElementById('hamburger'), mm = document.getElementById('mobielMenu');
+  hb.addEventListener('click', () => { const open = mm.classList.toggle('open'); hb.setAttribute('aria-expanded', open); });
+  mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { mm.classList.remove('open'); hb.setAttribute('aria-expanded', false); }));
+
+  // Swipe-rijen op mobiel: stipjes eronder die meelopen
+  document.querySelectorAll('.swipe').forEach(rij => {
+    const kids = [...rij.children], dots = document.createElement('div');
+    dots.className = 'stipjes';
+    dots.innerHTML = kids.map(() => '<span></span>').join('');
+    rij.after(dots);
+    const zet = () => {
+      const eind = rij.scrollLeft >= rij.scrollWidth - rij.clientWidth - 4;
+      const i = eind ? kids.length - 1 : Math.round(rij.scrollLeft / (kids[1] ? kids[1].offsetLeft - kids[0].offsetLeft : 1));
+      [...dots.children].forEach((d, j) => d.classList.toggle('aan', j === Math.min(i, kids.length - 1)));
+    };
+    rij.addEventListener('scroll', zet, {passive: true});
+    zet();
+  });
+
+  // Beschikbaarheid: aanvraag als WhatsApp-bericht klaarzetten
+  const f = document.getElementById('aanvraag');
+  const van = document.getElementById('f-van'), tot = document.getElementById('f-tot');
+  van.min = tot.min = new Date().toISOString().slice(0, 10);
+  van.addEventListener('change', () => { tot.min = van.value; if (tot.value && tot.value < van.value) tot.value = ''; });
+  const dag = d => new Date(d).toLocaleDateString('nl-NL', {weekday: 'short', day: 'numeric', month: 'long', year: 'numeric'});
+  document.querySelectorAll('a[data-camper]').forEach(a => a.addEventListener('click', () => {
+    const v = document.getElementById('f-vraag'); if (!v.value) v.value = 'Interesse in de ' + a.dataset.camper + '.';
+  }));
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    let t = `Hallo CM Campers, is er een camper vrij van ${dag(van.value)} tot ${dag(tot.value)}? We zijn met ${f.pers.value} personen.`;
+    if (f.vraag.value.trim()) t += ' ' + f.vraag.value.trim();
+    t += ` Groet, ${f.naam.value.trim()}`;
+    window.open('https://wa.me/31654913614?text=' + encodeURIComponent(t), '_blank');
+  });
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5d1c7123fa8948b7a1e419db9d6f201a"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
