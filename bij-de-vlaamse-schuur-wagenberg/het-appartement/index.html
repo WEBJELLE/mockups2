@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://webjelle.github.io/mockups2/bij-de-vlaamse-schuur-wagenberg/het-appartement/">
+<meta property="og:title" content="Het appartement | Bij de Vlaamse Schuur in Wagenberg">
+<meta property="og:description" content="Vakantieappartement van 75 m² in Wagenberg: woonkamer met keukenblok, slaapkamer met boxspring, badkamer en suite en een eigen patio. Bekijk de foto&#x27;s, prijzen en voorzieningen.">
+<meta property="og:image" content="https://webjelle.github.io/mockups2/bij-de-vlaamse-schuur-wagenberg/og.jpg">
+<meta property="og:image:secure_url" content="https://webjelle.github.io/mockups2/bij-de-vlaamse-schuur-wagenberg/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Het appartement | Bij de Vlaamse Schuur in Wagenberg</title>
+<meta name="description" content="Vakantieappartement van 75 m² in Wagenberg: woonkamer met keukenblok, slaapkamer met boxspring, badkamer en suite en een eigen patio. Bekijk de foto's, prijzen en voorzieningen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wit:#fff;
+  --grijs:#f2f5f8;       /* licht, koel grijs */
+  --merk:#2e75b5;        /* blauw uit het logo */
+  --merk-donker:#225a8c;
+  --zand:#96b5d1;        /* lichtblauw uit het logo */
+  --tekst:#1c2733;
+  --zacht:#5a6672;
+  --lijn:#e1e7ee;
+  --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{font-family:'Figtree',system-ui,sans-serif;font-size:17px;line-height:1.65;color:var(--tekst);background:var(--wit);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:48px 0}
+@media(min-width:960px){section{padding:64px 0}}
+.alt{background:var(--grijs)}
+h1,h2{font-family:'Fraunces',Georgia,serif;font-weight:700;line-height:1.15;letter-spacing:-.005em}
+h3,h4{font-weight:800;line-height:1.25}
+h2{font-size:29px;color:var(--merk-donker)}
+@media(min-width:960px){h2{font-size:36px}}
+h3{font-size:20px}
+.kop{max-width:680px;margin-bottom:28px}
+.kop p{margin-top:10px;color:var(--zacht)}
+
+/* knoppen */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:700 16px/1 'Figtree',sans-serif;text-decoration:none;padding:15px 24px;border-radius:999px;border:2px solid var(--merk);background:var(--merk);color:#fff;transition:background .2s,border-color .2s,color .2s;cursor:pointer;white-space:nowrap}
+.btn:hover{background:var(--merk-donker);border-color:var(--merk-donker)}
+.btn--rand{background:transparent;color:#fff;border-color:rgba(255,255,255,.85)}
+.btn--rand:hover{background:#fff;color:var(--merk);border-color:#fff}
+.btn--wit{background:#fff;border-color:#fff;color:var(--merk-donker)}
+.btn--wit:hover{background:#e6eef6;border-color:#e6eef6;color:var(--merk-donker)}
+.btn svg{width:19px;height:19px}
+.knoppen{display:flex;flex-wrap:wrap;gap:12px}
+
+/* header */
+.nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--lijn)}
+.nav .wrap{height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{display:block;flex:none}
+.logo img{height:50px;width:auto}
+.menu{display:none;list-style:none;gap:30px}
+.menu a{text-decoration:none;font-size:16.5px;font-weight:600;color:var(--tekst)}
+.menu a:hover,.menu a[aria-current]{color:var(--merk)}
+.menu a[aria-current]{box-shadow:inset 0 -2px 0 var(--merk)}
+.nav-rechts{display:flex;align-items:center;gap:6px}
+.nav .btn{padding:11px 18px;font-size:15px}
+.hamburger{width:42px;height:42px;border:0;background:none;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;cursor:pointer}
+.hamburger span{width:22px;height:2px;background:var(--tekst);border-radius:2px}
+.mobiel-menu{display:none;border-top:1px solid var(--lijn);background:#fff}
+.mobiel-menu.open{display:block}
+.mobiel-menu a{display:block;padding:14px 20px;text-decoration:none;font-weight:700;color:var(--tekst);border-bottom:1px solid var(--lijn)}
+.mobiel-menu a[aria-current]{color:var(--merk);background:var(--grijs)}
+@media(min-width:960px){
+  .nav .wrap{height:68px}
+  .logo img{height:54px}
+  .menu{display:flex}
+  .hamburger,.mobiel-menu,.mobiel-menu.open{display:none}
+  .nav .btn{padding:13px 22px;font-size:16px}
+}
+
+/* banner */
+.hero{position:relative;padding:0;display:flex;align-items:center;min-height:min(80vh,640px);color:#fff;overflow:hidden;background:#13293d}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,33,50,.84) 0%,rgba(15,33,50,.6) 40%,rgba(15,33,50,0) 72%)}
+.hero .wrap{position:relative;z-index:1;padding-top:48px;padding-bottom:48px}
+.hero-tekst{max-width:600px}
+.hero h1{color:#fff;font-size:52px;margin-bottom:16px}
+.hero p{font-size:19px;margin-bottom:26px;color:#eaf0f6}
+.hero-review{display:inline-flex;align-items:center;gap:14px;margin-top:30px;padding:12px 18px;border-radius:14px;background:rgba(255,255,255,.14);backdrop-filter:blur(6px);font-size:15px;color:#eaf0f6}
+.hero-review strong{font-size:26px;color:#fff;line-height:1}
+@media(max-width:719px){
+  .hero{display:block;padding:0;min-height:0;background:#13293d}
+  .hero>img{height:86%;object-position:64% 50%;filter:brightness(1.05) saturate(1.05)}
+  .hero::after{background:linear-gradient(180deg,rgba(19,41,61,0) 0%,rgba(19,41,61,0) 36%,rgba(19,41,61,.72) 60%,#13293d 86%)}
+  .hero .wrap{padding-top:76vw;padding-bottom:28px}
+  .hero h1{font-size:28px;margin-bottom:8px}
+  .hero p{font-size:16px;line-height:1.55;margin-bottom:18px}
+  .hero .btn{padding:13px 16px;font-size:15px}
+  .hero .knoppen{gap:10px}
+  .hero-review,.d-only{display:none}
+}
+
+/* swipen op mobiel (desktop blijft een grid) */
+.stipjes{display:none}
+@media(max-width:719px){
+  .wrap .swipe{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:2px 20px 6px;scroll-padding:0 20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .swipe::-webkit-scrollbar{display:none}
+  .swipe>*{flex:0 0 84%;scroll-snap-align:start}
+  .stipjes{display:flex;justify-content:center;gap:7px;margin-top:14px}
+  .stipjes span{width:7px;height:7px;border-radius:50%;background:var(--lijn);transition:background .2s,width .2s}
+  .stipjes span.aan{width:20px;border-radius:4px;background:var(--merk)}
+}
+
+/* het appartement */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.chips span{background:var(--grijs);border-radius:999px;padding:5px 13px;font-size:14.5px;font-weight:700;color:var(--tekst)}
+.ruimtes{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:900px){.ruimtes{grid-template-columns:repeat(4,1fr);gap:20px}}
+.ruimte{background:#fff;border:1px solid var(--lijn);border-radius:16px;overflow:hidden;box-shadow:0 8px 24px rgba(20,45,70,.06)}
+.ruimte img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.ruimte div{padding:14px 16px 16px}
+.ruimte h3{font-size:18px;margin-bottom:2px}
+.ruimte p{font-size:15px;line-height:1.5;color:var(--zacht)}
+@media(max-width:719px){.ruimte div{padding:10px 12px 12px}.ruimte h3{font-size:16px}.ruimte p{font-size:13.5px}}
+.verder{display:inline-flex;align-items:center;gap:8px;margin-top:24px;font-weight:800;font-size:16.5px;color:var(--merk);text-decoration:none;border-bottom:2px solid var(--zand);padding-bottom:3px}
+.verder:hover{color:var(--merk-donker);border-color:var(--merk)}
+.verder svg{width:17px;height:17px;transition:transform .2s}
+.verder:hover svg{transform:translateX(3px)}
+
+/* duo (foto + tekst) */
+.duo{display:grid;gap:28px;align-items:center}
+@media(min-width:900px){.duo{grid-template-columns:1fr 1fr;gap:56px}}
+.duo p+p{margin-top:12px}
+.foto img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
+.fotos-twee{display:grid;grid-template-columns:1.4fr 1fr;gap:12px}
+.fotos-twee img{width:100%;height:100%;min-height:0;object-fit:cover;border-radius:var(--r)}
+.fotos-twee img:first-child{aspect-ratio:4/3.4}
+.vinkjes{list-style:none;display:grid;gap:8px;margin-top:20px}
+.vinkjes li{position:relative;padding-left:30px;font-size:16.5px}
+.vinkjes li::before{content:"";position:absolute;left:0;top:4px;width:20px;height:20px;border-radius:50%;background:var(--merk) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/13px no-repeat}
+
+/* sfeerfoto's */
+.sfeer{display:grid;gap:14px;margin-top:36px}
+@media(min-width:720px){.sfeer{grid-template-columns:repeat(4,1fr)}}
+.sfeer img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r)}
+@media(max-width:719px){.wrap .sfeer.swipe{margin-top:28px}.sfeer img{aspect-ratio:4/3}}
+
+/* reviews */
+.score-kop{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:12px}
+.score-kop strong{font-size:36px;line-height:1;color:var(--tekst)}
+.score-kop .cijfer{display:inline-flex;align-items:center;justify-content:center;min-width:52px;height:44px;padding:0 10px;border-radius:10px 10px 10px 2px;background:var(--merk-donker);color:#fff;font-size:22px;font-weight:800}
+.score-kop span{color:var(--zacht);font-size:15.5px}
+.reviews{display:grid;gap:16px}
+@media(min-width:760px){.reviews{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.reviews{grid-template-columns:repeat(4,1fr)}}
+.review{background:var(--grijs);border-radius:var(--r);padding:22px 22px 18px;display:flex;flex-direction:column}
+.review p{font-size:16px;flex:1}
+.review b{display:block;margin-top:14px}
+.review small{color:var(--zacht);font-size:14px}
+.ook{margin-top:20px;font-size:15.5px;color:var(--zacht)}
+.ook b{color:var(--tekst)}
+
+/* feiten */
+.feiten{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+.feit{background:var(--grijs);border-radius:12px;padding:14px 16px}
+.alt .feit{background:#fff}
+.feit b{display:block;color:var(--merk-donker);font-size:17px;font-weight:800;margin-bottom:2px}
+.feit span{font-size:14.5px;line-height:1.45;display:block;color:var(--zacht)}
+
+/* omgeving */
+.plekken{display:grid;gap:14px;margin-top:26px}
+@media(min-width:640px){.plekken{grid-template-columns:1fr 1fr}}
+@media(min-width:960px){.plekken{grid-template-columns:repeat(4,1fr);gap:18px}}
+.plek{background:var(--grijs);border-radius:var(--r);padding:20px 22px}
+.plek .tijd{display:inline-block;font-size:14px;font-weight:800;color:var(--merk);background:#fff;border-radius:999px;padding:3px 11px;margin-bottom:10px}
+.plek h3{font-size:18px;margin-bottom:6px}
+.plek p{font-size:15.5px;color:var(--zacht)}
+@media(max-width:719px){.wrap .plekken.swipe{margin-top:22px}}
+.verder-weg{margin-top:20px;font-size:15.5px;color:var(--zacht)}
+.verder-weg b{color:var(--tekst)}
+
+/* contact */
+.contact{display:grid;gap:22px}
+@media(min-width:960px){.contact{grid-template-columns:1fr 1.5fr;gap:28px;align-items:start}}
+.kaart-merk{background:var(--merk);color:#fff;border-radius:var(--r);padding:28px 26px}
+.kaart-merk h3{font-size:24px;margin-bottom:8px}
+.kaart-merk p{margin-bottom:14px;color:#e3edf7}
+.kaart-merk a:not(.btn){color:#fff}
+.regel{display:flex;gap:14px;align-items:flex-start;padding:8px 0;font-size:16.5px}
+.regel svg{width:20px;height:20px;flex:none;margin-top:3px}
+.regel a{text-decoration:none;font-weight:700;word-break:break-word}
+.regel a:hover{text-decoration:underline}
+.kaart-merk .knoppen{margin-top:18px}
+.kort{list-style:none;margin:18px 0 0;border-top:1px solid rgba(255,255,255,.25)}
+.kort li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.25);font-size:15.5px}
+.kort li b{white-space:nowrap}
+.formulier{background:#fff;border-radius:18px;padding:28px 24px;border:1px solid var(--lijn)}
+@media(min-width:900px){.formulier{padding:34px 36px}}
+.formulier h3{font-size:24px;margin-bottom:6px}
+.formulier>p{color:var(--zacht);margin-bottom:18px}
+.velden{display:grid;gap:14px}
+.twee{display:grid;gap:14px}
+@media(min-width:360px){.twee{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+.veld label{display:block;font-size:15px;font-weight:700;color:var(--tekst);margin-bottom:5px}
+.veld input,.veld select,.veld textarea{width:100%;font:500 16px/1.4 'Figtree',sans-serif;color:var(--tekst);background:#fff;border:1.5px solid var(--lijn);border-radius:12px;padding:12px 14px;-webkit-appearance:none;appearance:none}
+.veld textarea{min-height:100px;resize:vertical}
+.veld input:focus,.veld select:focus,.veld textarea:focus{outline:none;border-color:var(--merk);box-shadow:0 0 0 3px rgba(46,117,181,.15)}
+.velden .btn{width:100%}
+
+/* paginakop (banner van een subpagina) */
+.paginakop{position:relative;padding:0;color:#fff;overflow:hidden;background:#13293d}
+.paginakop>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.paginakop::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,33,50,.84) 0%,rgba(15,33,50,.58) 45%,rgba(15,33,50,.05) 78%)}
+.paginakop .wrap{position:relative;z-index:1;min-height:380px;display:flex;flex-direction:column;justify-content:center;padding-top:56px;padding-bottom:56px}
+.paginakop h1{color:#fff;font-size:44px;max-width:640px;margin-bottom:12px}
+.paginakop p{max-width:560px;font-size:18.5px;color:#eaf0f6;margin-bottom:24px}
+@media(max-width:719px){
+  .paginakop>img{height:72%;filter:brightness(1.04) saturate(1.05)}
+  .paginakop::after{background:linear-gradient(180deg,rgba(19,41,61,0) 0%,rgba(19,41,61,0) 34%,rgba(19,41,61,.75) 56%,#13293d 72%)}
+  .paginakop .wrap{min-height:0;display:block;padding-top:54vw;padding-bottom:26px}
+  .paginakop h1{font-size:27px;margin-bottom:8px}
+  .paginakop p{font-size:15.5px;line-height:1.55;margin-bottom:16px}
+  .paginakop .btn{padding:13px 16px;font-size:15px}
+}
+
+/* subpagina het appartement */
+.verblijf-kop{display:grid;gap:18px;margin-bottom:26px}
+@media(min-width:900px){.verblijf-kop{grid-template-columns:1.2fr 1fr;gap:56px;align-items:start}}
+.verblijf-kop h2{margin-bottom:12px}
+.verblijf-kop p+p{margin-top:12px}
+.kenmerken{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.galerij{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.galerij img{width:100%;height:100%;object-fit:cover;border-radius:12px;aspect-ratio:4/3}
+@media(min-width:900px){
+  .galerij{grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:14px}
+  .galerij img{aspect-ratio:auto}
+  .galerij .hoog{grid-row:span 2}
+  .galerij .breed{grid-column:span 2}
+}
+@media(max-width:899px){.galerij .d-blok{display:none}}
+.groepen{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:900px){.groepen{grid-template-columns:repeat(4,1fr);gap:18px}}
+.groep{background:#fff;border-radius:var(--r);padding:18px 18px 16px}
+.groep h3{font-size:17px;color:var(--merk-donker);margin-bottom:8px}
+.groep ul{list-style:none;display:grid;gap:5px}
+.groep li{position:relative;padding-left:16px;font-size:15px;line-height:1.45}
+.groep li::before{content:"";position:absolute;left:2px;top:8px;width:6px;height:6px;border-radius:50%;background:var(--zand)}
+@media(max-width:719px){.groep{padding:14px 14px 12px}.groep li{font-size:14px}}
+.weetjes{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:900px){.weetjes{grid-template-columns:repeat(4,1fr);gap:16px}}
+
+/* footer */
+footer{background:var(--wit);border-top:1px solid var(--lijn);padding:40px 0 22px;font-size:15.5px;color:var(--zacht)}
+.f-grid{display:grid;gap:26px}
+@media(min-width:860px){.f-grid{grid-template-columns:1.4fr 1fr 1fr}}
+@media(max-width:859px){.f-grid{grid-template-columns:1fr 1fr;gap:24px 16px}.f-grid>:first-child{grid-column:1/-1}}
+.f-logo img{height:64px;width:auto;margin-bottom:10px}
+footer h4{font-size:15px;margin-bottom:10px;color:var(--tekst)}
+footer a{text-decoration:none}
+footer a:hover{color:var(--merk)}
+.f-links a,.f-links span{display:block;padding:2px 0}
+.f-onder{margin-top:30px;padding-top:16px;border-top:1px solid var(--lijn);font-size:13.5px;display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="../" class="logo" aria-label="Bij de Vlaamse Schuur, naar de homepage"><img src="../img/81a79be4fb69.png" alt="Bij de Vlaamse Schuur"></a>
+    <ul class="menu">
+      <li><a href="../het-appartement/" aria-current="page">Het appartement</a></li>
+      <li><a href="../#tuin">Tuin &amp; dieren</a></li>
+      <li><a href="../#omgeving">Omgeving</a></li>
+      <li><a href="../#over-ons">Over ons</a></li>
+    </ul>
+    <div class="nav-rechts">
+      <a class="btn" href="#contact">Reserveren</a>
+      <button class="hamburger" aria-label="Menu" aria-expanded="false" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="mobiel-menu" id="mobielMenu">
+    <a href="../">Home</a>
+    <a href="../het-appartement/" aria-current="page">Het appartement</a>
+    <a href="../#tuin">Tuin &amp; dieren</a>
+    <a href="../#omgeving">Omgeving</a>
+    <a href="../#over-ons">Over ons</a>
+    <a href="#contact">Reserveren</a>
+  </nav>
+</header>
+
+<main id="top">
+<!-- inhoud -->
+<section class="paginakop">
+  <img src="../img/9c490b806f97.jpg" alt="Woonkamer van het appartement met zithoek en eethoek" style="object-position:50% 60%">
+  <div class="wrap">
+    <h1>Het appartement</h1>
+    <p>Een sfeervol huisje van 75 m² tegenover onze woonboerderij<span class="d-only">, met een eigen ingang, een kleine patio en onze grote tuin om in rond te lopen</span>.</p>
+    <div class="knoppen">
+      <a class="btn btn--wit" href="#contact">Reserveren</a>
+      <a class="btn btn--rand" href="https://wa.me/31636501973" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section id="ruimte">
+  <div class="wrap">
+    <div class="verblijf-kop">
+      <div>
+        <h2>Alles wat je nodig hebt, met een eigen sfeer</h2>
+        <p>Het appartement bestaat uit een woonkamer met zithoek, bureautje, eettafel en keukenblok, een apart toilet, en een slaapkamer met comfortabele boxspring, grote hang- en legkast en een badkamer en suite met douche.</p>
+        <p>Het is 24 uur per dag toegankelijk via een eigen, afsluitbare ingang. Met al eerder gebruikte materialen, tweedekansproducten en opknappers hebben we het zelf opgebouwd en ingericht.</p>
+      </div>
+      <div class="kenmerken">
+        <div class="feit"><b>75 m²</b><span>woonkamer, slaapkamer, badkamer</span></div>
+        <div class="feit"><b>2 personen</b><span>+ 2 op de slaapbank</span></div>
+        <div class="feit"><b>Eigen ingang</b><span>24 uur per dag toegankelijk</span></div>
+        <div class="feit"><b>Eigen patio</b><span>voor jullie privégebruik</span></div>
+      </div>
+    </div>
+    <div class="galerij">
+      <img class="breed" src="../img/b8b28d2a7fff.jpg" alt="Woonkamer met bank, fauteuil en tv" loading="lazy">
+      <img class="hoog" src="../img/7643d409af95.jpg" alt="Badkamer met douche" loading="lazy">
+      <img src="../img/859e16edec32.jpg" alt="Slaapkamer met boxspring" loading="lazy">
+      <img src="../img/627a7b9488be.jpg" alt="Eettafel bij de openslaande deuren" loading="lazy">
+      <img src="../img/d00b7f17f698.jpg" alt="Keukenblok met koelkast en oven" loading="lazy">
+      <img class="hoog d-blok" src="../img/688361894201.jpg" alt="Leesfauteuil in de woonkamer" loading="lazy">
+      <img src="../img/ce3d9b88047e.jpg" alt="Bureautje met koffiezetapparaat" loading="lazy">
+      <img class="breed" src="../img/47d143de33fb.jpg" alt="Eethoek met keukenblok" loading="lazy">
+      <img src="../img/f0d450d1fa83.jpg" alt="Eigen patio" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="voorzieningen">
+  <div class="wrap">
+    <div class="kop">
+      <h2>Voorzieningen</h2>
+      <p>Zodat je precies weet wat je bij ons kunt verwachten.</p>
+    </div>
+    <div class="groepen">
+      <div class="groep"><h3>Wonen</h3><ul><li>Zithoek</li><li>Flatscreen-tv</li><li>Bureautje</li><li>Gratis wifi</li></ul></div>
+      <div class="groep"><h3>Keukenblok</h3><ul><li>Koelkast en oven</li><li>Koffiezetapparaat</li><li>Waterkoker</li><li>Eettafel</li></ul></div>
+      <div class="groep"><h3>Slapen</h3><ul><li>Boxspring</li><li>Tweepersoonsbed of 2 eenpersoonsbedden</li><li>Grote hang- en legkast</li><li>Slaapbank in de woonkamer</li></ul></div>
+      <div class="groep"><h3>Badkamer</h3><ul><li>Badkamer en suite</li><li>Douche</li><li>Apart toilet</li><li>Handdoeken en beddengoed</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="prijzen">
+  <div class="wrap">
+    <div class="kop">
+      <h2>Prijzen en goed om te weten</h2>
+      <p>Inclusief gas, water, elektriciteit en verwarming. In het hoogseizoen en rond de feestdagen gelden afwijkende prijzen.</p>
+    </div>
+    <div class="weetjes">
+      <div class="feit"><b>€&nbsp;109 per nacht</b><span>Voor 1 of 2 personen, excl. toeristenbelasting (€&nbsp;1,75&nbsp;pppn).</span></div>
+      <div class="feit"><b>Extra personen</b><span>€&nbsp;42 pppn op de slaapbank in de woonkamer.</span></div>
+      <div class="feit"><b>Minimaal 2 nachten</b><span>In vakanties kan een ander minimum gelden.</span></div>
+      <div class="feit"><b>In- en uitchecken</b><span>Inchecken 15:00 – 20:00, uitchecken vóór 10:30.</span></div>
+      <div class="feit"><b>Geen ontbijt</b><span>Er zit een bakker in het dorp, supermarkten zijn vlakbij.</span></div>
+      <div class="feit"><b>Parkeren en fietsen</b><span>Gratis parkeren, fietsen overdekt stallen en opladen.</span></div>
+      <div class="feit"><b>Geen huisdieren</b><span>We hebben zelf dieren op het erf.</span></div>
+      <div class="feit"><b>Met kinderen</b><span>Welkom, maar het huisje is minder geschikt voor kleine kinderen.</span></div>
+    </div>
+  </div>
+</section>
+<!-- /inhoud -->
+
+<section class="alt" id="contact">
+  <div class="wrap">
+    <div class="kop">
+      <h2>Reserveren</h2>
+      <p>Vul je datums in en we zetten het bericht voor je klaar in WhatsApp. Je boekt rechtstreeks bij ons.</p>
+    </div>
+    <div class="contact">
+      <div class="kaart-merk">
+        <h3>Vragen? Stuur gerust een berichtje.</h3>
+        <p>We helpen je graag verder.</p>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+31636501973">06 3650 1973</a></div>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:bijdevlaamseschuur@gmail.com">bijdevlaamseschuur@gmail.com</a></div>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Hofstad 11<br>4845 EL Wagenberg</span></div>
+        <ul class="kort">
+          <li><span>Minimaal</span><b>2 nachten</b></li>
+          <li><span>Inchecken</span><b>15:00 – 20:00</b></li>
+          <li><span>Uitchecken</span><b>vóór 10:30</b></li>
+        </ul>
+        <div class="knoppen"><a class="btn btn--wit" href="https://wa.me/31636501973" target="_blank" rel="noopener">WhatsApp</a></div>
+      </div>
+      <form class="formulier" id="aanvraag">
+        <h3>Je reserveringsaanvraag</h3>
+        <p>Voor 1 of 2 personen, eventueel 2 extra op de slaapbank. Vanaf 2 nachten.</p>
+        <div class="velden">
+          <div class="twee">
+            <div class="veld"><label for="f-aankomst">Aankomst</label><input id="f-aankomst" name="aankomst" type="date" required></div>
+            <div class="veld"><label for="f-vertrek">Vertrek</label><input id="f-vertrek" name="vertrek" type="date" required></div>
+          </div>
+          <div class="twee">
+            <div class="veld"><label for="f-aantal">Personen</label><select id="f-aantal" name="aantal"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></div>
+            <div class="veld"><label for="f-bed">Bedkeuze</label><select id="f-bed" name="bed"><option>2-persoonsbed</option><option>2 losse bedden</option></select></div>
+          </div>
+          <div class="veld"><label for="f-naam">Naam</label><input id="f-naam" name="naam" autocomplete="name" required></div>
+          <div class="veld"><label for="f-bericht">Opmerking</label><textarea id="f-bericht" name="bericht" placeholder="Bijvoorbeeld een allergie voor dieren of een vraag"></textarea></div>
+          <button class="btn" type="submit">Reserveren via WhatsApp</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <a class="f-logo" href="../"><img src="../img/81a79be4fb69.png" alt="Bij de Vlaamse Schuur"></a>
+        <p>Vakantieappartement in een landelijke omgeving, tegenover woonboerderij De Vlaamse Schuur in Wagenberg.</p>
+      </div>
+      <div class="f-links">
+        <h4>Menu</h4>
+        <a href="../het-appartement/" aria-current="page">Het appartement</a>
+        <a href="../#tuin">Tuin &amp; dieren</a>
+        <a href="../#omgeving">Omgeving</a>
+        <a href="../#over-ons">Over ons</a>
+      </div>
+      <div class="f-links">
+        <h4>Contact</h4>
+        <a href="tel:+31636501973">06 3650 1973</a>
+        <a href="https://wa.me/31636501973" target="_blank" rel="noopener">WhatsApp</a>
+        <span>Hofstad 11, Wagenberg</span>
+      </div>
+    </div>
+    <div class="f-onder"><span>© Bij de Vlaamse Schuur · KvK 78464579</span><span>Voorbeeldontwerp</span></div>
+  </div>
+</footer>
+
+<script>
+  const hb = document.getElementById('hamburger'), mm = document.getElementById('mobielMenu');
+  hb.addEventListener('click', () => { const open = mm.classList.toggle('open'); hb.setAttribute('aria-expanded', open); });
+  mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { mm.classList.remove('open'); hb.setAttribute('aria-expanded', false); }));
+
+  // Swipe-rijen op mobiel: stipjes eronder die meelopen
+  document.querySelectorAll('.swipe').forEach(rij => {
+    const kids = [...rij.children], dots = document.createElement('div');
+    dots.className = 'stipjes';
+    dots.innerHTML = kids.map(() => '<span></span>').join('');
+    rij.after(dots);
+    const zet = () => {
+      const eind = rij.scrollLeft >= rij.scrollWidth - rij.clientWidth - 4;
+      const i = eind ? kids.length - 1 : Math.round(rij.scrollLeft / (kids[1] ? kids[1].offsetLeft - kids[0].offsetLeft : 1));
+      [...dots.children].forEach((d, j) => d.classList.toggle('aan', j === Math.min(i, kids.length - 1)));
+    };
+    rij.addEventListener('scroll', zet, {passive: true});
+    zet();
+  });
+
+  // Reserveren: zet het bericht klaar in WhatsApp
+  document.getElementById('aanvraag').addEventListener('submit', e => {
+    e.preventDefault();
+    const d = Object.fromEntries(new FormData(e.target));
+    const tekst = `Hallo, ik wil graag een reservering aanvragen bij Bij de Vlaamse Schuur.\nAankomst: ${d.aankomst}\nVertrek: ${d.vertrek}\nPersonen: ${d.aantal}\nBed: ${d.bed}\nNaam: ${d.naam}` + (d.bericht ? `\n\n${d.bericht}` : '');
+    window.open('https://wa.me/31636501973?text=' + encodeURIComponent(tekst), '_blank');
+  });
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5d1c7123fa8948b7a1e419db9d6f201a"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
