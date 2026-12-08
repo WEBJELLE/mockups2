@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://webjelle.github.io/mockups2/feesterij-koninck-van-raems/feestzaal/">
+<meta property="og:title" content="De feestzaal | Feesterij Koninck van Raems in Raamsdonksveer">
+<meta property="og:description" content="De sfeervolle feestzaal van Feesterij Koninck van Raems in Raamsdonksveer: voor 30 tot 200 personen, met een ruime dansvloer, airco, gratis geluid- en lichtinstallatie en een afscheidingswand voor kleinere feesten.">
+<meta property="og:image" content="https://webjelle.github.io/mockups2/feesterij-koninck-van-raems/og.jpg">
+<meta property="og:image:secure_url" content="https://webjelle.github.io/mockups2/feesterij-koninck-van-raems/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>De feestzaal | Feesterij Koninck van Raems in Raamsdonksveer</title>
+<meta name="description" content="De sfeervolle feestzaal van Feesterij Koninck van Raems in Raamsdonksveer: voor 30 tot 200 personen, met een ruime dansvloer, airco, gratis geluid- en lichtinstallatie en een afscheidingswand voor kleinere feesten.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wit:#fff;
+  --grijs:#f6f2ed;       /* licht, warm grijs */
+  --merk:#a6794d;        /* brons uit het schild in het logo */
+  --merk-donker:#7a5530;
+  --zand:#d9c2a6;
+  --tekst:#231f20;       /* zwart uit het logo */
+  --zacht:#635a54;
+  --lijn:#e9e1d8;
+  --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{font-family:'Figtree',system-ui,sans-serif;font-size:17px;line-height:1.65;color:var(--tekst);background:var(--wit);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:48px 0}
+@media(min-width:960px){section{padding:64px 0}}
+.alt{background:var(--grijs)}
+h1,h2{font-family:'Fraunces',Georgia,serif;font-weight:700;line-height:1.15;letter-spacing:-.005em}
+h3,h4{font-weight:800;line-height:1.25}
+h2{font-size:29px;color:var(--tekst)}
+@media(min-width:960px){h2{font-size:36px}}
+h3{font-size:20px}
+.kop{max-width:700px;margin-bottom:28px}
+.kop p{margin-top:10px;color:var(--zacht)}
+
+/* knoppen */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:700 16px/1 'Figtree',sans-serif;text-decoration:none;padding:15px 24px;border-radius:999px;border:2px solid var(--merk);background:var(--merk);color:#fff;transition:background .2s,border-color .2s,color .2s;cursor:pointer;white-space:nowrap}
+.btn:hover{background:var(--merk-donker);border-color:var(--merk-donker)}
+.btn--rand{background:transparent;color:#fff;border-color:rgba(255,255,255,.85)}
+.btn--rand:hover{background:#fff;color:var(--merk-donker);border-color:#fff}
+.btn--wit{background:#fff;border-color:#fff;color:var(--merk-donker)}
+.btn--wit:hover{background:#f3ebe2;border-color:#f3ebe2;color:var(--merk-donker)}
+.btn svg{width:19px;height:19px}
+.knoppen{display:flex;flex-wrap:wrap;gap:12px}
+
+/* header */
+.nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--lijn)}
+.nav .wrap{height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{display:block;flex:none}
+.logo img{height:46px;width:auto}
+.menu{display:none;list-style:none;gap:30px}
+.menu a{text-decoration:none;font-size:16.5px;font-weight:600;color:var(--tekst)}
+.menu a:hover,.menu a[aria-current]{color:var(--merk-donker)}
+.menu a[aria-current]{box-shadow:inset 0 -2px 0 var(--merk)}
+.nav-rechts{display:flex;align-items:center;gap:6px}
+.nav .btn{padding:11px 16px;font-size:15px}
+.hamburger{width:42px;height:42px;border:0;background:none;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;cursor:pointer}
+.hamburger span{width:22px;height:2px;background:var(--tekst);border-radius:2px}
+.mobiel-menu{display:none;border-top:1px solid var(--lijn);background:#fff}
+.mobiel-menu.open{display:block}
+.mobiel-menu a{display:block;padding:14px 20px;text-decoration:none;font-weight:700;color:var(--tekst);border-bottom:1px solid var(--lijn)}
+.mobiel-menu a[aria-current]{color:var(--merk-donker);background:var(--grijs)}
+@media(min-width:960px){
+  .nav .wrap{height:68px}
+  .logo img{height:54px}
+  .menu{display:flex}
+  .hamburger,.mobiel-menu,.mobiel-menu.open{display:none}
+  .nav .btn{padding:13px 22px;font-size:16px}
+}
+
+/* banner */
+.hero{position:relative;padding:0;display:flex;align-items:center;min-height:min(80vh,640px);color:#fff;overflow:hidden;background:#1f1711}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(31,23,17,.86) 0%,rgba(31,23,17,.55) 38%,rgba(31,23,17,0) 64%)}
+.hero .wrap{position:relative;z-index:1;padding-top:48px;padding-bottom:48px}
+.hero-tekst{max-width:580px}
+.hero h1{color:#fff;font-size:54px;margin-bottom:16px}
+.hero p{font-size:19px;margin-bottom:26px;color:#f1e9e0}
+.hero-review{display:inline-flex;align-items:center;gap:14px;margin-top:30px;padding:12px 18px;border-radius:14px;background:rgba(255,255,255,.14);backdrop-filter:blur(6px);font-size:15px;color:#f1e9e0}
+.hero-review strong{font-size:26px;color:#fff;line-height:1}
+@media(max-width:719px){
+  .hero{display:block;padding:0;min-height:0;background:#1f1711}
+  .hero>img{height:86%;object-position:42% 50%;filter:brightness(1.1) saturate(1.05)}
+  .hero::after{background:linear-gradient(180deg,rgba(31,23,17,0) 0%,rgba(31,23,17,0) 36%,rgba(31,23,17,.72) 60%,#1f1711 86%)}
+  .hero .wrap{padding-top:76vw;padding-bottom:28px}
+  .hero h1{font-size:28px;margin-bottom:8px}
+  .hero p{font-size:16px;line-height:1.55;margin-bottom:18px}
+  .hero .btn{padding:13px 16px;font-size:15px}
+  .hero .knoppen{gap:10px}
+  .hero-review,.d-only{display:none}
+}
+
+/* swipen op mobiel (desktop blijft een grid) */
+.stipjes{display:none}
+@media(max-width:719px){
+  .wrap .swipe{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:2px 20px 6px;scroll-padding:0 20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .swipe::-webkit-scrollbar{display:none}
+  .swipe>*{flex:0 0 84%;scroll-snap-align:start}
+  .stipjes{display:flex;justify-content:center;gap:7px;margin-top:14px}
+  .stipjes span{width:7px;height:7px;border-radius:50%;background:var(--lijn);transition:background .2s,width .2s}
+  .stipjes span.aan{width:20px;border-radius:4px;background:var(--merk)}
+}
+
+/* gelegenheden + kaarten */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.chips span{background:var(--grijs);border-radius:999px;padding:5px 13px;font-size:14.5px;font-weight:700;color:var(--tekst)}
+.alt .chips span{background:#fff}
+.kaarten{display:grid;gap:14px}
+@media(min-width:720px){.kaarten{grid-template-columns:repeat(3,1fr);gap:20px}}
+.kaart{background:#fff;border:1px solid var(--lijn);border-radius:16px;overflow:hidden;box-shadow:0 8px 24px rgba(50,35,20,.06);display:flex;flex-direction:column}
+.kaart img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.kaart div{padding:16px 18px 18px}
+.kaart h3{font-size:19px;margin-bottom:4px}
+.kaart p{font-size:15.5px;line-height:1.5;color:var(--zacht)}
+@media(max-width:719px){
+  .kaarten{gap:12px}
+  .kaart{display:grid;grid-template-columns:40% 1fr}
+  .kaart img{height:100%;aspect-ratio:auto;min-height:118px}
+  .kaart div{padding:12px 14px}
+  .kaart h3{font-size:16.5px}
+  .kaart p{font-size:14px}
+}
+.verder{display:inline-flex;align-items:center;gap:8px;margin-top:24px;font-weight:800;font-size:16.5px;color:var(--merk-donker);text-decoration:none;border-bottom:2px solid var(--zand);padding-bottom:3px}
+.verder:hover{color:var(--tekst);border-color:var(--merk)}
+.verder svg{width:17px;height:17px;transition:transform .2s}
+.verder:hover svg{transform:translateX(3px)}
+
+/* duo (foto + tekst) */
+.duo{display:grid;gap:28px;align-items:center}
+@media(min-width:900px){.duo{grid-template-columns:1fr 1fr;gap:56px}}
+.duo p+p{margin-top:12px}
+.foto img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
+.fotos-twee{display:grid;grid-template-columns:1.4fr 1fr;gap:12px}
+.fotos-twee img{width:100%;height:100%;object-fit:cover;border-radius:var(--r)}
+.fotos-twee img:first-child{aspect-ratio:4/3.4}
+.vinkjes{list-style:none;display:grid;gap:8px;margin-top:20px}
+.vinkjes li{position:relative;padding-left:30px;font-size:16.5px}
+.vinkjes li::before{content:"";position:absolute;left:0;top:4px;width:20px;height:20px;border-radius:50%;background:var(--merk) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/13px no-repeat}
+
+/* feiten */
+.feiten{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+.feit{background:var(--grijs);border-radius:12px;padding:14px 16px}
+.alt .feit{background:#fff}
+.feit b{display:block;color:var(--merk-donker);font-size:17px;font-weight:800;margin-bottom:2px}
+.feit span{font-size:14.5px;line-height:1.45;display:block;color:var(--zacht)}
+
+/* sfeerfoto's */
+.sfeer{display:grid;gap:14px}
+@media(min-width:720px){.sfeer{grid-template-columns:repeat(4,1fr)}}
+.sfeer figure{margin:0}
+.sfeer img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r)}
+.sfeer figcaption{font-size:14.5px;color:var(--zacht);margin-top:8px}
+@media(max-width:719px){.sfeer img{aspect-ratio:4/3.6}}
+
+/* zo werkt het */
+.stappen{display:grid;gap:14px;counter-reset:stap}
+@media(min-width:800px){.stappen{grid-template-columns:repeat(3,1fr);gap:20px}}
+.stap{background:var(--grijs);border-radius:var(--r);padding:22px 22px 20px;position:relative}
+.stap::before{counter-increment:stap;content:counter(stap);display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:var(--merk);color:#fff;font-weight:800;margin-bottom:12px}
+.stap h3{font-size:18px;margin-bottom:4px}
+.stap p{font-size:15.5px;color:var(--zacht)}
+
+/* contact */
+.contact{display:grid;gap:22px}
+@media(min-width:960px){.contact{grid-template-columns:1fr 1.5fr;gap:28px;align-items:start}}
+.kaart-merk{background:var(--merk);color:#fff;border-radius:var(--r);padding:28px 26px}
+.kaart-merk h3{font-size:24px;margin-bottom:8px}
+.kaart-merk p{margin-bottom:14px;color:#fbf5ee}
+.kaart-merk a:not(.btn){color:#fff}
+.regel{display:flex;gap:14px;align-items:flex-start;padding:8px 0;font-size:16.5px}
+.regel svg{width:20px;height:20px;flex:none;margin-top:3px}
+.regel a{text-decoration:none;font-weight:700;word-break:break-word}
+.regel a:hover{text-decoration:underline}
+.regel small{display:block;font-size:14px;opacity:.85}
+.kaart-merk .knoppen{margin-top:18px}
+.formulier{background:#fff;border-radius:18px;padding:28px 24px;border:1px solid var(--lijn)}
+@media(min-width:900px){.formulier{padding:34px 36px}}
+.formulier h3{font-size:24px;margin-bottom:6px}
+.formulier>p{color:var(--zacht);margin-bottom:18px}
+.velden{display:grid;gap:14px}
+.twee{display:grid;gap:14px}
+@media(min-width:360px){.twee{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+.veld label{display:block;font-size:15px;font-weight:700;color:var(--tekst);margin-bottom:5px}
+.veld input,.veld select,.veld textarea{width:100%;font:500 16px/1.4 'Figtree',sans-serif;color:var(--tekst);background:#fff;border:1.5px solid var(--lijn);border-radius:12px;padding:12px 14px;-webkit-appearance:none;appearance:none}
+.veld textarea{min-height:100px;resize:vertical}
+.veld input:focus,.veld select:focus,.veld textarea:focus{outline:none;border-color:var(--merk);box-shadow:0 0 0 3px rgba(166,121,77,.18)}
+.velden .btn{width:100%}
+
+/* paginakop (banner van een subpagina) */
+.paginakop{position:relative;padding:0;color:#fff;overflow:hidden;background:#1f1711}
+.paginakop>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.paginakop::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(31,23,17,.88) 0%,rgba(31,23,17,.6) 45%,rgba(31,23,17,.08) 78%)}
+.paginakop .wrap{position:relative;z-index:1;min-height:380px;display:flex;flex-direction:column;justify-content:center;padding-top:56px;padding-bottom:56px}
+.paginakop h1{color:#fff;font-size:44px;max-width:640px;margin-bottom:12px}
+.paginakop p{max-width:560px;font-size:18.5px;color:#f1e9e0;margin-bottom:24px}
+@media(max-width:719px){
+  .paginakop>img{height:72%;filter:brightness(1.08) saturate(1.05)}
+  .paginakop::after{background:linear-gradient(180deg,rgba(31,23,17,0) 0%,rgba(31,23,17,0) 34%,rgba(31,23,17,.75) 56%,#1f1711 72%)}
+  .paginakop .wrap{min-height:0;display:block;padding-top:54vw;padding-bottom:26px}
+  .paginakop h1{font-size:27px;margin-bottom:8px}
+  .paginakop p{font-size:15.5px;line-height:1.55;margin-bottom:16px}
+  .paginakop .btn{padding:13px 16px;font-size:15px}
+}
+
+/* subpagina's */
+.eten{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:900px){.eten{grid-template-columns:repeat(4,1fr);gap:16px}}
+.eten img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+.groepen{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:900px){.groepen{grid-template-columns:repeat(3,1fr);gap:18px}}
+.groep{background:var(--grijs);border-radius:var(--r);padding:18px 18px 16px}
+.alt .groep{background:#fff}
+.groep h3{font-size:17.5px;color:var(--merk-donker);margin-bottom:6px}
+.groep p{font-size:15px;line-height:1.5;color:var(--zacht)}
+@media(max-width:719px){.groep{padding:14px 14px 12px}.groep h3{font-size:16px}.groep p{font-size:14px}}
+.galerij{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.galerij img{width:100%;height:100%;object-fit:cover;border-radius:12px;aspect-ratio:4/3}
+@media(min-width:900px){
+  .galerij{grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:14px}
+  .galerij img{aspect-ratio:auto}
+  .galerij .hoog{grid-row:span 2}
+  .galerij .breed{grid-column:span 2}
+}
+@media(max-width:899px){.galerij .d-blok{display:none}}
+.notitie{margin-top:18px;font-size:15px;color:var(--zacht)}
+
+/* footer */
+footer{background:var(--wit);border-top:1px solid var(--lijn);padding:40px 0 22px;font-size:15.5px;color:var(--zacht)}
+.f-grid{display:grid;gap:26px}
+@media(min-width:860px){.f-grid{grid-template-columns:1.4fr 1fr 1fr}}
+@media(max-width:859px){.f-grid{grid-template-columns:1fr 1fr;gap:24px 16px}.f-grid>:first-child{grid-column:1/-1}}
+.f-logo img{height:60px;width:auto;margin-bottom:10px}
+footer h4{font-size:15px;margin-bottom:10px;color:var(--tekst)}
+footer a{text-decoration:none}
+footer a:hover{color:var(--merk-donker)}
+.f-links a,.f-links span{display:block;padding:2px 0}
+.f-onder{margin-top:30px;padding-top:16px;border-top:1px solid var(--lijn);font-size:13.5px;display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="../" class="logo" aria-label="Feesterij Koninck van Raems, naar de homepage"><img src="../img/83e7f1d9e92f.png" alt="Feesterij Koninck van Raems"></a>
+    <ul class="menu">
+      <li><a href="../feesten/">Feesten &amp; arrangementen</a></li>
+      <li><a href="../feestzaal/" aria-current="page">De feestzaal</a></li>
+      <li><a href="../#binnen">Foto's</a></li>
+      <li><a href="../#over-ons">Over ons</a></li>
+    </ul>
+    <div class="nav-rechts">
+      <a class="btn" href="#contact">Offerte aanvragen</a>
+      <button class="hamburger" aria-label="Menu" aria-expanded="false" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="mobiel-menu" id="mobielMenu">
+    <a href="../">Home</a>
+    <a href="../feesten/">Feesten &amp; arrangementen</a>
+    <a href="../feestzaal/" aria-current="page">De feestzaal</a>
+    <a href="../#binnen">Foto's</a>
+    <a href="../#over-ons">Over ons</a>
+    <a href="#contact">Offerte aanvragen</a>
+  </nav>
+</header>
+
+<main id="top">
+<!-- inhoud -->
+<section class="paginakop">
+  <img src="../img/231707acad7c.jpg" alt="De feestzaal met lange gedekte tafels" style="object-position:50% 55%">
+  <div class="wrap">
+    <h1>De feestzaal</h1>
+    <p>Sfeervol en sprookjesachtig, voor 30 tot 200 personen<span class="d-only">. Met een ruime dansvloer en een eigen geluid- en lichtinstallatie die u gratis gebruikt</span>.</p>
+    <div class="knoppen">
+      <a class="btn btn--wit" href="#contact">Offerte aanvragen</a>
+      <a class="btn btn--rand" href="https://wa.me/31621844352" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section id="voorzieningen">
+  <div class="wrap duo">
+    <div class="foto"><img src="../img/3be6df82d389.jpg" alt="De feestzaal met dansvloer en gedekte tafels" loading="lazy"></div>
+    <div>
+      <h2>Alles voor een goed feest</h2>
+      <p style="margin-top:14px">In de zaal staat een uniek discomeubel, met een professionele geluidsinstallatie die gekoppeld is aan onze eigen lichtinstallatie. Daar mag u tijdens uw feest gratis gebruik van maken.</p>
+      <ul class="vinkjes">
+        <li>Ruime dansvloer</li>
+        <li>Gratis geluid- en lichtinstallatie</li>
+        <li>Airco</li>
+        <li>Audiovisuele presentatiemiddelen</li>
+        <li>Afscheidingswand voor kleinere feesten</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="kleiner">
+  <div class="wrap duo">
+    <div>
+      <h2>Ook voor kleinere feesten</h2>
+      <p style="margin-top:14px">Met een mooie afscheidingswand maken we de zaal gedeeltelijk kleiner. Zo viert u ook met een klein gezelschap uw feest in een intieme sfeer.</p>
+      <div class="feiten">
+        <div class="feit"><b>Vanaf 30</b><span>personen</span></div>
+        <div class="feit"><b>Tot 200</b><span>personen</span></div>
+      </div>
+    </div>
+    <div class="foto"><img src="../img/e9eeb5531b10.jpg" alt="Statafel met bloemen bij de bar" loading="lazy"></div>
+  </div>
+</section>
+
+<section id="fotos">
+  <div class="wrap">
+    <div class="kop">
+      <h2>Een kijkje in de zaal</h2>
+      <p>Wilt u de feestzaal met eigen ogen zien? Neem vrijblijvend contact op.</p>
+    </div>
+    <div class="galerij">
+      <img class="breed" src="../img/74ccc7bacbb4.jpg" alt="De zaal met statafels en gedekte tafels" loading="lazy">
+      <img class="hoog" src="../img/4d12211e2221.jpg" alt="De entree met de kroon boven de poort" loading="lazy" style="object-position:50% 70%">
+      <img src="../img/dd29fc7d6f23.jpg" alt="De bar met een statafel" loading="lazy">
+      <img src="../img/6bd7ba10f6a7.jpg" alt="Buffettafels langs de wand" loading="lazy">
+      <img src="../img/0e5476e87af3.jpg" alt="Ridderharnas in de hal" loading="lazy">
+      <img src="../img/cb679ef97bb2.jpg" alt="Statafel met ballonnen" loading="lazy">
+      <img class="breed" src="../img/91acab1544c0.jpg" alt="Doorkijk door een stenen boog naar de bar" loading="lazy">
+      <img src="../img/dca52368faea.jpg" alt="De bar en de dansvloer" loading="lazy">
+      <img class="d-blok" src="../img/7beb37302b8d.jpg" alt="Statafel met bloemstuk" loading="lazy">
+    </div>
+  </div>
+</section>
+<!-- /inhoud -->
+
+<section class="alt" id="contact">
+  <div class="wrap">
+    <div class="kop">
+      <h2>Offerte aanvragen</h2>
+      <p>Vul in wat u al weet. Uw aanvraag komt kant-en-klaar in WhatsApp te staan, u hoeft alleen nog op verzenden te drukken.</p>
+    </div>
+    <div class="contact">
+      <div class="kaart-merk">
+        <h3>Liever even bellen?</h3>
+        <p>Miranda en Patrick denken graag met u mee.</p>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span><a href="tel:+31621844352">06 21 84 43 52</a><small>of <a href="tel:+31162512690">(0162) 51 26 90</a></small></span></div>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:info@raems.nl">info@raems.nl</a></div>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Grote Kerkstraat 32a<br>4941 DP Raamsdonksveer</span></div>
+        <div class="knoppen"><a class="btn btn--wit" href="https://wa.me/31621844352" target="_blank" rel="noopener">WhatsApp</a></div>
+      </div>
+      <form class="formulier" id="aanvraag">
+        <h3>Uw feest</h3>
+        <p>Voor gezelschappen van 30 tot 200 personen.</p>
+        <div class="velden">
+          <div class="twee">
+            <div class="veld"><label for="f-soort">Soort feest</label><select id="f-soort" name="soort"><option>Bruiloft</option><option>Verjaardag</option><option>Personeelsfeest</option><option>Themafeest</option><option>Reünie</option><option>Ander feest</option></select></div>
+            <div class="veld"><label for="f-datum">Datum</label><input id="f-datum" name="datum" type="date"></div>
+          </div>
+          <div class="twee">
+            <div class="veld"><label for="f-gasten">Aantal gasten</label><input id="f-gasten" name="gasten" type="number" min="1" placeholder="Bijv. 80"></div>
+            <div class="veld"><label for="f-eten">Arrangement</label><select id="f-eten" name="eten"><option>All-inclusive</option><option>Buffet</option><option>Luxe diner</option><option>Weet ik nog niet</option></select></div>
+          </div>
+          <div class="veld"><label for="f-naam">Naam</label><input id="f-naam" name="naam" autocomplete="name" required></div>
+          <div class="veld"><label for="f-bericht">Wensen of vragen</label><textarea id="f-bericht" name="bericht" placeholder="Bijvoorbeeld een thema, dieetwensen of een vraag over de zaal"></textarea></div>
+          <button class="btn" type="submit">Offerte aanvragen via WhatsApp</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <a class="f-logo" href="../"><img src="../img/83e7f1d9e92f.png" alt="Feesterij Koninck van Raems"></a>
+        <p>Sfeervolle feestzaal in Raamsdonksveer voor bruiloften, verjaardagen, personeelsfeesten, themafeesten en reünies.</p>
+      </div>
+      <div class="f-links">
+        <h4>Menu</h4>
+        <a href="../feesten/">Feesten &amp; arrangementen</a>
+        <a href="../feestzaal/" aria-current="page">De feestzaal</a>
+        <a href="../#binnen">Foto's</a>
+        <a href="../#over-ons">Over ons</a>
+      </div>
+      <div class="f-links">
+        <h4>Contact</h4>
+        <a href="tel:+31621844352">06 21 84 43 52</a>
+        <a href="https://wa.me/31621844352" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="mailto:info@raems.nl">info@raems.nl</a>
+        <span>Grote Kerkstraat 32a, Raamsdonksveer</span>
+      </div>
+    </div>
+    <div class="f-onder"><span>© Feesterij Koninck van Raems</span><span>Voorbeeldontwerp</span></div>
+  </div>
+</footer>
+
+<script>
+  const hb = document.getElementById('hamburger'), mm = document.getElementById('mobielMenu');
+  hb.addEventListener('click', () => { const open = mm.classList.toggle('open'); hb.setAttribute('aria-expanded', open); });
+  mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { mm.classList.remove('open'); hb.setAttribute('aria-expanded', false); }));
+
+  // Swipe-rijen op mobiel: stipjes eronder die meelopen
+  document.querySelectorAll('.swipe').forEach(rij => {
+    const kids = [...rij.children], dots = document.createElement('div');
+    dots.className = 'stipjes';
+    dots.innerHTML = kids.map(() => '<span></span>').join('');
+    rij.after(dots);
+    const zet = () => {
+      const eind = rij.scrollLeft >= rij.scrollWidth - rij.clientWidth - 4;
+      const i = eind ? kids.length - 1 : Math.round(rij.scrollLeft / (kids[1] ? kids[1].offsetLeft - kids[0].offsetLeft : 1));
+      [...dots.children].forEach((d, j) => d.classList.toggle('aan', j === Math.min(i, kids.length - 1)));
+    };
+    rij.addEventListener('scroll', zet, {passive: true});
+    zet();
+  });
+
+  // Offerte: zet de aanvraag klaar in WhatsApp
+  document.getElementById('aanvraag').addEventListener('submit', e => {
+    e.preventDefault();
+    const d = Object.fromEntries(new FormData(e.target));
+    const tekst = `Hallo, ik wil graag een offerte voor een feest bij Koninck van Raems.\nSoort feest: ${d.soort}\nDatum: ${d.datum || 'nog niet bekend'}\nAantal gasten: ${d.gasten || 'nog niet bekend'}\nArrangement: ${d.eten}\nNaam: ${d.naam}` + (d.bericht ? `\n\n${d.bericht}` : '');
+    window.open('https://wa.me/31621844352?text=' + encodeURIComponent(tekst), '_blank');
+  });
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5d1c7123fa8948b7a1e419db9d6f201a"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
