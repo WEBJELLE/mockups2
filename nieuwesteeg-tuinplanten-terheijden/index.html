@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://webjelle.github.io/mockups2/nieuwesteeg-tuinplanten-terheijden/">
+<meta property="og:title" content="Nieuwesteeg Tuinplanten | Bomen en tuinplanten uit eigen kwekerij in Terheijden">
+<meta property="og:description" content="Plantencentrum in Terheijden voor particulier en hovenier. Bomen en tuinplanten uit eigen kwekerij, tuinadvies, bestellen en bezorgen. Open maandag t/m zaterdag van 8:00 tot 17:00 uur.">
+<meta property="og:image" content="https://webjelle.github.io/mockups2/nieuwesteeg-tuinplanten-terheijden/og.jpg">
+<meta property="og:image:secure_url" content="https://webjelle.github.io/mockups2/nieuwesteeg-tuinplanten-terheijden/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nieuwesteeg Tuinplanten | Bomen en tuinplanten uit eigen kwekerij in Terheijden</title>
+<meta name="description" content="Plantencentrum in Terheijden voor particulier en hovenier. Bomen en tuinplanten uit eigen kwekerij, tuinadvies, bestellen en bezorgen. Open maandag t/m zaterdag van 8:00 tot 17:00 uur.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wit:#fff;
+  --grijs:#f3f5ef;
+  --merk:#4f8c1b;      /* groen uit het logo, iets donkerder voor knoppen */
+  --merk-donker:#3f7313;
+  --lime:#8bc43c;      /* lichtgroen van het logo */
+  --kop:#3b3b3b;       /* grijs uit het logo, donkerder */
+  --tekst:#2b2d2a;
+  --zacht:#5d625a;
+  --lijn:#e3e7dc;
+  --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{font-family:'Nunito Sans',system-ui,sans-serif;font-size:17px;line-height:1.65;color:var(--tekst);background:var(--wit);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:48px 0}
+@media(min-width:960px){section{padding:64px 0}}
+.alt{background:var(--grijs)}
+h1,h2,h3,h4{color:var(--kop);font-family:'Barlow Semi Condensed','Arial Narrow',sans-serif;font-weight:700;line-height:1.15}
+h2{font-size:31px}
+@media(min-width:960px){h2{font-size:40px}}
+h3{font-size:22px}
+.kop{max-width:680px;margin-bottom:28px}
+.kop p{margin-top:10px;color:var(--zacht)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* knoppen */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:800 16px/1 'Nunito Sans',sans-serif;text-decoration:none;padding:15px 24px;border-radius:999px;border:2px solid var(--merk);background:var(--merk);color:#fff;transition:background .2s,border-color .2s,color .2s;cursor:pointer;white-space:nowrap}
+.btn:hover{background:var(--merk-donker);border-color:var(--merk-donker)}
+.btn--licht{background:#fff;border-color:#fff;color:var(--merk)}
+.btn--licht:hover{background:var(--grijs);border-color:var(--grijs);color:var(--merk-donker)}
+.btn--rand{background:transparent;color:#fff;border-color:rgba(255,255,255,.85)}
+.btn--rand:hover{background:#fff;color:var(--merk);border-color:#fff}
+.btn--lijn{background:#fff;color:var(--merk)}
+.btn--lijn:hover{background:var(--grijs);color:var(--merk-donker)}
+.btn svg{width:18px;height:18px;flex:none}
+.knoppen{display:flex;flex-wrap:wrap;gap:12px}
+
+/* header */
+.nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--lijn)}
+.nav .wrap{height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo img{height:40px;width:auto}
+.menu{display:none;list-style:none;gap:30px}
+.menu a{text-decoration:none;font-size:17px;font-weight:700;color:var(--tekst)}
+.menu a:hover{color:var(--merk)}
+.nav-rechts{display:flex;align-items:center;gap:6px}
+.nav .btn{padding:11px 16px;font-size:15px}
+.nav .btn .lang{display:none}
+.hamburger{width:42px;height:42px;border:0;background:none;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;cursor:pointer}
+.hamburger span{width:22px;height:2px;background:var(--kop);border-radius:2px}
+.mobiel-menu{display:none;border-top:1px solid var(--lijn);background:#fff}
+.mobiel-menu.open{display:block}
+.mobiel-menu a{display:block;padding:14px 20px;text-decoration:none;font-weight:700;color:var(--tekst);border-bottom:1px solid var(--lijn)}
+@media(min-width:960px){
+  .nav .wrap{height:68px}
+  .logo img{height:48px}
+  .menu{display:flex}
+  .hamburger,.mobiel-menu,.mobiel-menu.open{display:none}
+  .nav .btn{padding:13px 22px;font-size:16px}
+  .nav .btn .lang{display:inline}
+  .nav .btn .kort{display:none}
+}
+
+/* banner */
+.hero{position:relative;padding:0;display:flex;align-items:center;min-height:min(80vh,620px);color:#fff;overflow:hidden;background:#1d2e12}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(29,46,18,.86) 0%,rgba(29,46,18,.62) 42%,rgba(29,46,18,0) 74%)}
+.hero .wrap{position:relative;z-index:1;display:flex;align-items:flex-end;justify-content:space-between;gap:40px;padding-top:56px;padding-bottom:56px}
+.hero-tekst{max-width:600px}
+.hero h1{color:#fff;font-size:58px;margin-bottom:16px;letter-spacing:-.005em}
+.hero p{font-size:19px;margin-bottom:26px;color:#eef5e6}
+.hero-tijden{min-width:250px;background:rgba(255,255,255,.95);color:var(--tekst);border-radius:var(--r);padding:18px 22px;font-size:16px;line-height:1.5;box-shadow:0 14px 40px rgba(0,0,0,.25)}
+.hero-tijden b{display:block;font:700 22px/1.2 'Barlow Semi Condensed',sans-serif;color:var(--kop);margin-bottom:4px}
+.hero-tijden .ster{display:block;margin-top:10px;padding-top:10px;border-top:1px solid var(--lijn);font-weight:800;color:var(--merk);font-size:15px}
+@media(max-width:1023px){.hero-tijden{display:none}}
+@media(max-width:719px){
+  .hero{display:block;padding:0;min-height:0;background:#1d2e12}
+  .hero>img{height:86%;object-position:64% 50%;filter:brightness(1.05) saturate(1.05)}
+  .hero::after{background:linear-gradient(180deg,rgba(29,46,18,0) 0%,rgba(29,46,18,0) 36%,rgba(29,46,18,.72) 60%,#1d2e12 86%)}
+  .hero .wrap{display:block;padding-top:72vw;padding-bottom:26px}
+  .hero h1{font-size:31px;margin-bottom:8px}
+  .hero p{font-size:16px;line-height:1.55;margin-bottom:18px}
+  .hero .btn{padding:13px 16px;font-size:15px}
+  .hero .knoppen{gap:10px}
+  .hero-tijden,.d-only{display:none}
+}
+
+/* swipen op mobiel (desktop blijft een grid) */
+.stipjes{display:none}
+@media(max-width:719px){
+  .wrap .swipe{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:2px 20px 6px;scroll-padding:0 20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .swipe::-webkit-scrollbar{display:none}
+  .swipe>*{flex:0 0 84%;scroll-snap-align:start}
+  .stipjes{display:flex;justify-content:center;gap:7px;margin-top:14px}
+  .stipjes span{width:7px;height:7px;border-radius:50%;background:var(--lijn);transition:background .2s,width .2s}
+  .stipjes span.aan{width:20px;border-radius:4px;background:var(--merk)}
+}
+
+/* seizoen: kerstbomen */
+.seizoen{padding:28px 0}
+@media(min-width:960px){.seizoen{padding:40px 0}}
+.seizoen-kaart{background:var(--merk);color:#fff;border-radius:18px;padding:24px 22px;display:grid;gap:16px;align-items:center}
+@media(min-width:860px){.seizoen-kaart{grid-template-columns:auto 1fr auto;gap:28px;padding:28px 34px}}
+.seizoen-icoon{width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center}
+.seizoen-icoon svg{width:30px;height:30px}
+.seizoen-kaart h2{color:#fff;font-size:28px;margin-bottom:4px}
+.seizoen-kaart p{color:#e6f2d8;font-size:16.5px}
+@media(max-width:859px){.seizoen-icoon{display:none}.seizoen-kaart h2{font-size:26px}}
+
+/* assortiment */
+.diensten{display:grid;gap:24px}
+@media(min-width:760px){.diensten{grid-template-columns:repeat(3,1fr)}}
+.kaart{position:relative;background:#fff;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit;border:1px solid var(--lijn);box-shadow:0 10px 30px rgba(40,60,20,.07);transition:transform .25s,box-shadow .25s}
+.kaart:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(40,60,20,.13)}
+.kaart-foto{aspect-ratio:4/3;overflow:hidden}
+.kaart-foto img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.kaart:hover .kaart-foto img{transform:scale(1.05)}
+.kaart-body{padding:22px 22px 20px;display:flex;flex-direction:column;flex:1}
+.kaart-body h3{font-size:25px;margin-bottom:6px}
+.kaart-body p{font-size:16px;flex:1;color:var(--zacht)}
+.prijs{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:18px;padding-top:16px;border-top:1px solid var(--lijn)}
+.prijs strong{font-size:15.5px;color:var(--kop);font-weight:800}
+.lees{font-size:15px;font-weight:800;color:var(--merk);display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.lees svg{width:16px;height:16px}
+@media(max-width:759px){
+  .diensten{gap:12px}
+  .diensten .kaart{flex-direction:row;border-radius:14px}
+  .diensten .kaart-foto{flex:0 0 40%;aspect-ratio:auto;min-height:118px}
+  .diensten .kaart-body{padding:14px 14px 12px}
+  .diensten .kaart-body h3{font-size:21px;margin-bottom:2px}
+  .diensten .kaart-body p{display:none}
+  .diensten .prijs{flex-direction:column;align-items:flex-start;gap:4px;margin-top:auto;padding-top:8px;border-top:0}
+  .diensten .prijs strong{font-size:14.5px}
+  .diensten .lees{font-size:13.5px}
+}
+.ook{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-weight:700;color:var(--kop)}
+.ook span{background:#fff;border:1px solid var(--lijn);border-radius:999px;padding:7px 15px;font-size:15px}
+
+/* tegels */
+.tegels{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:900px){.tegels{grid-template-columns:repeat(3,1fr);gap:16px}}
+.tegel{background:var(--grijs);border-radius:12px;padding:16px 16px 14px}
+.alt .tegel{background:#fff}
+@media(min-width:900px){.tegel{padding:20px 22px 18px}}
+.tegel b{display:block;color:var(--kop);font-size:16.5px;line-height:1.3;margin-bottom:4px}
+.tegel span{font-size:14.5px;line-height:1.45;display:block;color:var(--zacht)}
+
+/* zo werkt bestellen */
+.stappen{list-style:none;display:grid;gap:18px;margin:6px 0 0;counter-reset:s}
+@media(min-width:900px){.stappen{grid-template-columns:repeat(3,1fr);gap:24px}}
+.stappen li{display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:start}
+.stappen li::before{counter-increment:s;content:counter(s);width:40px;height:40px;border-radius:50%;background:var(--merk);color:#fff;font:700 20px/40px 'Barlow Semi Condensed',sans-serif;text-align:center}
+.stappen b{display:block;color:var(--kop);font-size:17.5px}
+.stappen span{font-size:16px;color:var(--zacht)}
+.stappen+.knoppen{margin-top:28px}
+
+/* duo / over ons */
+.duo{display:grid;gap:28px;align-items:center}
+@media(min-width:900px){.duo{grid-template-columns:1fr 1fr;gap:56px}}
+.duo p+p{margin-top:12px}
+@media(min-width:900px){.duo.omgekeerd>:first-child{order:2}}
+.over-foto img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
+@media(min-width:900px){.over-foto img{aspect-ratio:4/4.2}}
+.duo h2{margin-bottom:14px}
+.feiten{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+.feit{background:#fff;border-radius:12px;padding:14px 16px}
+.feit b{display:block;color:var(--merk);font:700 24px/1.15 'Barlow Semi Condensed',sans-serif;margin-bottom:2px}
+.feit span{font-size:14.5px;line-height:1.45;display:block;color:var(--zacht)}
+.fotos4{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fotos4 img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px}
+.fotos4 .groot{grid-column:1/-1;aspect-ratio:16/10}
+.duo .btn{margin-top:22px}
+
+/* galerij */
+.galerij{display:grid;gap:14px;grid-template-columns:repeat(3,1fr)}
+.galerij img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+
+/* doorklikken naar een subpagina */
+.verder{display:inline-flex;align-items:center;gap:8px;margin-top:24px;font-weight:800;font-size:16.5px;color:var(--merk);text-decoration:none;border-bottom:2px solid var(--merk);padding-bottom:3px}
+.verder:hover{color:var(--merk-donker)}
+.verder svg{width:17px;height:17px;transition:transform .2s}
+.verder:hover svg{transform:translateX(3px)}
+.menu a[aria-current]{color:var(--merk);box-shadow:inset 0 -2px 0 var(--merk)}
+.mobiel-menu a[aria-current]{color:var(--merk);background:var(--grijs)}
+
+/* paginakop (subpagina) */
+.paginakop{padding:0;background:var(--grijs)}
+.paginakop .wrap{display:grid;gap:0;align-items:center}
+.pk-tekst{padding:40px 0}
+.paginakop h1{font-size:48px;margin-bottom:12px}
+.paginakop p{font-size:18px;color:var(--zacht);margin-bottom:24px;max-width:520px}
+.pk-foto img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
+@media(min-width:900px){.paginakop .wrap{grid-template-columns:1.1fr 1fr;gap:56px;padding-top:40px;padding-bottom:40px}.pk-tekst{padding:0}}
+@media(max-width:899px){
+  .paginakop .wrap{padding-top:20px}
+  .pk-foto{order:-1}
+  .pk-foto img{aspect-ratio:16/10}
+  .pk-tekst{padding:22px 0 34px}
+  .paginakop h1{font-size:32px;margin-bottom:8px}
+  .paginakop p{font-size:16px;line-height:1.55;margin-bottom:18px}
+  .paginakop .btn{padding:13px 16px;font-size:15px}
+}
+
+/* contact */
+.contact{display:grid;gap:22px}
+@media(min-width:960px){.contact{grid-template-columns:1fr 1.4fr;gap:28px;align-items:start}}
+.kaart-merk{background:var(--merk);color:#fff;border-radius:var(--r);padding:24px 24px 22px}
+.kaart-merk h3{color:#fff;font-size:26px;margin-bottom:10px}
+.regel{display:flex;gap:14px;align-items:flex-start;padding:7px 0;font-size:16.5px}
+.regel svg{width:20px;height:20px;flex:none;margin-top:3px;color:#cfe8ad}
+.regel a{text-decoration:none;font-weight:700}
+.regel a:hover{text-decoration:underline}
+.kaart-merk .knoppen{margin-top:18px}
+.tijden{margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.28);font-size:15.5px;display:grid;gap:4px}
+.tijden b{color:#fff}
+.tijden small{display:block;color:#dcefc4;font-size:14px;line-height:1.5;margin-top:4px}
+.formulier{background:#fff;border-radius:18px;padding:28px 24px;border:1px solid var(--lijn)}
+@media(min-width:900px){.formulier{padding:34px 36px}}
+.formulier h3{font-size:26px;margin-bottom:6px}
+.formulier>p{color:var(--zacht);margin-bottom:18px}
+.velden{display:grid;gap:14px}
+.veld label{display:block;font-size:15px;font-weight:700;color:var(--tekst);margin-bottom:5px}
+.veld input,.veld select,.veld textarea{width:100%;font:600 16px/1.4 'Nunito Sans',sans-serif;color:var(--tekst);background:#fff;border:1.5px solid var(--lijn);border-radius:12px;padding:12px 14px;-webkit-appearance:none;appearance:none}
+.veld textarea{min-height:110px;resize:vertical}
+.veld input:focus,.veld select:focus,.veld textarea:focus{outline:none;border-color:var(--merk);box-shadow:0 0 0 3px rgba(79,140,27,.15)}
+.twee{display:grid;gap:14px}
+@media(min-width:360px){.twee{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+.velden .btn{width:100%}
+
+/* footer */
+footer{background:var(--wit);border-top:1px solid var(--lijn);padding:40px 0 22px;font-size:15.5px;color:var(--zacht)}
+.f-grid{display:grid;gap:26px}
+@media(min-width:860px){.f-grid{grid-template-columns:1.4fr 1fr 1fr}}
+@media(max-width:859px){.f-grid{grid-template-columns:1fr 1fr;gap:24px 16px}.f-grid>:first-child{grid-column:1/-1}}
+.f-logo{height:52px;width:auto;margin-bottom:12px}
+footer h4{font-family:'Nunito Sans',sans-serif;font-weight:800;font-size:15px;margin-bottom:10px;color:var(--tekst)}
+footer a{text-decoration:none}
+footer a:hover{color:var(--merk)}
+.f-links a,.f-links span{display:block;padding:2px 0}
+.f-onder{margin-top:30px;padding-top:16px;border-top:1px solid var(--lijn);font-size:13.5px;display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="./" aria-current="page" class="logo" aria-label="Nieuwesteeg Tuinplanten, naar de homepage"><img src="img/ba300ecdd22b.png" alt="Nieuwesteeg Tuinplanten"></a>
+    <ul class="menu">
+      <li><a href="assortiment/">Assortiment</a></li>
+      <li><a href="./#bestellen">Bestellen</a></li>
+      <li><a href="./#over">Over ons</a></li>
+      <li><a href="#contact">Route &amp; tijden</a></li>
+    </ul>
+    <div class="nav-rechts">
+      <a class="btn" href="https://wa.me/31625558771" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span class="kort">WhatsApp</span><span class="lang">WhatsApp ons</span></a>
+      <button class="hamburger" aria-label="Menu" aria-expanded="false" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="mobiel-menu" id="mobielMenu">
+    <a href="./" aria-current="page">Home</a>
+    <a href="assortiment/">Assortiment</a>
+    <a href="./#bestellen">Bestellen</a>
+    <a href="./#over">Over ons</a>
+    <a href="#contact">Route, openingstijden &amp; contact</a>
+  </nav>
+</header>
+
+<main id="top">
+<!-- inhoud -->
+<section class="hero">
+  <img src="img/43f2cf1ba83a.jpg" alt="Het plantencentrum van Nieuwesteeg Tuinplanten in Terheijden, met bomen en tuinplanten voor de kas">
+  <div class="wrap">
+    <div class="hero-tekst">
+      <h1>Bomen en tuinplanten uit eigen kwekerij</h1>
+      <p>Plantencentrum in Terheijden, voor particulier en hovenier<span class="d-only">. Kom langs voor advies, of stuur ons een WhatsApp met uw vraag</span>.</p>
+      <div class="knoppen">
+        <a class="btn btn--licht" href="https://wa.me/31625558771" target="_blank" rel="noopener">WhatsApp ons</a>
+        <a class="btn btn--rand" href="tel:+31625558771">Bel direct</a>
+      </div>
+    </div>
+    <div class="hero-tijden">
+      <b>Geopend</b>
+      maandag t/m zaterdag<br>8:00 - 17:00 uur
+      <span class="ster">★ 4,8 op Google</span>
+    </div>
+  </div>
+</section>
+
+<section class="seizoen">
+  <div class="wrap">
+    <div class="seizoen-kaart">
+      <div class="seizoen-icoon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 7 8h3l-4 5h3l-5 6h16l-5-6h3l-4-5h3z"/><path d="M12 19v3"/></svg></div>
+      <div>
+        <h2>De kerstbomen staan klaar</h2>
+        <p>Kom uw kerstboom uitzoeken op het plantencentrum, maandag t/m zaterdag van 8:00 tot 17:00 uur.</p>
+      </div>
+      <div class="knoppen"><a class="btn btn--licht" href="https://wa.me/31625558771" target="_blank" rel="noopener">WhatsApp ons</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assortiment">
+  <div class="wrap">
+    <div class="kop">
+      <h2>Ons assortiment</h2>
+      <p>Een breed assortiment bomen en tuinplanten op voorraad, voor zowel particulier als hovenier.</p>
+    </div>
+    <div class="diensten">
+      <a class="kaart" href="assortiment/#bomen">
+        <div class="kaart-foto"><img src="img/a6a0cf0de745.jpg" alt="Rijen bomen in pot op het plantencentrum" loading="lazy"></div>
+        <div class="kaart-body">
+          <h3>Bomen</h3>
+          <p>Bomen uit onze eigen kwekerij in Terheijden, in allerlei soorten en maten.</p>
+          <div class="prijs"><strong>Uit eigen kwekerij</strong><span class="lees">Bekijk <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        </div>
+      </a>
+      <a class="kaart" href="assortiment/#tuinplanten">
+        <div class="kaart-foto"><img src="img/ac5a34e778ae.jpg" alt="Tuinplanten en heesters op het plantencentrum" loading="lazy"></div>
+        <div class="kaart-body">
+          <h3>Tuinplanten</h3>
+          <p>Een breed assortiment tuinplanten op voorraad. We helpen u graag uw beplantingsplan compleet te maken.</p>
+          <div class="prijs"><strong>Met tuinadvies</strong><span class="lees">Bekijk <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        </div>
+      </a>
+      <a class="kaart" href="./#bestellen">
+        <div class="kaart-foto"><img src="img/5a213cde3bf5.jpg" alt="Karren vol tuinplanten klaar voor een bestelling" loading="lazy"></div>
+        <div class="kaart-body">
+          <h3>Voor hoveniers</h3>
+          <p>Hoveniers zijn welkom voor losse planten en complete bestellingen. Niet op voorraad? Dan bestellen we het.</p>
+          <div class="prijs"><strong>Levertijd 1 - 7 dagen</strong><span class="lees">Bekijk <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        </div>
+      </a>
+    </div>
+    <div class="ook">Ook te koop: <span>Potgrond</span><span>Meststoffen</span><span>Potten</span></div>
+    <a class="verder" href="assortiment/">Bekijk het hele assortiment <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</section>
+
+<section id="bestellen">
+  <div class="wrap">
+    <div class="kop">
+      <h2>Niet op voorraad? Wij bestellen het</h2>
+      <p>Staat de plant of boom die u zoekt er niet tussen, dan bestellen we die voor u.</p>
+    </div>
+    <ol class="stappen">
+      <li><div><b>Geef uw bestelling door</b><span>Via WhatsApp, telefoon of e-mail. Ook voor een prijsaanvraag.</span></div></li>
+      <li><div><b>Wij laten weten wanneer het klaarstaat</b><span>We streven naar een levertijd van 1 tot 7 dagen.</span></div></li>
+      <li><div><b>Ophalen of laten bezorgen</b><span>Leen onze aanhanger (reserveer hem vooraf), of laat het thuisbezorgen. Bezorgkosten hangen af van de afstand.</span></div></li>
+    </ol>
+    <div class="knoppen">
+      <a class="btn" href="https://wa.me/31625558771" target="_blank" rel="noopener">WhatsApp ons</a>
+      <a class="btn btn--lijn" href="tel:+31625558771">Bel direct</a>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="over">
+  <div class="wrap duo">
+    <div class="over-foto"><img src="img/6405b793bed0.jpg" alt="Luchtfoto van de velden van de kwekerij in Terheijden" loading="lazy"></div>
+    <div>
+      <h2>Een echt familiebedrijf</h2>
+      <p>Naast het plantencentrum aan de Moerdijkseweg heeft de familie Nieuwesteeg een eigen boomkwekerij in Terheijden. Daar kweken we al meer dan 100 jaar bomen, voor ons eigen plantencentrum en voor andere groothandels.</p>
+      <p>Op het plantencentrum bent u van harte welkom. We geven u graag tuinadvies en helpen u uw beplantingsplan compleet te maken.</p>
+      <div class="feiten">
+        <div class="feit"><b>100+ jaar</b><span>bomen kweken in Terheijden</span></div>
+        <div class="feit"><b>5e generatie</b><span>familie Nieuwesteeg</span></div>
+        <div class="feit"><b>55 hectare</b><span>eigen kwekerij</span></div>
+        <div class="feit"><b>4,8 ★</b><span>op Google</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="kijkje">
+  <div class="wrap">
+    <div class="kop">
+      <h2>Een kijkje op het plantencentrum</h2>
+      <p>Kom gerust langs om rond te kijken.</p>
+    </div>
+    <div class="galerij swipe">
+      <img src="img/c6584de4aa13.jpg" alt="Lavendel voor de kassen van het plantencentrum" loading="lazy">
+      <img src="img/93bcd174688f.jpg" alt="Hortensia's en bomen langs het pad" loading="lazy">
+      <img src="img/3c1e72e890aa.jpg" alt="Olijfbomen tussen blauwe bloeiers" loading="lazy">
+      <img src="img/fda23e8d71b3.jpg" alt="Dakbomen en bolvormen op het plantencentrum" loading="lazy">
+      <img src="img/a4f4a17430c0.jpg" alt="Planten in de kas" loading="lazy">
+      <img src="img/08d6d10bd54b.jpg" alt="Bloeiende agapanthus op het plantencentrum" loading="lazy">
+    </div>
+  </div>
+</section>
+<!-- /inhoud -->
+
+<section class="alt" id="contact">
+  <div class="wrap">
+    <div class="kop">
+      <h2>Route, openingstijden &amp; contact</h2>
+      <p>Kom langs op het plantencentrum, of stuur ons een berichtje.</p>
+    </div>
+    <div class="contact">
+      <div class="kaart-merk">
+        <h3>Nieuwesteeg Tuinplanten</h3>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><a href="https://www.google.com/maps/search/?api=1&amp;query=Nieuwesteeg+Tuinplanten+Moerdijkseweg+7a+Terheijden" target="_blank" rel="noopener">Moerdijkseweg 7a<br>4844 PC Terheijden</a></div>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+31625558771">06 25 55 87 71</a></div>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.6-5.3A8.5 8.5 0 1 1 21 11.5z"/></svg><a href="https://wa.me/31625558771" target="_blank" rel="noopener">WhatsApp 06 25 55 87 71</a></div>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:info@nieuwesteegtuinplanten.nl">info@nieuwesteegtuinplanten.nl</a></div>
+        <div class="tijden">
+          <div><b>Maandag t/m zaterdag</b> · 8:00 - 17:00 uur</div>
+          <div><b>Zondag</b> · gesloten</div>
+          <small>2e Paasdag, Koningsdag, Hemelvaartsdag en 2e Pinksterdag open van 10:00 tot 16:00 uur.</small>
+        </div>
+        <div class="knoppen"><a class="btn btn--licht" href="https://www.google.com/maps/dir/?api=1&amp;destination=Moerdijkseweg+7a+4844+PC+Terheijden" target="_blank" rel="noopener">Route plannen</a></div>
+      </div>
+      <form class="formulier" id="aanvraag">
+        <h3>Stuur ons een bericht</h3>
+        <p>Een vraag, een prijsaanvraag of een bestelling? Uw bericht gaat via WhatsApp naar ons toe.</p>
+        <div class="velden">
+          <div class="twee">
+            <div class="veld"><label for="f-naam">Naam</label><input id="f-naam" name="naam" autocomplete="name" required></div>
+            <div class="veld"><label for="f-wat">Waarover?</label>
+              <select id="f-wat" name="wat"><option>Een vraag</option><option>Prijs aanvragen</option><option>Bestellen</option><option>Aanhanger reserveren</option></select>
+            </div>
+          </div>
+          <div class="veld"><label for="f-bericht">Uw bericht</label><textarea id="f-bericht" name="bericht" placeholder="Bijvoorbeeld: welke planten, hoeveel en wanneer u ze wilt ophalen" required></textarea></div>
+          <button class="btn" type="submit">WhatsApp ons</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <img class="f-logo" src="img/ba300ecdd22b.png" alt="Nieuwesteeg Tuinplanten">
+        <p>Bomen en tuinplanten uit eigen kwekerij. Plantencentrum aan de Moerdijkseweg in Terheijden, voor particulier en hovenier.</p>
+      </div>
+      <div class="f-links">
+        <h4>Menu</h4>
+        <a href="./" aria-current="page">Home</a>
+        <a href="assortiment/">Assortiment</a>
+        <a href="./#bestellen">Bestellen</a>
+        <a href="./#over">Over ons</a>
+      </div>
+      <div class="f-links">
+        <h4>Contact</h4>
+        <a href="tel:+31625558771">06 25 55 87 71</a>
+        <a href="https://wa.me/31625558771" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="mailto:info@nieuwesteegtuinplanten.nl">info@nieuwesteegtuinplanten.nl</a>
+        <span>Ma t/m za 8:00 - 17:00 uur</span>
+      </div>
+    </div>
+    <div class="f-onder"><span>© Nieuwesteeg Tuinplanten</span><span>Voorbeeldontwerp</span></div>
+  </div>
+</footer>
+
+<script>
+  const hb = document.getElementById('hamburger'), mm = document.getElementById('mobielMenu');
+  hb.addEventListener('click', () => { const open = mm.classList.toggle('open'); hb.setAttribute('aria-expanded', open); });
+  mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { mm.classList.remove('open'); hb.setAttribute('aria-expanded', false); }));
+
+  // Swipe-rijen op mobiel: stipjes eronder die meelopen
+  document.querySelectorAll('.swipe').forEach(rij => {
+    const kids = [...rij.children], dots = document.createElement('div');
+    dots.className = 'stipjes';
+    dots.innerHTML = kids.map(() => '<span></span>').join('');
+    rij.after(dots);
+    const zet = () => {
+      const eind = rij.scrollLeft >= rij.scrollWidth - rij.clientWidth - 4;
+      const i = eind ? kids.length - 1 : Math.round(rij.scrollLeft / (kids[1] ? kids[1].offsetLeft - kids[0].offsetLeft : 1));
+      [...dots.children].forEach((d, j) => d.classList.toggle('aan', j === Math.min(i, kids.length - 1)));
+    };
+    rij.addEventListener('scroll', zet, {passive: true});
+    zet();
+  });
+
+  // Formulier: opent WhatsApp met het bericht
+  document.getElementById('aanvraag').addEventListener('submit', e => {
+    e.preventDefault();
+    const d = Object.fromEntries(new FormData(e.target));
+    const tekst = `Hallo, ${d.wat.toLowerCase()}:\n\n${d.bericht}\n\nNaam: ${d.naam}`;
+    window.open('https://wa.me/31625558771?text=' + encodeURIComponent(tekst), '_blank');
+  });
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5d1c7123fa8948b7a1e419db9d6f201a"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
