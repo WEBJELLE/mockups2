@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://webjelle.github.io/mockups2/t-piggenhuis-breda/agenda/">
+<meta property="og:title" content="Agenda | Café &#x27;t Piggenhuis Breda – feestavonden en Pride Night afterborrel">
+<meta property="og:description" content="De agenda van Café &#x27;t Piggenhuis aan de Nieuwstraat in Breda: de Pride Night afterborrel en feest op Koningsnacht, Kerst en Nieuwjaarsdag.">
+<meta property="og:image" content="https://webjelle.github.io/mockups2/t-piggenhuis-breda/og.jpg">
+<meta property="og:image:secure_url" content="https://webjelle.github.io/mockups2/t-piggenhuis-breda/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agenda | Café 't Piggenhuis Breda – feestavonden en Pride Night afterborrel</title>
+<meta name="description" content="De agenda van Café 't Piggenhuis aan de Nieuwstraat in Breda: de Pride Night afterborrel en feest op Koningsnacht, Kerst en Nieuwjaarsdag.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Mulish:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wit:#fff;
+  --grijs:#f6f3f0;
+  --merk:#8e1b2c;      /* rood van de bretels in het logo */
+  --merk-donker:#6f1422;
+  --accent:#c99a2e;    /* goud van de letters in het logo */
+  --tekst:#2a1a17;
+  --zacht:#6a5b57;
+  --lijn:#e9e2dc;
+  --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{font-family:'Mulish',system-ui,sans-serif;font-size:17px;line-height:1.65;color:var(--tekst);background:var(--wit);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:48px 0}
+@media(min-width:960px){section{padding:64px 0}}
+.alt{background:var(--grijs)}
+h1,h2,h3,h4{color:var(--tekst);font-family:'Playfair Display',Georgia,serif;font-weight:700;line-height:1.22}
+h2{font-size:28px}
+@media(min-width:960px){h2{font-size:36px}}
+h3{font-size:20px}
+.kop{max-width:680px;margin-bottom:28px}
+.kop p{margin-top:10px;color:var(--zacht)}
+
+/* knoppen */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:800 16px/1 'Mulish',sans-serif;text-decoration:none;padding:15px 24px;border-radius:999px;border:2px solid var(--merk);background:var(--merk);color:#fff;transition:background .2s,border-color .2s,color .2s;cursor:pointer;white-space:nowrap}
+.btn:hover{background:var(--merk-donker);border-color:var(--merk-donker)}
+.btn--licht{background:#fff;border-color:#fff;color:var(--tekst)}
+.btn--licht:hover{background:var(--grijs);border-color:var(--grijs);color:var(--tekst)}
+.btn--rand{background:transparent;color:#fff;border-color:rgba(255,255,255,.85)}
+.btn--rand:hover{background:#fff;color:var(--tekst);border-color:#fff}
+.btn svg{width:18px;height:18px}
+.knoppen{display:flex;flex-wrap:wrap;gap:12px}
+
+/* header */
+.nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--lijn)}
+.nav .wrap{height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo img{height:44px;width:auto}
+.menu{display:none;list-style:none;gap:30px}
+.menu a{text-decoration:none;font-size:16.5px;font-weight:700;color:var(--tekst)}
+.menu a:hover{color:var(--merk)}
+.nav-rechts{display:flex;align-items:center;gap:6px}
+.nav .btn{padding:11px 18px;font-size:15px}
+.nav .btn .lang{display:none}
+.hamburger{width:42px;height:42px;border:0;background:none;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;cursor:pointer}
+.hamburger span{width:22px;height:2px;background:var(--tekst);border-radius:2px}
+.mobiel-menu{display:none;border-top:1px solid var(--lijn);background:#fff}
+.mobiel-menu.open{display:block}
+.mobiel-menu a{display:block;padding:14px 20px;text-decoration:none;font-weight:700;color:var(--tekst);border-bottom:1px solid var(--lijn)}
+@media(max-width:380px){.logo img{height:40px}}
+@media(min-width:960px){
+  .nav .wrap{height:68px}
+  .logo img{height:52px}
+  .menu{display:flex}
+  .hamburger,.mobiel-menu,.mobiel-menu.open{display:none}
+  .nav .btn{padding:13px 22px;font-size:16px}
+  .nav .btn .lang{display:inline}
+  .nav .btn .kort{display:none}
+}
+
+/* banner */
+.hero{position:relative;padding:0;display:flex;align-items:center;min-height:min(82vh,640px);color:#fff;overflow:hidden;background:#2a1014}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(32,10,14,.86) 0%,rgba(32,10,14,.62) 40%,rgba(32,10,14,.05) 72%)}
+.hero .wrap{position:relative;z-index:1}
+.hero-tekst{max-width:560px}
+.hero h1{color:#fff;font-size:50px;margin-bottom:16px}
+.hero p{font-size:19px;margin-bottom:26px;color:#f3ece8}
+@media(max-width:719px){
+  .hero{display:block;padding:0;min-height:0;background:#2a1014}
+  .hero>img{height:86%;object-position:50% 30%;filter:brightness(1.08) saturate(1.05)}
+  .hero::after{background:linear-gradient(180deg,rgba(42,16,20,0) 0%,rgba(42,16,20,0) 36%,rgba(42,16,20,.72) 60%,#2a1014 86%)}
+  .hero .wrap{padding-top:74vw;padding-bottom:26px}
+  .hero h1{font-size:28px;margin-bottom:8px}
+  .hero p{font-size:16px;line-height:1.55;margin-bottom:18px}
+  .hero .btn{padding:13px 16px;font-size:15px}
+  .hero .knoppen{gap:10px}
+  .d-only{display:none}
+}
+
+/* swipen op mobiel (desktop blijft een grid) */
+.stipjes{display:none}
+@media(max-width:719px){
+  .wrap .swipe{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:2px 20px 6px;scroll-padding:0 20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .swipe::-webkit-scrollbar{display:none}
+  .swipe>*{flex:0 0 84%;scroll-snap-align:start}
+  .stipjes{display:flex;justify-content:center;gap:7px;margin-top:14px}
+  .stipjes span{width:7px;height:7px;border-radius:50%;background:var(--lijn);transition:background .2s,width .2s}
+  .stipjes span.aan{width:20px;border-radius:4px;background:var(--merk)}
+}
+
+/* agenda */
+.agenda{display:grid;gap:16px}
+@media(min-width:760px){.agenda{grid-template-columns:repeat(3,1fr);gap:20px}}
+.item{background:#fff;border:1px solid var(--lijn);border-radius:16px;padding:22px 22px 20px;box-shadow:0 10px 30px rgba(0,0,0,.05);display:flex;flex-direction:column}
+.alt .item{border-color:#fff}
+.wanneer{display:inline-flex;align-self:flex-start;align-items:center;gap:7px;background:var(--grijs);color:var(--merk);font-weight:800;font-size:14px;border-radius:999px;padding:6px 12px;margin-bottom:14px}
+.alt .wanneer{background:#fbf3f3}
+.wanneer svg{width:16px;height:16px}
+.item h3{font-size:22px;margin-bottom:6px}
+.item p{font-size:16px;color:var(--zacht)}
+@media(max-width:759px){
+  .agenda{gap:12px}
+  .item{padding:16px 18px}
+  .item h3{font-size:19px}
+  .item p{font-size:15px}
+  .wanneer{margin-bottom:10px;font-size:13.5px}
+}
+
+/* galerij */
+.galerij{display:grid;gap:12px;grid-template-columns:repeat(4,1fr)}
+.galerij img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px}
+@media(min-width:720px) and (max-width:899px){.galerij{grid-template-columns:repeat(2,1fr)}}
+
+/* duo */
+.duo{display:grid;gap:28px;align-items:center}
+@media(min-width:900px){.duo{grid-template-columns:1fr 1fr;gap:56px}}
+.duo p+p{margin-top:12px}
+@media(min-width:900px){.duo.omgekeerd>:first-child{order:2}}
+
+/* over */
+.over-foto img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 40%;border-radius:var(--r)}
+.motto{font-family:'Playfair Display',serif;font-size:20px;line-height:1.45;margin:14px 0}
+.feiten{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+.feit{background:var(--grijs);border-radius:12px;padding:14px 16px}
+.feit b{display:block;font-size:16.5px;font-weight:800;margin-bottom:2px}
+.feit span{font-size:14.5px;line-height:1.45;display:block;color:var(--zacht)}
+.feit--merk{background:var(--merk);color:#fff}
+.feit--merk span{color:#f3e3e3}
+
+/* contact */
+.contact{display:grid;gap:22px}
+@media(min-width:960px){.contact{grid-template-columns:1fr 1fr;gap:28px;align-items:start}}
+.kaart-merk{background:var(--merk);color:#fff;border-radius:var(--r);padding:28px 26px}
+.kaart-merk h3{color:#fff;font-size:24px;margin-bottom:8px}
+.kaart-merk p{color:#f3e3e3;margin-bottom:18px}
+.regel{display:flex;gap:14px;align-items:flex-start;padding:8px 0;font-size:16.5px}
+.regel svg{width:20px;height:20px;flex:none;margin-top:3px;color:#fff;opacity:.8}
+.regel a{text-decoration:none;font-weight:700}
+.regel a:hover{text-decoration:underline}
+.kaart-merk .knoppen{margin-top:18px}
+.tijden{background:#fff;border-radius:18px;padding:28px 24px;border:1px solid var(--lijn)}
+@media(min-width:900px){.tijden{padding:32px 34px}}
+.tijden h3{font-size:24px;margin-bottom:14px}
+.tijden table{width:100%;border-collapse:collapse}
+.tijden td{padding:11px 0;border-top:1px solid var(--lijn);font-size:16.5px}
+.tijden td:last-child{text-align:right;font-weight:800}
+.tijden tr.vandaag td{color:var(--merk)}
+.tijden .noot{margin-top:14px;font-size:15px;color:var(--zacht)}
+
+/* doorklikken naar een subpagina */
+.verder{display:inline-flex;align-items:center;gap:8px;margin-top:24px;font-weight:800;font-size:16.5px;color:var(--tekst);text-decoration:none;border-bottom:2px solid var(--accent);padding-bottom:3px}
+.verder:hover{border-color:var(--tekst)}
+.verder svg{width:17px;height:17px;transition:transform .2s}
+.verder:hover svg{transform:translateX(3px)}
+.menu a[aria-current]{box-shadow:inset 0 -2px 0 var(--accent)}
+.mobiel-menu a[aria-current]{background:var(--grijs)}
+
+/* paginakop (subpagina): tekst links, foto rechts op desktop */
+.paginakop{position:relative;padding:0;color:#fff;overflow:hidden;background:#2a1014}
+.paginakop .wrap{position:relative;z-index:1}
+.pk-grid{display:grid;gap:40px;align-items:center;padding-top:56px;padding-bottom:56px}
+@media(min-width:900px){.pk-grid{grid-template-columns:1.1fr 1fr}}
+.pk-grid img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r)}
+.paginakop h1{color:#fff;font-size:44px;margin-bottom:12px}
+.paginakop p{max-width:560px;font-size:18.5px;color:#f3ece8;margin-bottom:24px}
+@media(max-width:899px){
+  .pk-grid{padding-top:0;padding-bottom:26px;gap:0}
+  .pk-grid img{order:-1;margin:0 -20px 22px;width:calc(100% + 40px);max-width:none;border-radius:0;aspect-ratio:16/11}
+  .paginakop h1{font-size:27px;margin-bottom:8px}
+  .paginakop p{font-size:15.5px;line-height:1.55;margin-bottom:16px}
+  .paginakop .btn{padding:13px 16px;font-size:15px}
+}
+
+/* feestdagen */
+.feest{display:grid;gap:18px}
+@media(min-width:760px){.feest{grid-template-columns:repeat(3,1fr);gap:20px}}
+.feest article{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.05)}
+.feest img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.feest .tekst{padding:18px 20px 20px}
+.feest h3{font-size:21px;margin-bottom:4px}
+.feest p{font-size:15.5px;color:var(--zacht)}
+.feest .wanneer{margin-bottom:10px}
+
+/* footer */
+footer{background:var(--wit);border-top:1px solid var(--lijn);padding:40px 0 22px;font-size:15.5px;color:var(--zacht)}
+.f-grid{display:grid;gap:26px}
+@media(min-width:860px){.f-grid{grid-template-columns:1.4fr 1fr 1fr}}
+@media(max-width:859px){.f-grid{grid-template-columns:1fr 1fr;gap:24px 16px}.f-grid>:first-child{grid-column:1/-1}}
+.f-logo{height:72px;width:auto;margin-bottom:12px}
+footer h4{font-family:'Mulish',sans-serif;font-weight:800;font-size:15px;margin-bottom:10px;color:var(--tekst)}
+footer a{text-decoration:none}
+footer a:hover{color:var(--tekst)}
+.f-links a,.f-links span{display:block;padding:2px 0}
+.f-onder{margin-top:30px;padding-top:16px;border-top:1px solid var(--lijn);font-size:13.5px;display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="../" class="logo" aria-label="Café 't Piggenhuis, naar de homepage"><img src="../img/88a370a0fdd9.png" alt="Café Piggenhuis"></a>
+    <ul class="menu">
+      <li><a href="../agenda/" aria-current="page">Agenda</a></li>
+      <li><a href="../#binnen">Een kijkje binnen</a></li>
+      <li><a href="../#over">Over ons</a></li>
+    </ul>
+    <div class="nav-rechts">
+      <a class="btn" href="https://wa.me/31612476270" target="_blank" rel="noopener"><span class="kort">WhatsApp</span><span class="lang">WhatsApp ons</span></a>
+      <button class="hamburger" aria-label="Menu" aria-expanded="false" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="mobiel-menu" id="mobielMenu">
+    <a href="../">Home</a>
+    <a href="../agenda/" aria-current="page">Agenda</a>
+    <a href="../#binnen">Een kijkje binnen</a>
+    <a href="../#over">Over ons</a>
+    <a href="#contact">Openingstijden &amp; contact</a>
+  </nav>
+</header>
+
+<main id="top">
+<!-- inhoud -->
+<section class="paginakop">
+  <div class="wrap pk-grid">
+    <div>
+      <h1>Agenda</h1>
+      <p>De Pride Night afterborrel en de grote feestavonden. Hier zie je wat er binnenkort in 't Piggenhuis te doen is.</p>
+      <div class="knoppen">
+        <a class="btn btn--licht" href="https://wa.me/31612476270" target="_blank" rel="noopener">WhatsApp ons</a>
+        <a class="btn btn--rand" href="#contact">Openingstijden</a>
+      </div>
+    </div>
+    <img src="../img/6349370a7cf4.jpg" alt="De bar van 't Piggenhuis met kroonluchters">
+  </div>
+</section>
+
+<section>
+  <div class="wrap duo">
+    <div>
+      <span class="wanneer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18"/></svg>1e woensdag van de maand</span>
+      <h2>Pride Night afterborrel</h2>
+      <p style="margin-top:14px">Na de Pride Night-film in Pathé kom je door naar de Nieuwstraat. Op vertoon van je bioscoopkaartje is je tweede drankje gratis.</p>
+      <p>Kom je met een groep? Stuur ons even een WhatsApp.</p>
+    </div>
+    <div class="over-foto"><img src="../img/b2d447bc72ca.jpg" alt="Gasten aan een statafel in 't Piggenhuis" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="kop">
+      <h2>De grote feestavonden</h2>
+      <p>Op deze dagen is het altijd druk en gezellig in de Nieuwstraat.</p>
+    </div>
+    <div class="feest">
+      <article>
+        <img src="../img/59bf820b565d.jpg" alt="Gasten voor de deur op Koningsnacht" loading="lazy">
+        <div class="tekst"><span class="wanneer">26 en 27 april</span><h3>Koningsnacht &amp; Koningsdag</h3><p>Vlaggen en ballonnen aan de gevel, en het feest begint al op Koningsnacht.</p></div>
+      </article>
+      <article>
+        <img src="../img/9df1982a1d88.jpg" alt="De bar in kerstsfeer met slingers en een kerstboom" loading="lazy">
+        <div class="tekst"><span class="wanneer">December</span><h3>Kerst &amp; Sjons kerstveiling</h3><p>Kerstavond in 't Piggenhuis, en tussen Kerst en Oud en Nieuw Sjons knotsgekke kerstveiling.</p></div>
+      </article>
+      <article>
+        <img src="../img/87eda558c119.jpg" alt="De gevel van 't Piggenhuis aan de Nieuwstraat" loading="lazy">
+        <div class="tekst"><span class="wanneer">1 januari</span><h3>Nieuwjaarsdag</h3><p>Samen proosten op het nieuwe jaar. Vanaf 16:00 open.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap duo">
+    <div>
+      <h2>Niets missen?</h2>
+      <p style="margin-top:14px">Nieuwe data zetten we hier in de agenda en op onze Facebook. Twijfel je of er iets is? Stuur een WhatsApp, dan hoor je het meteen.</p>
+      <div class="knoppen" style="margin-top:22px">
+        <a class="btn" href="https://wa.me/31612476270" target="_blank" rel="noopener">WhatsApp ons</a>
+      </div>
+    </div>
+    <div class="over-foto"><img src="../img/f8cec87730ca.jpg" alt="Volle tafels op het terras aan de Nieuwstraat" loading="lazy"></div>
+  </div>
+</section>
+<!-- /inhoud -->
+
+<section class="alt" id="contact">
+  <div class="wrap">
+    <div class="kop">
+      <h2>Openingstijden &amp; contact</h2>
+      <p>Een vraag, of iets te vieren met een groep? Stuur ons een WhatsApp.</p>
+    </div>
+    <div class="contact">
+      <div class="kaart-merk">
+        <h3>Iets te vieren?</h3>
+        <p>Verjaardag of een avondje uit met een groep: app ons, dan kijken we samen wat er kan.</p>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+31612476270">06 12 47 62 70</a></div>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Nieuwstraat 19, 4811 WV Breda</span></div>
+        <div class="knoppen"><a class="btn btn--licht" href="https://wa.me/31612476270" target="_blank" rel="noopener">WhatsApp ons</a><a class="btn btn--rand" href="tel:+31612476270">Bel direct</a></div>
+      </div>
+      <div class="tijden">
+        <h3>Openingstijden</h3>
+        <table>
+          <tr data-dag="1"><td>Maandag</td><td>20:00 – 02:00</td></tr>
+          <tr data-dag="2"><td>Dinsdag</td><td>20:00 – 02:00</td></tr>
+          <tr data-dag="3"><td>Woensdag</td><td>20:00 – 02:00</td></tr>
+          <tr data-dag="4"><td>Donderdag</td><td>20:00 – 02:00</td></tr>
+          <tr data-dag="5"><td>Vrijdag</td><td>16:00 – 02:00</td></tr>
+          <tr data-dag="6"><td>Zaterdag</td><td>16:00 – 02:00</td></tr>
+          <tr data-dag="0"><td>Zondag</td><td>16:00 – 02:00</td></tr>
+        </table>
+        <p class="noot">Op feestdagen en bij evenementen soms anders: kijk in de agenda.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <img class="f-logo" src="../img/88a370a0fdd9.png" alt="Café Piggenhuis">
+        <p>Bruin café in hartje Breda. Zeven dagen per week open, voor iedereen.</p>
+      </div>
+      <div class="f-links">
+        <h4>Menu</h4>
+        <a href="../agenda/" aria-current="page">Agenda</a>
+        <a href="../#binnen">Een kijkje binnen</a>
+        <a href="../#over">Over ons</a>
+        <a href="#contact">Openingstijden</a>
+      </div>
+      <div class="f-links">
+        <h4>Contact</h4>
+        <a href="tel:+31612476270">06 12 47 62 70</a>
+        <a href="https://wa.me/31612476270" target="_blank" rel="noopener">WhatsApp</a>
+        <span>Nieuwstraat 19, Breda</span>
+        <a href="https://www.facebook.com/Piggenhuis" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+    <div class="f-onder"><span>© Café 't Piggenhuis</span><span>Voorbeeldontwerp</span></div>
+  </div>
+</footer>
+
+<script>
+  const hb = document.getElementById('hamburger'), mm = document.getElementById('mobielMenu');
+  hb.addEventListener('click', () => { const open = mm.classList.toggle('open'); hb.setAttribute('aria-expanded', open); });
+  mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { mm.classList.remove('open'); hb.setAttribute('aria-expanded', false); }));
+
+  // Vandaag oplichten in de openingstijden
+  const rij = document.querySelector('.tijden tr[data-dag="' + new Date().getDay() + '"]');
+  if (rij) rij.classList.add('vandaag');
+
+  // Swipe-rijen op mobiel: stipjes eronder die meelopen
+  document.querySelectorAll('.swipe').forEach(rij => {
+    const kids = [...rij.children], dots = document.createElement('div');
+    dots.className = 'stipjes';
+    dots.innerHTML = kids.map(() => '<span></span>').join('');
+    rij.after(dots);
+    const zet = () => {
+      const eind = rij.scrollLeft >= rij.scrollWidth - rij.clientWidth - 4;
+      const i = eind ? kids.length - 1 : Math.round(rij.scrollLeft / (kids[1] ? kids[1].offsetLeft - kids[0].offsetLeft : 1));
+      [...dots.children].forEach((d, j) => d.classList.toggle('aan', j === Math.min(i, kids.length - 1)));
+    };
+    rij.addEventListener('scroll', zet, {passive: true});
+    zet();
+  });
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5d1c7123fa8948b7a1e419db9d6f201a"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
